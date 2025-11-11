@@ -1,0 +1,19 @@
+/* === badges.css === */
+.pill{ display:inline-block; padding:4px 8px; border-radius:999px; font-size:12px; border:1px solid var(--border) }
+.pill.ok{ background: color-mix(in oklab, var(--ok) 15%, transparent); color:var(--ok) }
+.pill.off{ background: color-mix(in oklab, var(--danger) 15%, transparent); color:var(--danger) }
+
+
+/* Badge del método de pago dentro de la celda “VENTA” */
+.badge-pay{
+  display:inline-block;
+  margin-right:6px;
+  padding:2px 6px;
+  border-radius:6px;
+  font-size:.75rem;
+  font-weight:700;
+  letter-spacing:.2px;
+  color:#0f172a;               /* texto oscuro para contraste */
+  background:#fcd34d;          /* amarillo dorado */
+  vertical-align:middle;
+}

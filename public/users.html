@@ -1,0 +1,63 @@
+<!-- users.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <title>Usuarios • Admin</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/layout.css">
+<link rel="stylesheet" href="/css/components/buttons.css">
+<link rel="stylesheet" href="/css/components/form.css">
+<link rel="stylesheet" href="/css/components/modal.css">
+<link rel="stylesheet" href="/css/components/table.css">
+<link rel="stylesheet" href="/css/components/badges.css">
+
+<link rel="stylesheet" href="/css/pages/users.css">   <!-- users.html -->
+
+</head>
+<body>
+  <header class="admin-header">
+    <h1>Usuarios</h1>
+    <nav class="admin-actions">
+      <a class="btn" href="admin.html">Volver al admin</a>
+      <button class="btn" id="u-new">Nuevo usuario</button>
+    </nav>
+  </header>
+
+  <main class="admin-main">
+    <section>
+      <table class="table">
+        <thead><tr><th>ID</th><th>Usuario</th><th>Nombre</th><th>Rol</th><th></th></tr></thead>
+        <tbody id="u-tbody"><tr><td colspan="5">Cargando…</td></tr></tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- Modal CRUD usuario -->
+  <div id="u-modal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card">
+      <header><span id="u-title">Nuevo usuario</span><button class="modal-close" data-close="u-modal">×</button></header>
+      <section class="grid">
+        <label>Usuario <input id="u-username" /></label>
+        <label>Nombre <input id="u-fullname" /></label>
+        <label>Rol
+          <select id="u-role">
+            <option value="empleado">empleado</option>
+            <option value="admin">admin</option>
+          </select>
+        </label>
+        <label>Contraseña <input id="u-pass" type="password" placeholder="(dejar vacío para no cambiar)"/></label>
+        <div id="u-error" class="muted" style="color:#ff6b6b; display:none;"></div>
+      </section>
+      <footer>
+        <button id="u-cancel">Cancelar</button>
+        <button id="u-save" class="primary">Guardar</button>
+      </footer>
+    </div>
+  </div>
+
+  <script src="users.js"></script>
+</body>
+</html>

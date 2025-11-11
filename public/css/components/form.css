@@ -1,0 +1,16 @@
+/* === form.css === */
+.searchbar{ display:flex; gap:10px; align-items:center; margin-bottom:12px }
+.searchbar .input{ flex:1 }
+.suggestions{ position:relative; margin-top:8px }
+.suggestions.hidden{ display:none }
+.suggestions-list{
+  position:absolute; z-index:20; inset:8px 0 auto 0; background:var(--card); border:1px solid var(--border);
+  border-radius:var(--br-lg); box-shadow:var(--shadow-1); max-height:360px; overflow:auto
+}
+.sug-item{ display:flex; justify-content:space-between; align-items:center; gap:8px; padding:10px 12px; border-top:1px solid var(--border); cursor:pointer }
+.sug-item:first-child{ border-top:0 }
+.sug-item:hover{ background: color-mix(in oklab, var(--accent) 10%, transparent) }
+.sug-item.active{ background: color-mix(in oklab, var(--accent) 16%, transparent); outline:2px solid var(--ring) }
+.sug-name{ font-weight:600; color:var(--text) }
+.sug-code{ color:var(--text-weak); font-size:12px }
+.sug-price{ white-space:nowrap }

@@ -1,0 +1,49 @@
+{
+  "name": "kiosco-pos",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "electron/main.js",
+  "scripts": {
+    "start:app": "electron .",
+
+    "start": "node server.js",
+    "dev:web": "cross-env PORT=3000 node server.js",
+    "dev:app": "cross-env PORT=3000 electron .",
+    "build": "electron-builder -w",
+    "postinstall": "electron-builder install-app-deps || electron-rebuild -f -w better-sqlite3",
+    "db:migrate": "node scripts/migrate.js",
+    "db:import": "node scripts/import-csv.js"
+  },
+  "build": {
+    "asar": true,
+    "asarUnpack": [
+      "node_modules/better-sqlite3/**/*"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "icon.ico"
+    },
+    "extraResources": [
+      {
+        "from": "public",
+        "to": "app/public"
+      },
+      {
+        "from": "data",
+        "to": "app/data"
+      }
+    ]
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^12.4.1",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3",
+    "electron-rebuild": "^3.2.9"
+  }
+}

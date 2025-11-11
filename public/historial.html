@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Historial de ventas — Maxikiosco POS</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header>
+  <div>
+    <h1 class="m0">Historial de ventas</h1>
+    <div class="sub">Ver tickets y detalles</div>
+  </div>
+  <nav>
+    <a class="link" href="/">POS</a>
+    <a class="link" href="/admin.html">Admin</a>
+    <a class="link" href="#" id="logout">Salir</a>
+  </nav>
+</header>
+
+<main>
+  <section class="panel">
+    <h3>Últimas ventas</h3>
+    <div class="toolbar">
+      <input id="txt-filtro" class="input" placeholder="Filtrar por usuario o ticket">
+      <button id="btn-refrescar" class="btn">Actualizar</button>
+    </div>
+
+    <div class="table">
+      <table>
+        <thead>
+          <tr>
+            <th>Ticket</th>
+            <th>Fecha/Hora</th>
+            <th>Usuario</th>
+            <th>Total</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h3>Detalle</h3>
+    <div id="detalle" class="mt8" style="color:var(--text-2)">Seleccioná una venta para ver sus items.</div>
+  </section>
+</main>
+
+<script src="guard.js"></script>
+<script>
+(async () => { if (!await requireAuth()) return; })();
+
+async function get(url){ const r = await fetch(url); const d=await r.json(); if(!r.ok) throw new Error(d.error||'Error'); return d; }
+
+document.getElementById('logout')?.addEventListener('click', async (e)=>{
+  e.preventDefault();
+  await fetch('/api/auth/logout', { method:'POST' });
+  location.href = '/login';
+});
+
+async function cargar(){
+  const rows = await get('/api/ventas?limit=100');
+  const q = document.getElementById('txt-filtro').value.trim().toLowerCase();
+  const fil = q ? rows.filter(r =>
+    String(r.ticket).includes(q) ||
+    String(r.username||'').toLowerCase().includes(q)
+  ) : rows;
+
+  const tbody = document.getElementById('tbody');
+  tbody.innerHTML = fil.map(r => `
+    <tr>
+      <td>#${r.ticket}</td>
+      <td>${r.created_at}</td>
+      <td>@${r.username}</td>
+      <td>$${Number(r.total).toFixed(2)}</td>
+      <td><button class="btn-ghost" data-id="${r.ticket}">Abrir</button></td>
+    </tr>
+  `).join('');
+}
+
+document.getElementById('btn-refrescar').addEventListener('click', cargar);
+document.getElementById('txt-filtro').addEventListener('input', cargar);
+
+document.addEventListener('click', async (e)=>{
+  const btn = e.target.closest('button[data-id]');
+  if (!btn) return;
+  const id = btn.dataset.id;
+  const d = await get('/api/ventas/' + id);
+  const div = document.getElementById('detalle');
+  const items = d.items.map(it => `
+    <tr>
+      <td>${it.producto_id}</td>
+      <td>${it.codigo || ''}</td>
+      <td>${it.nombre}</td>
+      <td>${it.cantidad}</td>
+      <td>$${Number(it.precio_unitario).toFixed(2)}</td>
+      <td>$${(Number(it.precio_unitario)*Number(it.cantidad)).toFixed(2)}</td>
+    </tr>
+  `).join('');
+  div.innerHTML = `
+    <div class="subtle">Ticket <b>#${d.venta.ticket}</b> — ${d.venta.created_at} — Usuario: @${d.venta.username}</div>
+    <div class="table mt12">
+      <table>
+        <thead>
+          <tr>
+            <th>ID prod</th><th>Código</th><th>Nombre</th><th>Cant.</th><th>P.Unit</th><th>Subtotal</th>
+          </tr>
+        </thead>
+        <tbody>${items}</tbody>
+      </table>
+    </div>
+    <div class="row mt12" style="justify-content:flex-end;">
+      <div>Total: <b>$${Number(d.venta.total).toFixed(2)}</b></div>
+    </div>
+  `;
+});
+
+cargar();
+</script>
+</body>
+</html>

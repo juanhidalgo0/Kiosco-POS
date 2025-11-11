@@ -1,0 +1,579 @@
+/* === pos.css — pantalla principal POS (limpio) === */
+
+/* ---------- Layout general ---------- */
+html, body { height:100%; overflow:hidden; }     /* bloquea scroll global */
+.viewport { padding:0 20px; height:100%; display:flex; }
+.pos-main { flex:1; width:100%; margin:0 0 100px; }
+
+/* Ticket ocupa la pantalla menos header/footer; solo scrollea su cuerpo */
+.ticket--full { display:flex; flex-direction:column; height:calc(100vh - 220px); width:100%; }
+.ticket-head { display:flex; align-items:center; justify-content:space-between; padding:14px 16px; border-bottom:1px solid var(--border); }
+.ticket-lines { flex:1; display:flex; flex-direction:column; overflow:auto; }
+
+/* ---------- Barra superior ---------- */
+.ticket-top, .search-wrap { width:100%; max-width:none; padding:0 20px; }
+.ticket-top { margin:12px auto 6px; display:flex; align-items:end; justify-content:space-between; gap:12px; }
+
+.ticket-id { display:flex; gap:8px; align-items:end; flex-wrap:wrap; }
+#ticket-label { font-weight:700; letter-spacing:.2px; color:var(--text-weak); }
+.ticket-id .input { width:160px; }
+
+/* # visual delante del input de ticket (requiere contenedor .ticket-no-wrap) */
+.ticket-no-wrap { position:relative; display:inline-flex; align-items:center; }
+.ticket-no-wrap::before {
+  content:"#";
+  position:absolute; left:10px; top:50%; transform:translateY(-50%);
+  color:var(--text-weak);
+}
+.ticket-no-wrap > input#ticket-no { padding-left:22px; }
+
+/* Buscador */
+.search-wrap { margin:6px auto 10px; }
+.search-row { display:flex; gap:10px; align-items:center; }
+.input--short { flex:0 0 520px; max-width:60vw; }
+.input--qty { width:92px; text-align:center; font-weight:700; }
+
+/* Encabezados de search sin bordes redondeados */
+section.search-wrap, .search-wrap .card { border-radius:0; }
+
+/* ---------- Columnas del ticket (6 columnas) ---------- */
+.lines-head,
+.ticket-line{
+  display:grid;
+  grid-template-columns:110px 1fr 170px 120px 140px 40px; /* CÓDIGO | PRODUCTO | CANTIDAD | PRECIO | SUBTOTAL | X */
+  column-gap:12px; align-items:center;
+}
+
+/* Encabezado fijo y alineado */
+.lines-head{
+  position:sticky; top:0; z-index:1;
+  padding:10px 16px; background:var(--card); border-bottom:1px solid var(--border);
+  font-size:12px; color:var(--text-weak); text-transform:uppercase; letter-spacing:.6px;
+}
+.lines-head .col-code  { text-align:left; }
+.lines-head .col-name  { text-align:left; }
+.lines-head .col-qty   { text-align:center; }
+.lines-head .col-price { text-align:right; }
+.lines-head .col-sub   { text-align:right; }
+
+/* Filas */
+.ticket-line { padding:10px 16px; border-top:1px solid var(--border); }
+.l-code  { text-align:left;  font-variant-numeric:tabular-nums; }
+.l-name  { text-align:left;  overflow:hidden; white-space:nowrap; text-overflow:ellipsis; }
+.l-qty   { display:flex; align-items:center; justify-content:center; gap:6px; }
+.l-price { text-align:right; font-variant-numeric:tabular-nums; }
+.l-sub   { text-align:right; font-variant-numeric:tabular-nums; font-weight:600; }
+.l-del   { justify-self:end; width:28px; height:28px; border:none; background:transparent; cursor:pointer; color:#f55; }
+
+/* Controles de cantidad */
+.qty-dec, .qty-inc {
+  min-width:28px; height:28px;
+  border:1px solid rgba(0,0,0,.15); background:#f7f7f7; border-radius:6px; cursor:pointer;
+}
+.qty-input {
+  width:56px; height:28px; text-align:center; border:1px solid rgba(0,0,0,.15); border-radius:6px;
+}
+
+/* ---------- Footer: total + confirmar ---------- */
+.footer-actions { display:flex; align-items:center; gap:12px; justify-content:flex-end; padding:6px 0; }
+#total-chip{
+  display:inline-flex; align-items:center; gap:8px; padding:6px 10px;
+  border-radius:10px; background:#111; color:#fff; font-weight:600; font-variant-numeric:tabular-nums;
+}
+#total-chip .label{ opacity:.8; font-weight:500; }
+#total-chip .value{ font-size:1.05rem; }
+
+/* ---------- Modal: Tickets (lista larga y hover) ---------- */
+#tickets-modal .modal-card { width:min(900px,92vw); max-height:90vh; }
+#tickets-modal .modal-body { max-height:80vh; overflow:auto; } /* scroll dentro del modal */
+
+#tickets-list { max-height:60vh; overflow:auto; }
+.tickets-list { border:1px solid var(--border); border-radius:12px; overflow:hidden; background:var(--card); }
+
+/* Si usás tarjetas de lista custom */
+.ticket-item{
+  display:grid;
+  grid-template-columns:110px 170px 1fr 140px 120px;
+  gap:10px; align-items:center; height:52px; padding:0 12px;
+  border-top:1px solid var(--border); cursor:pointer;
+}
+.ticket-item:first-child{ border-top:0; }
+.ticket-item:hover{ background: color-mix(in oklab, var(--accent) 10%, transparent); }
+
+/* Si usás tabla dentro del modal */
+#tickets-list table tbody tr { transition: background .15s, transform .05s; cursor:pointer; }
+#tickets-list table tbody tr:hover {
+  background: color-mix(in oklab, var(--accent) 12%, transparent);
+  transform: translateY(-1px);
+}
+
+.ticket-no    { font-weight:700; white-space:nowrap; }
+.ticket-date  { color:var(--text-weak); white-space:nowrap; }
+.ticket-content{ overflow:hidden; text-overflow:ellipsis; white-space:nowrap; color:var(--text-weak); }
+.ticket-pay   { white-space:nowrap; font-weight:600; }
+.ticket-total { text-align:right; white-space:nowrap; font-weight:700; }
+
+/* ---------- Pay modal (compacto) ---------- */
+.pay-grid{ display:grid; grid-template-columns: repeat(2, minmax(220px,1fr)); gap:14px; }
+/* ===== Modal de Métodos de Pago (#pay-modal) ===== */
+
+#pay-modal {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(4px);
+  transition: opacity 0.25s ease;
+}
+
+#pay-modal.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+#pay-modal .modal-card {
+  background: #1f1f1f;
+  color: #fff;
+  width: min(540px, 92vw);
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.45);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  animation: payPop 0.25s ease;
+}
+
+@keyframes payPop {
+  from { transform: scale(0.96); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* ---------- Header ---------- */
+#pay-modal .modal-header {
+  background: #2a2a2a;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#pay-modal .modal-header h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+#pay-modal .modal-close {
+  font-size: 1.4rem;
+  color: rgba(255, 255, 255, 0.6);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+#pay-modal .modal-close:hover { color: #fff; }
+
+/* ---------- Cuerpo ---------- */
+#pay-modal .modal-body {
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* grilla principal */
+.pay-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+/* cada método de pago */
+.pay-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+  user-select: none;
+}
+
+.pay-item .ico .svg {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+  opacity: 0.9;
+}
+
+.pay-item .kbd {
+  font-size: 0.8rem;
+  padding: 0.1rem 0.4rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.pay-item .label {
+  flex: 1;
+  font-weight: 600;
+  color: #fff;
+}
+
+.pay-item:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+/* seleccionado */
+.pay-item[aria-pressed="true"] {
+  background: rgba(59, 130, 246, 0.25);
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25);
+}
+
+/* ---------- Footer ---------- */
+#pay-modal .modal-footer {
+  padding: 14px 18px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  background: #2a2a2a;
+}
+
+#pay-modal .btn {
+  background: #3b82f6;
+  color: #fff;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#pay-modal .btn:hover {
+  background: #2563eb;
+}
+
+#pay-modal .btn-ghost {
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.85);
+}
+
+#pay-modal .btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Responsive */
+@media (max-width: 540px) {
+  .pay-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* Tabla del modal de tickets con columna PAGO */
+#tickets-list thead th:nth-child(1){ width:90px; }   /* N# */
+#tickets-list thead th:nth-child(2){ width:160px; }  /* FECHA */
+#tickets-list thead th:nth-child(3){ width:160px; }  /* USUARIO */
+#tickets-list thead th:nth-child(4){ width:120px; }  /* PAGO */
+#tickets-list thead th:nth-child(6){ width:120px; }  /* TOTAL */
+
+#tickets-list .pago-cell{
+  font-weight: 700;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+#tickets-list .venta-cell{
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--text-weak, #9ca3af);
+}
+#tickets-list .total-cell{
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width:860px){
+  .lines-head, .ticket-line{
+    grid-template-columns:86px 1fr 150px 100px 110px 32px;
+  }
+}
+@media (max-width:560px){
+  .lines-head{ display:none; }
+  .ticket-line{
+    grid-template-columns:86px 1fr 1fr;
+    row-gap:6px;
+  }
+  .l-qty  { grid-column:1; justify-content:flex-start; }
+  .l-price{ grid-column:2; text-align:left; }
+  .l-sub  { grid-column:3; text-align:right; }
+  .l-del  { grid-column:3; justify-self:end; }
+}
+
+/* ===== Modal Tickets (lista simple) ===== */
+#tickets-modal .modal-card { width:min(900px, 94vw); max-height:90vh; }
+#tickets-modal .modal-body { max-height:80vh; overflow:auto; }
+
+#tickets-list { max-height:65vh; overflow:auto; border:1px solid var(--border); border-radius:12px; background:var(--card); }
+
+/* Tabla con header: N#, FECHA, USUARIO, VENTA, TOTAL */
+#tickets-list table{ width:100%; border-collapse:collapse; table-layout:fixed; }
+#tickets-list thead th{
+  position:sticky; top:0; z-index:1;
+  background: linear-gradient(90deg, var(--primary-700), var(--accent));
+  color:#fff; font-size:12px; text-transform:uppercase; letter-spacing:.5px;
+  text-align:left; padding:10px 12px;
+}
+#tickets-list thead th:nth-child(1){ width:90px; }   /* N# */
+#tickets-list thead th:nth-child(2){ width:160px; }  /* FECHA */
+#tickets-list thead th:nth-child(3){ width:160px; }  /* USUARIO */
+#tickets-list thead th:nth-child(5){ width:120px; }  /* TOTAL */
+
+#tickets-list tbody td{ padding:10px 12px; border-top:1px solid var(--border); vertical-align:middle; }
+#tickets-list tbody tr{ transition:background .15s, transform .05s; cursor:pointer; }
+#tickets-list tbody tr:hover{ background: color-mix(in oklab, var(--accent) 12%, transparent); transform: translateY(-1px); }
+#tickets-list tbody tr.active{ outline:2px solid var(--ring); }
+
+#tickets-list .venta-cell{
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+  color: var(--text-weak);
+}
+
+/* Total a la derecha con cifras monoespaciadas */
+#tickets-list .total-cell{
+  text-align:right; font-weight:700; font-variant-numeric: tabular-nums;
+}
+
+/* Botón tacho opcional */
+.td-trash{ text-align:center; width:48px; }
+.btn-trash{ display:none; background:transparent; border:none; color:#f66; cursor:pointer; font-size:1.05rem; }
+#tickets-list tbody tr:hover .btn-trash{ display:inline-block; }
+
+/* ===== Ticket layout ===== */
+
+.ticket-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+}
+
+/* Cabecera + filas comparten el mismo grid */
+.ticket-grid {
+  display: grid;
+  grid-template-columns: 120px 1fr 120px 120px 140px; /* [CODIGO][PRODUCTO][CANT][PRECIO][SUBTOTAL] */
+  align-items: center;
+  gap: .5rem;
+}
+
+.ticket-header {
+  font-weight: 600;
+  font-size: .9rem;
+  text-transform: uppercase;
+  letter-spacing: .02em;
+  padding: .5rem .75rem;
+  border-bottom: 1px solid var(--border, #e5e7eb);
+  color: var(--muted-fg, #6b7280);
+}
+
+.ticket-row {
+  padding: .5rem .75rem;
+  border-bottom: 1px dashed var(--border, #e5e7eb);
+}
+
+.ticket-row:hover {
+  background: var(--row-hover, #f9fafb);
+}
+
+/* Columnas */
+.ticket-grid .col.code {
+  font-variant-numeric: tabular-nums;
+  color: var(--fg, #111827);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ticket-grid .col.name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ticket-grid .col.qty {
+  display: flex;
+  align-items: center;
+}
+
+.ticket-grid .col.unit,
+.ticket-grid .col.sub {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Input cantidad */
+.ticket-row .qty-input {
+  width: 78px;
+  padding: .25rem .4rem;
+  border: 1px solid var(--border, #d1d5db);
+  border-radius: .5rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Estado vacío */
+.ticket-empty {
+  padding: .75rem;
+  color: var(--muted-fg, #6b7280);
+}
+
+/* Footer total (abajo) alineado lindo */
+#footer-total {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+/* ======= Estilo del texto MODIFICANDO (footer) ======= */
+.footer-status {
+  color: #ffe600;          /* color del texto */
+  font-weight: 900;        /* grosor */
+  font-size: 1.2rem;       /* tamaño */
+  text-transform: uppercase;
+
+  letter-spacing: 1px;
+}
+/* ======== Estilo del contenedor del ticket ======== */
+.ticket-id {
+  display: flex;              /* pone el label y el input en la misma línea */
+  align-items: center;        /* centra verticalmente */
+  gap: 10px;                  /* espacio entre label e input */
+}
+
+/* ======== Contenedor del ticket ======== */
+.ticket-id {
+  display: flex;
+  align-items: center;        /* centra verticalmente */
+  gap: 10px;                  /* espacio entre label e input */
+}
+
+/* ======== Texto "Ticket Nº (modificando)" ======== */
+.ticket-id #ticket-label {
+  display: flex;
+  align-items: center;        /* alinea internamente el texto */
+  font-weight: 900;
+  color: #ffe600;
+  font-size: 1.2rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  line-height: 1;             /* quita espacio extra arriba/abajo */
+  white-space: nowrap;        /* evita saltos de línea */
+  margin: 0;                  /* asegura que no haya margen por defecto */
+  padding: 2px 0 0 0;         /* ajustá el primer valor (2px) si querés bajarlo o subirlo un poco */
+}
+
+/* ===== Modo edición ===== */
+.ticket-id #ticket-label.editing {
+  color: #ffcc00;
+  text-shadow: 0 0 8px #ffcc00;
+}
+
+
+/* Cuando está oculto */
+.footer-status.hidden {
+  visibility: hidden;
+}
+
+/* ===== Productos en el ticket (texto blanco, layout prolijo) ===== */
+.ticket-lines,
+.ticket-header,
+.ticket-row { background: transparent; }
+
+.ticket-header.ticket-grid .col,
+.ticket-row.ticket-grid .col {
+  color: #fff;                 /* texto blanco para visibilidad */
+}
+
+.ticket-header.ticket-grid {
+  border-bottom: 1px solid rgba(255,255,255,.18);
+  color: rgba(255,255,255,.8);
+}
+
+.ticket-row.ticket-grid {
+  border-top: 1px solid rgba(255,255,255,.12);
+  padding: 10px 12px;
+}
+
+/* columnas */
+.ticket-grid .col.code  { text-align: left;  font-variant-numeric: tabular-nums; }
+.ticket-grid .col.name  { text-align: left;  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ticket-grid .col.qty   { text-align: center; }
+.ticket-grid .col.unit  { text-align: right; font-variant-numeric: tabular-nums; }
+.ticket-grid .col.sub   { text-align: right; font-variant-numeric: tabular-nums; font-weight: 700; }
+
+/* Controles de cantidad (+/-) */
+.qty-ctrl {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.qty-btn {
+  min-width: 28px;
+  height: 28px;
+  border: 1px solid rgba(255,255,255,.25);
+  background: rgba(255,255,255,.08);
+  color: #fff;
+  border-radius: 6px;
+  line-height: 1;
+  font-weight: 700;
+  cursor: pointer;
+  user-select: none;
+}
+
+.qty-btn:active {
+  transform: translateY(1px);
+}
+
+.qty-input {
+  width: 60px;
+  height: 28px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,.25);
+  background: rgba(255,255,255,.06);
+  color: #fff;
+  border-radius: 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Total junto al botón Confirmar */
+.confirm-total {
+  margin-right: 12px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: #fff;
+}
+
+/* ===== Ticket: textos blancos y SIN hover ===== */
+.ticket-header.ticket-grid .col,
+.ticket-row.ticket-grid .col {
+  color: #fff;
+}
+
+/* borrar cualquier hover heredado */
+.ticket-row:hover {
+  background: transparent !important;
+}
+

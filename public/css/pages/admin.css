@@ -1,0 +1,21 @@
+/* === admin.css — Panel de administración === */
+#diag{ padding:10px 14px; background: color-mix(in oklab, var(--primary) 30%, var(--panel));
+  color:#fff; font-size:13px; display:flex; gap:12px; align-items:center; border-bottom:1px solid var(--border) }
+#diag .ok{ background: color-mix(in oklab, var(--ok) 75%, transparent); padding:2px 8px; border-radius:999px }
+#diag .err{ background: color-mix(in oklab, var(--danger) 80%, transparent); padding:2px 8px; border-radius:999px }
+#diag pre{ margin:0; white-space:pre-wrap; word-break:break-word }
+
+.grid{ display:grid; grid-template-columns:420px 1fr; gap:18px; align-items:start }
+@media (max-width:980px){ .grid{ grid-template-columns:1fr } }
+.left-col{ display:flex; flex-direction:column; gap:12px }
+.actions{ display:flex; gap:8px; justify-content:flex-end; margin-top:10px }
+table{ margin-top:10px }
+tbody td:nth-child(4){ white-space:nowrap }
+tbody td:nth-child(2){ color:var(--text-weak) }
+.pill{ display:inline-block; padding:4px 8px; border-radius:999px; font-size:12px; border:1px solid var(--border) }
+.pill.ok{ background: color-mix(in oklab, var(--ok) 14%, transparent); color:var(--ok) }
+.pill.off{ background: color-mix(in oklab, var(--danger) 14%, transparent); color:var(--danger) }
+#ajuste-sel{ margin-bottom:8px }
+.diag-raw{ margin-top:12px; font-size:12px; color: color-mix(in oklab, var(--danger) 78%, black) }
+
+/* Modal “ingresar código” (reusa layout.css .modal-*) */

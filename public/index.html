@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>POS – Maxikiosco Paulos</title>
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/layout.css">
+<link rel="stylesheet" href="/css/components/buttons.css">
+<link rel="stylesheet" href="/css/components/form.css">
+<link rel="stylesheet" href="/css/components/modal.css">
+<link rel="stylesheet" href="/css/components/table.css">
+<link rel="stylesheet" href="/css/components/badges.css">
+<!-- página -->
+<link rel="stylesheet" href="/css/pages/pos.css">     <!-- index.html -->
+</head>
+<body>
+
+  <header>
+    <h2>Maxikiosco Paulos — POS</h2>
+    <div class="header-actions">
+
+      <!-- === USER / TURNO BADGE === -->
+<!-- USER / TURNO BADGE -->
+<div id="user-area">
+  <button id="btn-user" class="btn-user hidden" title="Panel de usuario / turno">
+    <span class="turno-dot" id="turno-dot" aria-hidden="true"></span>
+    <span id="user-name" class="turno-name">TURNO DE: —</span>
+    <span id="turno-pill" class="turno-pill">Sin turno</span>
+  </button>
+</div>
+
+
+      <button id="theme-toggle" class="btn-ghost" title="Alternar tema">🌙</button>
+      <a href="/admin.html">Admin</a>
+    </div>
+  </header>
+
+  <!-- Barra superior: Nº ticket + botón Tickets -->
+<section class="ticket-top">
+  <div class="ticket-id">
+    <label id="ticket-label" for="ticket-no">Ticket Nº</label>
+
+    <div class="ticket-no-wrap">
+      <input id="ticket-no"
+             class="input"
+             type="number"
+             min="1"
+             step="1"
+             inputmode="numeric"
+             autocomplete="off" />
+    </div>
+
+    <button id="open-ticket" class="btn">Abrir</button>
+    <button id="open-tickets-list" class="btn">Ver todos</button>
+  </div>
+</section>
+
+  <!-- Búsqueda + selector de cantidad -->
+  <section class="search-wrap">
+    <div class="search-row">
+      <input id="search" class="input input--short" placeholder="Buscar / escanear (F2: selector)" autocomplete="off"/>
+      <input id="qty" class="input input--qty" type="number" min="1" step="1" value="1" title="Cantidad (Enter para agregar)"/>
+      <button id="clear" class="btn-ghost">Limpiar</button>
+    </div>
+    <!-- sugerencias inline (rápidas) -->
+    <div id="suggestions" class="suggestions hidden"></div>
+  </section>
+
+  <!-- El ticket ocupa 100% del espacio posible -->
+  <div class="viewport">
+    <main class="pos-main">
+      <section class="ticket card ticket--full">
+        <!-- dentro de <section class="ticket card ticket--full"> -->
+<div id="ticket-lines" class="ticket-lines"></div>
+
+<!-- NUEVO: meta abajo del ticket -->
+<div id="ticket-meta" class="ticket-meta hidden"></div>
+
+    
+      </section>
+    </main>
+  </div>
+
+
+<!-- Modal: Lista de Tickets -->
+<div id="tickets-modal" class="modal hidden" role="dialog" aria-labelledby="tickets-title" aria-modal="true">
+  <div class="modal-backdrop"></div>
+
+  <div class="modal-card wide">
+    <div class="modal-header">
+      <h3 id="tickets-title">Tickets</h3>
+      <button class="modal-close" data-close="tickets-modal" aria-label="Cerrar">×</button>
+    </div>
+
+    <div class="modal-body">
+      <section class="tickets-left">
+        <div class="tickets-toolbar">
+          <input id="tickets-search" class="input" placeholder="Buscar ticket por número…"/>
+        </div>
+
+        <div id="tickets-list" class="tickets-list">
+          <!-- Se inyecta tabla aquí -->
+        </div>
+
+        <div class="tickets-list-actions">
+          <button id="tickets-ver-todos" class="btn btn-ghost">📜 Ver todos los tickets</button>
+        </div>
+      </section>
+    </div>
+
+    <div class="modal-footer">
+      <button class="btn btn-ghost" data-close="tickets-modal">Cerrar</button>
+    </div>
+  </div>
+</div>
+
+
+
+  <!-- Modal: Product Picker (F2) -->
+  <div id="picker-modal" class="modal hidden" role="dialog" aria-labelledby="picker-title">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="picker-title">Seleccionar producto</h3>
+        <button class="modal-close" data-close="picker-modal">×</button>
+      </div>
+      <div class="modal-body">
+        <div id="picker-list" class="picker-list" tabindex="0" role="listbox" aria-activedescendant=""></div>
+      </div>
+      <div class="modal-footer">
+        <div class="muted">Flechas ↑/↓ para navegar • Enter para agregar • Esc para cerrar</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Métodos de pago -->
+  <div id="pay-modal" class="modal hidden" role="dialog" aria-labelledby="pay-title">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="pay-title">Seleccionar método de pago</h3>
+        <button class="modal-close" data-close="pay-modal">×</button>
+      </div>
+      <div class="modal-body">
+<!-- dentro de #pay-modal -->
+<div class="pay-grid">
+  <button class="pay-item" data-pay="EFECTIVO" aria-pressed="false">
+    <span class="ico cash" aria-hidden="true">
+      <!-- Ícono efectivo -->
+      <svg viewBox="0 0 24 24" class="svg"><path d="M3 7h18v10H3zM6 10a2 2 0 0 0 2-2h8a2 2 0 0 0 2 2v4a2 2 0 0 0-2 2H8a2 2 0 0 0-2-2v-4zM12 10.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"/></svg>
+    </span>
+    <span class="kbd">1</span>
+    <span class="label">Efectivo</span>
+  </button>
+
+  <button class="pay-item" data-pay="QR" aria-pressed="false">
+    <span class="ico qr" aria-hidden="true">
+      <!-- Ícono QR -->
+      <svg viewBox="0 0 24 24" class="svg"><path d="M3 3h8v8H3zM5 5v4h4V5H5zm8-2h8v8h-8zM15 5v4h4V5h-4zM3 13h8v8H3zm2 2v4h4v-4H5zm10 0h2v2h-2v-2zm4 0h2v2h-2v-2zm-4 4h2v2h-2v-2zm4 0h2v4h-2v-4zm-8 2h2v2h-2v-2z"/></svg>
+    </span>
+    <span class="kbd">2</span>
+    <span class="label">QR</span>
+  </button>
+
+  <button class="pay-item" data-pay="DEBITO" aria-pressed="false">
+    <span class="ico card" aria-hidden="true">
+      <!-- Ícono débito -->
+      <svg viewBox="0 0 24 24" class="svg"><path d="M3 6h18a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2zm0 3h20V8a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v1zm0 2v5a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-5H3zM6 16h5v1H6z"/></svg>
+    </span>
+    <span class="kbd">3</span>
+    <span class="label">Débito</span>
+  </button>
+
+  <button class="pay-item" data-pay="EFECTIVO+DEBITO" aria-pressed="false">
+    <span class="ico split" aria-hidden="true">
+      <!-- Ícono split -->
+      <svg viewBox="0 0 24 24" class="svg"><path d="M5 4h4v2H7v12h2v2H5V4zm14 0v16h-4v-2h2V6h-2V4h4zM9 8h6v2H9zm0 6h6v2H9z"/></svg>
+    </span>
+    <span class="kbd">4</span>
+    <span class="label">Efectivo + Débito</span>
+  </button>
+</div>
+
+
+
+
+        <div id="split-wrap" class="split-wrap hidden">
+          <div class="row">
+            <div class="field">
+              <label>Efectivo</label>
+              <input id="split-cash" class="input" type="number" step="0.01" min="0" value="0"/>
+            </div>
+            <div class="field">
+              <label>Débito</label>
+              <input id="split-debit" class="input" type="number" step="0.01" min="0" value="0"/>
+            </div>
+          </div>
+          <div class="muted" id="split-hint"></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button id="pay-confirm" class="btn" disabled>Confirmar pago</button>
+      </div>
+    </div>
+  </div>
+  <!-- MODAL: Confirmar actualización de ticket -->
+<div id="confirm-edit-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="confirm-edit-title">
+  <div class="modal-backdrop" data-close="confirm-edit-modal"></div>
+  <div class="modal-card">
+    <div class="modal-header">
+      <h3 id="confirm-edit-title">Actualizar ticket</h3>
+      <button class="modal-close" data-close="confirm-edit-modal">×</button>
+    </div>
+    <div class="modal-body">
+      <div id="confirm-edit-text">Vas a actualizar el ticket.</div>
+    </div>
+    <div class="modal-footer">
+      <button id="edit-no" class="btn-ghost" data-close="confirm-edit-modal">Cancelar (Esc)</button>
+      <button id="edit-yes" class="btn">Actualizar (Enter)</button>
+    </div>
+  </div>
+</div>
+
+<!-- ANIMACIÓN DE CONFIRMACIÓN DE PAGO -->
+<div id="pay-success" class="pay-success hidden">
+  <div class="pay-circle">
+    <div class="checkmark">✔</div>
+  </div>
+  <p class="pay-text">Pago confirmado!</p>
+</div>
+
+<!-- ======================= BLOQUE LOGIN ======================= -->
+<div id="login-overlay"
+     class="modal"
+     style="display:none;align-items:center;justify-content:center;position:fixed;inset:0;z-index:9999;">
+
+  <!-- Fondo oscuro -->
+  <div class="modal-backdrop"
+       style="position:fixed;inset:0;background:rgba(0,0,0,0.6);backdrop-filter:blur(3px);"></div>
+
+  <!-- Tarjeta de login -->
+  <div id="login-card"
+       class="modal-card"
+       style="position:relative;z-index:10000;width:min(420px,90vw);background:#101218;color:#fff;
+              border:1px solid rgba(255,255,255,0.12);border-radius:16px;box-shadow:0 18px 60px rgba(0,0,0,0.55);
+              overflow:hidden;display:flex;flex-direction:column;">
+
+    <!-- Encabezado -->
+    <div class="modal-header"
+         style="padding:16px 20px;border-bottom:1px solid rgba(255,255,255,0.08);">
+      <h3 style="margin:0;font-size:20px;font-weight:800;">Iniciar sesión</h3>
+    </div>
+
+    <!-- Cuerpo -->
+    <div class="modal-body"
+         style="padding:20px;display:flex;flex-direction:column;gap:10px;">
+      <form id="login-form" onsubmit="return false;">
+        <label for="login-user" style="display:block;font-weight:600;">Usuario</label>
+        <input id="login-user"
+               type="text"
+               class="input"
+               autocomplete="username"
+               required
+               style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.15);
+                      background:rgba(255,255,255,0.05);color:#fff;">
+
+        <label for="login-pass"
+               style="display:block;font-weight:600;margin-top:10px;">Contraseña</label>
+        <input id="login-pass"
+               type="password"
+               class="input"
+               autocomplete="current-password"
+               required
+               style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.15);
+                      background:rgba(255,255,255,0.05);color:#fff;">
+      </form>
+
+      <div id="login-error"
+           style="color:#ff6b6b;margin-top:6px;font-weight:600;display:none;text-align:center;">
+        Credenciales inválidas
+      </div>
+    </div>
+
+    <!-- Pie -->
+    <div class="modal-footer"
+         style="padding:16px 20px;border-top:1px solid rgba(255,255,255,0.08);display:flex;justify-content:flex-end;">
+      <button id="btn-login"
+              class="btn"
+              style="padding:10px 16px;border-radius:10px;border:none;background:#2e7d32;
+                     color:#fff;font-weight:700;cursor:pointer;">
+        Entrar
+      </button>
+    </div>
+  </div>
+</div>
+
+
+<!-- === PANEL DE USUARIO / TURNO === -->
+<div id="user-panel" class="modal hidden" aria-hidden="true">
+  <div class="modal-backdrop" data-close="user-panel"></div>
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3>Panel de usuario</h3>
+      <button class="btn-close" data-close="user-panel">×</button>
+    </div>
+    <div class="modal-body">
+      <div class="stat"><b>Usuario:</b> <span id="up-usuario">—</span></div>
+      <div class="stat"><b>Inicio de turno:</b> <span id="up-inicio">—</span></div>
+      <div class="stat"><b>Tiempo transcurrido:</b> <span id="up-tiempo">—</span></div>
+      <div class="stat"><b>Total del turno:</b> <span id="up-total">—</span></div>
+    </div>
+    <div class="modal-actions">
+      <button id="btn-abrir-turno"  class="btn btn-primary">Abrir turno</button>
+      <button id="btn-cerrar-turno" class="btn btn-warning">Cerrar turno</button>
+      <button id="btn-logout"       class="btn btn-danger">Cerrar sesión</button>
+    </div>
+  </div>
+</div>
+
+
+<div id="footer-badge"></div>
+
+<!-- Footer fijo -->
+<footer class="pos-footer">
+  <div class="footer-left">
+    <div id="footer-datetime" class="footer-datetime">--/--/---- --:--</div>
+  </div>
+
+  <div class="footer-center">
+    <div id="footer-status" class="footer-status hidden">MODIFICANDO</div>
+
+  </div>
+
+
+
+  <div class="footer-right">
+    <button id="confirm" class="btn" type="button">Confirmar venta</button>
+  </div>
+</footer>
+
+<script src="/guard.js"></script>
+<script type="module" src="/js/core/modal.js"></script>
+<script type="module" src="/js/app.js"></script>
+
+
+</body>
+</html>
