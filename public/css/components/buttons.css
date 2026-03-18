@@ -1,29 +1,212 @@
-/* === buttons.css === */
-button{ cursor:pointer; border:none; border-radius:var(--br-md); font-weight:600 }
-.btn{
-  padding:12px 18px; font-size:15px; background:var(--primary); color:#fff;
-  border:1px solid color-mix(in oklab, var(--primary) 60%, black 4%);
-  transition: transform .15s, background .2s, border-color .2s, filter .2s;
+/* === buttons.css (LIGHT) === */
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: var(--br-md);
+  font-weight: 600
 }
-.btn:hover{ background:var(--primary-600) }
-.btn:active{ transform:translateY(1px) }
 
-.btn-ghost{
-  padding:10px 16px; background:transparent; color:var(--accent); border:1px solid var(--border)
+.btn {
+  padding: 12px 18px;
+  font-size: 15px;
+  background: var(--primary);
+  color: #fff;
+  border: 1px solid var(--border);
 }
-.btn-ghost:hover{ background: color-mix(in oklab, var(--accent) 12%, transparent) }
+
+.btn:hover {
+  background: var(--primary)
+}
+
+.btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border-radius: 6px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.btn-icon:hover {
+  background: var(--surface-2);
+  border-color: var(--border);
+}
+
+.btn-icon svg {
+  width: 21px;
+  height: 21px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.8;
+  display: block;
+}
+
+#open-tickets-list .btn-dots {
+  font-size: 15px;
+  line-height: 1;
+  display: block;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.btn-icon.primary {
+  color: var(--primary);
+}
+
+.btn-ghost {
+  padding: 10px 16px;
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.btn-ghost:hover {
+  background: transparent
+}
+
+/* Variantes */
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+  border: 1px solid var(--primary)
+}
+
+.btn-warning {
+  background: var(--warn);
+  color: #fff;
+  border: 1px solid var(--warn)
+}
+
+.btn-danger {
+  background: var(--danger);
+  color: #fff;
+  border: 1px solid var(--danger)
+}
+
+/* Cierre de caja */
+.cm-btn {
+  padding: 12px 18px;
+  font-size: 15px;
+  border-radius: var(--br-md);
+  font-weight: 800;
+  letter-spacing: .4px
+}
+
+.cm-btn.danger {
+  background: var(--danger);
+  color: #fff;
+  border: 1px solid var(--danger)
+}
 
 /* Badge de usuario / turno */
-#user-area{ display:flex; align-items:center }
-.btn-user{
-  display:inline-flex; align-items:center; gap:10px;
-  border:1px solid rgba(255,255,255,.14); background:rgba(255,255,255,.06); color:#fff;
-  padding:8px 12px; border-radius:999px; font-weight:700; letter-spacing:.2px;
-  box-shadow:0 8px 24px rgba(0,0,0,.25); transition:transform .12s, background .2s, border-color .2s;
+#user-area {
+  display: flex;
+  align-items: center
 }
-.btn-user:hover{ transform:translateY(-1px); background:rgba(255,255,255,.10); border-color:rgba(255,255,255,.22) }
-.btn-user.hidden{ display:none }
-.turno-dot{ width:12px; height:12px; border-radius:999px; background:#e74c3c; box-shadow:0 0 0 3px rgba(231,76,60,.18), 0 0 10px rgba(231,76,60,.55) inset }
-.turno-dot.open{ background:#2ecc71; box-shadow:0 0 0 3px rgba(46,204,113,.18), 0 0 10px rgba(46,204,113,.55) inset }
-.turno-name{ opacity:.9; font-weight:800; font-size:.92rem; white-space:nowrap }
-.turno-pill{ background: rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.16); padding:4px 8px; border-radius:999px; font-size:.85rem; font-weight:800 }
+
+.btn-user {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: var(--text);
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-weight: 700;
+  height: 36px;
+}
+
+.btn-user:hover {
+  background: var(--panel)
+}
+
+.btn-user.hidden {
+  display: none
+}
+
+.turno-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  background: #e74c3c
+}
+
+.turno-dot.open {
+  background: #2ecc71
+}
+
+.turno-name {
+  opacity: .9;
+  font-weight: 800;
+  font-size: .92rem;
+  white-space: nowrap
+}
+
+.arqueo-badge {
+  min-width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #dc2626;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 0 6px;
+}
+
+.arqueo-badge.show {
+  display: inline-flex;
+}
+
+.btn-caja-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 4px;
+  font-weight: 800;
+  font-size: .9rem;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  height: 36px;
+}
+
+.btn-caja-toggle .caja-label {
+  white-space: nowrap
+}
+
+.btn-caja-toggle:hover {
+  background: var(--surface-2)
+}
+
+.btn-caja-toggle .caja-icon svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
+.btn-caja-toggle.caja-open {
+  background: var(--ok);
+  border-color: var(--ok);
+  color: #ffffff;
+}
+
+.btn-caja-toggle.caja-closed {
+  background: var(--danger);
+  border-color: var(--danger);
+  color: #ffffff;
+}
+
+.qty-btn {
+  z-index: 10;
+}

@@ -1,124 +1,352 @@
 <!doctype html>
 <html lang="es">
+
 <head>
-  <meta charset="utf-8"/>
-  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
   <title>Historial de ventas — Maxikiosco POS</title>
-  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    :root {
+      --primary: #2563eb;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --border: #e2e8f0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+    }
+
+    header {
+      background: #1e293b;
+      color: white;
+      padding: 1.5rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+
+    nav a {
+      color: rgba(255, 255, 255, 0.8);
+      text-decoration: none;
+      margin-left: 1.5rem;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: white;
+    }
+
+    main {
+      padding: 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    .panel {
+      background: var(--card);
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1);
+      border: 1px solid var(--border);
+    }
+
+    h3 {
+      margin-top: 0;
+      margin-bottom: 1.5rem;
+      color: #334155;
+      font-size: 1.25rem;
+      border-bottom: 2px solid var(--bg);
+      padding-bottom: 0.5rem;
+    }
+
+    .label-sm {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      font-weight: 700;
+      opacity: 0.5;
+      margin-bottom: 4px;
+      letter-spacing: 0.025em;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: flex-end;
+      margin-bottom: 1.5rem;
+      background: #f1f5f9;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+
+    .toolbar .input-group {
+      flex: 1;
+      min-width: 140px;
+    }
+
+    .input {
+      width: 100%;
+      border: 1px solid var(--border);
+      padding: 0.6rem 0.8rem;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      transition: border-color 0.2s;
+      box-sizing: border-box;
+    }
+
+    .input:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+    }
+
+    .btn {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 0.6rem 1.5rem;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .btn:hover {
+      background: #1d4ed8;
+    }
+
+    .table-w {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.5rem;
+    }
+
+    th {
+      text-align: left;
+      padding: 1rem;
+      border-bottom: 2px solid var(--border);
+      font-size: 0.85rem;
+      color: #64748b;
+      text-transform: uppercase;
+    }
+
+    td {
+      padding: 1rem;
+      border-bottom: 1px solid var(--bg);
+      font-size: 0.95rem;
+    }
+
+    tr:hover td {
+      background: #f8fafc;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--primary);
+      border: 1px solid var(--primary);
+      padding: 0.4rem 0.8rem;
+      border-radius: 4px;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+
+    .btn-ghost:hover {
+      background: var(--primary);
+      color: white;
+    }
+
+    .muted {
+      color: #64748b;
+      font-size: 0.85em;
+    }
+
+    .subtle {
+      background: #f1f5f9;
+      padding: 1rem;
+      border-radius: 8px;
+      border-left: 4px solid var(--primary);
+    }
+  </style>
 </head>
+
 <body>
-<header>
-  <div>
-    <h1 class="m0">Historial de ventas</h1>
-    <div class="sub">Ver tickets y detalles</div>
-  </div>
-  <nav>
-    <a class="link" href="/">POS</a>
-    <a class="link" href="/admin.html">Admin</a>
-    <a class="link" href="#" id="logout">Salir</a>
-  </nav>
-</header>
-
-<main>
-  <section class="panel">
-    <h3>Últimas ventas</h3>
-    <div class="toolbar">
-      <input id="txt-filtro" class="input" placeholder="Filtrar por usuario o ticket">
-      <button id="btn-refrescar" class="btn">Actualizar</button>
+  <header>
+    <div>
+      <h1 class="m0">Historial de ventas</h1>
+      <div class="sub">Ver tickets y detalles</div>
     </div>
+    <nav>
+      <a class="link" href="/">POS</a>
+      <a class="link" href="/admin.html">Admin</a>
+      <a class="link" href="#" id="logout">Salir</a>
+    </nav>
+  </header>
 
-    <div class="table">
-      <table>
-        <thead>
-          <tr>
-            <th>Ticket</th>
-            <th>Fecha/Hora</th>
-            <th>Usuario</th>
-            <th>Total</th>
-            <th></th>
-          </tr>
-        </thead>
-        <tbody id="tbody"></tbody>
-      </table>
-    </div>
-  </section>
+  <main>
+    <section class="panel">
+      <h3>Últimas ventas</h3>
+      <div class="toolbar">
+        <div class="input-group">
+          <label class="label-sm">Búsqueda</label>
+          <input id="txt-filtro" class="input" placeholder="Usuario o ticket">
+        </div>
+        <div class="input-group">
+          <label class="label-sm">Desde</label>
+          <input id="txt-desde" type="date" class="input">
+        </div>
+        <div class="input-group" style="max-width: 100px;">
+          <label class="label-sm">Hora</label>
+          <input id="txt-desde-h" type="time" class="input" value="00:00">
+        </div>
+        <div class="input-group">
+          <label class="label-sm">Hasta</label>
+          <input id="txt-hasta" type="date" class="input">
+        </div>
+        <div class="input-group" style="max-width: 100px;">
+          <label class="label-sm">Hora</label>
+          <input id="txt-hasta-h" type="time" class="input" value="23:59">
+        </div>
+        <button id="btn-refrescar" class="btn">Filtrar</button>
+      </div>
 
-  <section class="panel">
-    <h3>Detalle</h3>
-    <div id="detalle" class="mt8" style="color:var(--text-2)">Seleccioná una venta para ver sus items.</div>
-  </section>
-</main>
+      <div class="table">
+        <table>
+          <thead>
+            <tr>
+              <th>Ticket</th>
+              <th>Fecha/Hora</th>
+              <th>Usuario</th>
+              <th style="text-align:right">Total</th>
+              <th style="width: 80px"></th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+    </section>
 
-<script src="guard.js"></script>
-<script>
-(async () => { if (!await requireAuth()) return; })();
+    <section class="panel">
+      <h3>Detalle</h3>
+      <div id="detalle" class="mt8" style="color:var(--text-2)">Seleccioná una venta para ver sus items.</div>
+    </section>
+  </main>
 
-async function get(url){ const r = await fetch(url); const d=await r.json(); if(!r.ok) throw new Error(d.error||'Error'); return d; }
+  <script src="guard.js"></script>
+  <script>
+    (async () => { if (!await requireAuth()) return; })();
 
-document.getElementById('logout')?.addEventListener('click', async (e)=>{
-  e.preventDefault();
-  await fetch('/api/auth/logout', { method:'POST' });
-  location.href = '/login';
-});
+    async function get(url) { const r = await fetch(url); const d = await r.json(); if (!r.ok) throw new Error(d.error || 'Error'); return d; }
 
-async function cargar(){
-  const rows = await get('/api/ventas?limit=100');
-  const q = document.getElementById('txt-filtro').value.trim().toLowerCase();
-  const fil = q ? rows.filter(r =>
-    String(r.ticket).includes(q) ||
-    String(r.username||'').toLowerCase().includes(q)
-  ) : rows;
+    document.getElementById('logout')?.addEventListener('click', async (e) => {
+      e.preventDefault();
+      await fetch('/api/auth/logout', { method: 'POST' });
+      location.href = '/login';
+    });
 
-  const tbody = document.getElementById('tbody');
-  tbody.innerHTML = fil.map(r => `
-    <tr>
-      <td>#${r.ticket}</td>
-      <td>${r.created_at}</td>
-      <td>@${r.username}</td>
-      <td>$${Number(r.total).toFixed(2)}</td>
-      <td><button class="btn-ghost" data-id="${r.ticket}">Abrir</button></td>
-    </tr>
-  `).join('');
-}
+    async function cargar() {
+      const q = document.getElementById('txt-filtro').value.trim();
+      const desdeDate = document.getElementById('txt-desde').value;
+      const desdeTime = document.getElementById('txt-desde-h').value;
+      const hastaDate = document.getElementById('txt-hasta').value;
+      const hastaTime = document.getElementById('txt-hasta-h').value;
 
-document.getElementById('btn-refrescar').addEventListener('click', cargar);
-document.getElementById('txt-filtro').addEventListener('input', cargar);
+      let url = `/api/ventas?limit=100&q=${encodeURIComponent(q)}`;
+      if (desdeDate) url += `&from=${encodeURIComponent(desdeDate + ' ' + desdeTime + ':00')}`;
+      if (hastaDate) url += `&to=${encodeURIComponent(hastaDate + ' ' + hastaTime + ':59')}`;
 
-document.addEventListener('click', async (e)=>{
-  const btn = e.target.closest('button[data-id]');
-  if (!btn) return;
-  const id = btn.dataset.id;
-  const d = await get('/api/ventas/' + id);
-  const div = document.getElementById('detalle');
-  const items = d.items.map(it => `
-    <tr>
-      <td>${it.producto_id}</td>
-      <td>${it.codigo || ''}</td>
-      <td>${it.nombre}</td>
-      <td>${it.cantidad}</td>
-      <td>$${Number(it.precio_unitario).toFixed(2)}</td>
-      <td>$${(Number(it.precio_unitario)*Number(it.cantidad)).toFixed(2)}</td>
-    </tr>
-  `).join('');
-  div.innerHTML = `
-    <div class="subtle">Ticket <b>#${d.venta.ticket}</b> — ${d.venta.created_at} — Usuario: @${d.venta.username}</div>
-    <div class="table mt12">
-      <table>
-        <thead>
-          <tr>
-            <th>ID prod</th><th>Código</th><th>Nombre</th><th>Cant.</th><th>P.Unit</th><th>Subtotal</th>
-          </tr>
-        </thead>
-        <tbody>${items}</tbody>
-      </table>
-    </div>
-    <div class="row mt12" style="justify-content:flex-end;">
-      <div>Total: <b>$${Number(d.venta.total).toFixed(2)}</b></div>
-    </div>
-  `;
-});
+      try {
+        const rows = await get(url);
+        const tbody = document.getElementById('tbody');
+        if (!rows.length) {
+          tbody.innerHTML = '<tr><td colspan="5" style="padding:20px; text-align:center; opacity:0.6;">No se encontraron ventas para este criterio.</td></tr>';
+          return;
+        }
 
-cargar();
-</script>
+        tbody.innerHTML = rows.map(r => `
+      <tr>
+        <td>#${r.ticket}</td>
+        <td>${r.created_at}</td>
+        <td>@${r.username}</td>
+        <td style="text-align:right">$${Number(r.total).toLocaleString('es-AR', { minimumFractionDigits: 0 })}</td>
+        <td style="text-align:right"><button class="btn-ghost" data-id="${r.ticket}">Abrir</button></td>
+      </tr>
+    `).join('');
+      } catch (e) {
+        console.error(e);
+      }
+    }
+
+    document.getElementById('btn-refrescar').addEventListener('click', cargar);
+    document.getElementById('txt-filtro').addEventListener('keypress', (e) => { if (e.key === 'Enter') cargar(); });
+
+    document.addEventListener('click', async (e) => {
+      const btn = e.target.closest('button[data-id]');
+      if (!btn) return;
+      const id = btn.dataset.id;
+      try {
+        const d = await get('/api/ventas/' + id);
+        const div = document.getElementById('detalle');
+        const items = d.items.map(it => `
+      <tr>
+        <td class="muted">${it.producto_id}</td>
+        <td style="font-family:monospace">${it.codigo || '—'}</td>
+        <td>${it.nombre}</td>
+        <td style="text-align:center">${it.cantidad}</td>
+        <td style="text-align:right">$${Number(it.precio_unitario).toLocaleString('es-AR')}</td>
+        <td style="text-align:right"><b>$${Number(it.subtotal).toLocaleString('es-AR')}</b></td>
+      </tr>
+    `).join('');
+        div.innerHTML = `
+      <div class="subtle" style="background:var(--bg-2); padding:10px; border-radius:8px; margin-bottom:15px;">
+        Ticket <b>#${d.venta.ticket}</b> — ${d.venta.created_at} — Usuario: <b>@${d.venta.username}</b>
+      </div>
+      <div class="table">
+        <table style="width:100%">
+          <thead>
+            <tr>
+              <th class="muted">ID</th><th>Código</th><th>Nombre</th><th style="text-align:center">Cant.</th><th style="text-align:right">P.Unit</th><th style="text-align:right">Subtotal</th>
+            </tr>
+          </thead>
+          <tbody>${items}</tbody>
+        </table>
+      </div>
+      <div class="row mt12" style="display:flex; justify-content:flex-end; font-size:1.2em;">
+        <div>Total: <b style="color:var(--primary);">$${Number(d.venta.total).toLocaleString('es-AR')}</b></div>
+      </div>
+    `;
+        div.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      } catch (e) {
+        alert("Error al cargar detalle: " + e.message);
+      }
+    });
+
+    // Set default dates (today)
+    const today = new Date().toISOString().split('T')[0];
+    document.getElementById('txt-desde').value = today;
+    document.getElementById('txt-hasta').value = today;
+
+    cargar();
+  </script>
 </body>
+
 </html>

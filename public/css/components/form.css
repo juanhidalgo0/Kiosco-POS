@@ -1,16 +1,23 @@
 /* === form.css === */
 .searchbar{ display:flex; gap:10px; align-items:center; margin-bottom:12px }
 .searchbar .input{ flex:1 }
-.suggestions{ position:relative; margin-top:8px }
+.suggestions{ position:relative; margin-top:8px; width:600px; max-width:65vw }
 .suggestions.hidden{ display:none }
 .suggestions-list{
-  position:absolute; z-index:20; inset:8px 0 auto 0; background:var(--card); border:1px solid var(--border);
-  border-radius:var(--br-lg); box-shadow:var(--shadow-1); max-height:360px; overflow:auto
+  position:absolute; z-index:2147483646; left:0; top:8px; width:100%; background:var(--surface-2); border:1px solid var(--border);
+  border-radius:var(--br-lg); max-height:360px; overflow:auto; box-shadow: var(--shadow-1);
 }
-.sug-item{ display:flex; justify-content:space-between; align-items:center; gap:8px; padding:10px 12px; border-top:1px solid var(--border); cursor:pointer }
+.sug-item{ display:flex; justify-content:space-between; align-items:center; gap:8px; padding:12px; border-top:1px solid var(--border); cursor:pointer }
 .sug-item:first-child{ border-top:0 }
-.sug-item:hover{ background: color-mix(in oklab, var(--accent) 10%, transparent) }
-.sug-item.active{ background: color-mix(in oklab, var(--accent) 16%, transparent); outline:2px solid var(--ring) }
-.sug-name{ font-weight:600; color:var(--text) }
+.sug-item:hover{ background: color-mix(in oklab, var(--accent) 12%, var(--surface)) }
+.sug-name{ font-weight:800; font-size:1.02rem; color:var(--text) }
 .sug-code{ color:var(--text-weak); font-size:12px }
-.sug-price{ white-space:nowrap }
+.sug-price{ white-space:nowrap; font-weight:800; font-size:1.02rem; color:var(--text); border-left:1px solid var(--border); padding-left:12px; margin-left:8px }
+
+.sug-item.active {
+  background: color-mix(in oklab, var(--accent) 15%, transparent);
+  border-color: color-mix(in oklab, var(--accent) 30%, transparent);
+  outline: none;
+}
+
+.sugg-backdrop{ position:fixed; inset:0; background:rgba(0,0,0,.45); z-index:2147483644 }

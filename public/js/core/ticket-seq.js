@@ -6,7 +6,9 @@
 const $ = (s, r=document)=>r.querySelector(s);
 
 async function fetchJSON(url){
-  const r = await fetch(url, { credentials:'include' });
+  const ts = String(Date.now());
+  const u = url + (url.includes('?') ? `&_ts=${ts}` : `?_ts=${ts}`);
+  const r = await fetch(u, { credentials:'include', cache:'no-store', headers:{ 'Cache-Control':'no-store', 'Pragma':'no-cache' } });
   if (!r.ok) throw new Error(String(r.status) + ' ' + (await r.text().catch(()=>r.statusText)));
   return r.json();
 }
@@ -15,10 +17,6 @@ async function getBatch(limit){
   try {
     const a = await fetchJSON(`/api/tickets?limit=${encodeURIComponent(limit)}`);
     if (Array.isArray(a?.tickets)) return a.tickets;
-  } catch {}
-  try {
-    const b = await fetchJSON(`/api/tickets/list?limit=${encodeURIComponent(limit)}`);
-    if (Array.isArray(b?.tickets)) return b.tickets;
   } catch {}
   return null;
 }
@@ -44,9 +42,23 @@ async function discoverLatestViaProbe() {
 }
 
 async function getUltimoTicketNumero(){
+  try {
+    const j = await fetchJSON('/api/tickets/ultimo');
+    if (typeof j?.ultimo !== 'undefined') return Number(j.ultimo || 0);
+  } catch {}
   const batch = await getBatch(1);
   if (batch && batch.length) return Number(batch[0].numero || 0);
   return Number(await discoverLatestViaProbe() || 0);
+}
+// Fallback: recordamos el último confirmado en esta sesión
+function __getSessionLast(){
+  try { return Number(sessionStorage.getItem('pos_last_confirmed') || 0); } catch { return 0; }
+}
+function __setSessionLast(n){
+  try {
+    const prev = __getSessionLast();
+    if (Number(n) > Number(prev)) sessionStorage.setItem('pos_last_confirmed', String(n));
+  } catch {}
 }
 
 function setTicketInput(n, editing=false){
@@ -68,17 +80,26 @@ function getDraftNo(){
   return state.editing ? Number(state.editingNumero) : Number(state.draftNumero);
 }
 
+// No pisar con #1 si hay error/401: solo actualizar si conseguimos algo > 0
 async function refreshDraftFromServer(){
   try{
-    const ultimo = await getUltimoTicketNumero();
+    const ultimo = await getUltimoTicketNumero();   // usa /api/tickets o /list o probe
     const next = Math.max(1, ultimo + 1);
     state.draftNumero = next;
     if (!state.editing) setTicketInput(state.draftNumero, false);
     return state.draftNumero;
   }catch{
+    // Si la API falla (401/404 antes del login): usamos lo último de la sesión
+    const sess = __getSessionLast();
+    if (sess > 0){
+      state.draftNumero = sess + 1;
+      if (!state.editing) setTicketInput(state.draftNumero, false);
+    }
     return state.draftNumero;
   }
 }
+
+
 
 function enterEditMode(ticketNumero){
   state.editing = true;
@@ -89,9 +110,11 @@ function enterEditMode(ticketNumero){
 async function exitEditModeToNextDraft(){
   state.editing = false;
   state.editingNumero = null;
-  await refreshDraftFromServer();
+  await refreshDraftFromServer();                // recalcula y setea input
   setTicketInput(state.draftNumero, false);
 }
+
+
 
 function isEditing(){
   return !!state.editing;
@@ -109,4 +132,13 @@ if (typeof window !== 'undefined'){
   window.POS_getDraftNo               = getDraftNo;
   window.POS_isEditing                = isEditing;
   window.POS_exitEditModeToNextDraft  = exitEditModeToNextDraft;
+}
+
+function rememberConfirmed(numero){
+  __setSessionLast(Number(numero||0));
+}
+export { rememberConfirmed };
+
+if (typeof window !== 'undefined'){
+  window.POS_rememberConfirmed = rememberConfirmed;
 }

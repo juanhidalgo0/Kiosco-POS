@@ -1,120 +1,1176 @@
 /* === pos.css — pantalla principal POS (limpio) === */
 
 /* ---------- Layout general ---------- */
-html, body { height:100%; overflow:hidden; }     /* bloquea scroll global */
-.viewport { padding:0 20px; height:100%; display:flex; }
-.pos-main { flex:1; width:100%; margin:0 0 100px; }
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
+
+.viewport {
+  padding: 0 20px;
+  height: 100%;
+  display: flex;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.has-holds .viewport {
+  padding-top: var(--holdsHeight, 36px);
+}
+
+.pos-main {
+  flex: 1;
+  width: 100%;
+  margin: 0 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.theme-pro {
+  --bg: #070514;
+  --card: #151232;
+  --surface: #130f24;
+  --surface-2: #0f0b1e;
+  --border: rgba(255, 255, 255, .14);
+  --text: #f5f3ff;
+  --text-weak: #c4b5fd;
+  --primary: #a855f7;
+  --accent: #ec4899;
+  --ring: #f472b6;
+  --fg: #f5f3ff;
+  --row-hover: rgba(168, 85, 247, .16);
+  --holdsHeight: 36px;
+  background: var(--bg);
+  color: var(--text);
+  text-transform: uppercase;
+}
+
+.theme-pro .ticket-head {
+  background: linear-gradient(90deg, rgba(168, 85, 247, .18), rgba(236, 72, 153, .12));
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+
+.theme-pro .ticket-top,
+.theme-pro .search-wrap {
+  color: var(--text);
+}
+
+.theme-pro .ticket-lines {
+  background: transparent;
+}
+
+.theme-pro .ticket-header {
+  color: var(--text-weak);
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(90deg, rgba(168, 85, 247, .10), rgba(236, 72, 153, .08));
+}
+
+.theme-pro .ticket-row {
+  border-bottom: 1px dashed var(--border);
+}
+
+.theme-pro .ticket-row:hover {
+  background: color-mix(in oklab, var(--accent) 12%, transparent);
+}
+
+.theme-pro .ticket-header.ticket-grid .col:not(:last-child),
+.theme-pro .ticket-row.ticket-grid .col:not(:last-child) {
+  border-right: 1px solid rgba(236, 72, 153, .22);
+}
+
+.theme-pro .ticket-grid .col {
+  color: var(--text);
+}
+
+.theme-pro .ticket-grid .col.code {
+  color: var(--text);
+}
+
+.theme-pro .ticket-grid .col.unit,
+.theme-pro .ticket-grid .col.sub {
+  color: var(--text);
+}
+
+.theme-pro .qty-btn {
+  border: 1px solid rgba(255, 255, 255, .25);
+  background: rgba(255, 255, 255, .08);
+  color: #fff;
+}
+
+.theme-pro .qty-btn:hover {
+  box-shadow: 0 0 0 2px rgba(236, 72, 153, .25);
+  border-color: rgba(236, 72, 153, .45);
+}
+
+.theme-pro .qty-btn:active {
+  transform: translateY(1px) scale(.98);
+}
+
+.theme-pro .qty-input {
+  border: 1px solid rgba(255, 255, 255, .25);
+  background: rgba(255, 255, 255, .06);
+  color: #fff;
+}
+
+.theme-pro .qty-input:focus {
+  outline: none;
+  box-shadow: none !important;
+  border-color: rgba(168, 85, 247, .45);
+}
+
+.theme-pro #tickets-list {
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+
+.theme-pro #tickets-list thead th {
+  background: #2e1a5f;
+  color: #fff;
+}
+
+.theme-pro #tickets-list tbody td {
+  border-top: 1px solid var(--border);
+}
+
+
+
+.theme-pro .confirm-total {
+  color: #ffe600;
+  font-size: 2.3rem;
+  font-weight: 900;
+  padding: 8px 18px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 230, 0, .25);
+}
+
+.theme-pro .btn,
+.theme-pro .btn-ghost,
+.theme-pro .confirm-ok,
+.theme-pro .confirm-cancel,
+.theme-pro .qty-btn {
+  text-transform: uppercase;
+  letter-spacing: .6px;
+  font-weight: 800;
+}
+
+/* Botón Confirmar Venta (footer) */
+.theme-pro #confirm.btn {
+  background: var(--accent);
+  color: #fff;
+  padding: 12px 24px;
+  font-size: 1.12rem;
+  border: none;
+  border-radius: 12px;
+}
+
+.theme-pro #confirm.btn:hover {
+  filter: brightness(1.06);
+}
+
+.theme-pro #confirm.btn:active {
+  transform: translateY(1px);
+}
+
+.theme-pro #confirm.btn:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+.theme-pro #pay-modal .modal-card {
+  background: var(--surface-2);
+  color: var(--text);
+}
+
+.theme-pro #pay-modal .modal-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.theme-pro #pay-modal .modal-footer {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+}
+
+.theme-pro #pay-modal .btn {
+  background: var(--primary);
+  color: #fff;
+}
+
+.theme-pro #pay-modal .btn-ghost {
+  background: rgba(255, 255, 255, .08);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, .18);
+}
+
+.theme-pro .confirm-ok {
+  background: #ef4444;
+  color: #fff;
+  box-shadow: 0 0 0 2px rgba(239, 68, 68, .25);
+}
+
+/* Override Confirmar Venta: verde y tipografía fuerte */
+.theme-pro #confirm.btn {
+  background: var(--ok);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  border: 1px solid color-mix(in oklab, var(--ok) 60%, var(--bg) 6%);
+}
+
+.theme-pro #confirm.btn:focus,
+.theme-pro #confirm.btn:focus-visible,
+.theme-pro #confirmar.btn:focus,
+.theme-pro #confirmar.btn:focus-visible {
+  outline: none;
+  border: 1px solid var(--accent);
+  box-shadow: 0 0 0 4px var(--ring), 0 8px 22px color-mix(in oklab, var(--accent) 35%, transparent);
+  filter: brightness(1.08);
+}
+
+#confirm:focus,
+#confirm:focus-visible,
+#confirmar:focus,
+#confirmar:focus-visible {
+  outline: none;
+  border: 1px solid var(--accent);
+  box-shadow: 0 0 0 4px var(--ring), 0 8px 22px color-mix(in oklab, var(--accent) 35%, transparent);
+  filter: brightness(1.08);
+}
+
 
 /* Ticket ocupa la pantalla menos header/footer; solo scrollea su cuerpo */
-.ticket--full { display:flex; flex-direction:column; height:calc(100vh - 220px); width:100%; }
-.ticket-head { display:flex; align-items:center; justify-content:space-between; padding:14px 16px; border-bottom:1px solid var(--border); }
-.ticket-lines { flex:1; display:flex; flex-direction:column; overflow:auto; }
+.ticket--full {
+  display: flex;
+  flex-direction: column;
+  height: clamp(55vh, 67vh, calc(100vh - 180px));
+  width: 100%;
+}
+
+.ticket.card.ticket--full {
+  margin-top: 4px;
+  margin-bottom: 12px;
+}
+
+.theme-pro .ticket.card {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+
+.gear-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 12px;
+  background: var(--surface);
+  transition: background .2s ease, transform .2s ease;
+}
+
+.gear-link.btn-ghost {
+  padding: 0;
+}
+
+.gear-link svg {
+  width: 30px;
+  height: 30px;
+  stroke: var(--text);
+  fill: none;
+  stroke-width: 2;
+  transition: transform .25s ease, stroke .25s ease;
+}
+
+.gear-link:hover {
+  background: color-mix(in oklab, var(--accent) 12%, var(--surface));
+}
+
+.gear-link:hover svg {
+  stroke: var(--accent);
+  transform: rotate(18deg);
+}
+
+.gear-link:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.gear-link:active {
+  transform: translateY(1px);
+}
+
+.theme-pro header {
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--border);
+}
+
+.theme-pro .pos-footer {
+  background: var(--surface-2);
+  border-top: 1px solid var(--border);
+}
+
+/* Layout del footer para que el total largo empuje los botones */
+.pos-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 20px;
+  gap: 12px;
+}
+
+.pos-footer .footer-left {
+  flex: 0 0 auto;
+  min-width: 0;
+}
+
+.pos-footer .footer-center {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pos-footer .footer-right {
+  flex: 0 0 auto;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.pos-footer .footer-right .confirm-total {
+  flex: 0 1 auto;
+  height: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--text);
+  border: none;
+  font-weight: 800;
+  letter-spacing: .3px;
+  line-height: 1;
+}
+
+.pos-footer .footer-right .btn,
+.pos-footer .footer-right .btn-ghost {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+@media (max-width: 1024px) and (max-height: 768px) {
+  .pos-footer .footer-datetime {
+    font-size: .82rem;
+  }
+
+  #confirm.btn {
+    padding: 4px 14px !important;
+    height: 34px;
+    border-radius: 10px;
+    min-width: 120px;
+  }
+
+  .theme-pro #confirm.btn {
+    padding: 4px 14px !important;
+    height: 34px;
+    border-radius: 10px;
+    min-width: 120px;
+  }
+
+  #hold.btn-ghost {
+    padding: 0 !important;
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  #open-holds.btn {
+    padding: 0 !important;
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+}
+
+.theme-pro .ticket-top {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.theme-pro .search-wrap {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.ticket-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.ticket-lines {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+}
+
+@media (max-width: 1366px) and (max-height: 768px) {
+  .ticket--full {
+    height: 60vh;
+  }
+
+  .ticket-lines {
+    font-size: .94rem;
+  }
+
+  .lines-head {
+    padding: 2px 8px;
+    font-size: 1rem;
+  }
+
+  .ticket-line {
+    padding: 2px 6px;
+    min-height: 20px;
+  }
+
+  .lines-head,
+  .ticket-line {
+    column-gap: 4px;
+    grid-template-columns: minmax(70px, 100px) 1fr minmax(120px, 180px) minmax(90px, 140px) minmax(100px, 150px) 32px;
+  }
+
+  .ticket-line .l-code,
+  .ticket-line .l-name,
+  .ticket-line .l-price,
+  .ticket-line .l-sub {
+    line-height: 1;
+  }
+
+  .l-del {
+    width: 22px;
+    height: 22px;
+  }
+
+  .qty-dec,
+  .qty-inc {
+    min-width: 22px;
+    height: 22px;
+  }
+
+  .qty-input {
+    width: 44px;
+    height: 22px;
+  }
+
+  .l-qty {
+    gap: 4px;
+  }
+
+  /* Reducir altura de las filas del ticket grid */
+  .ticket-row.ticket-grid {
+    padding: 2px 6px;
+    min-height: 20px;
+  }
+
+  .ticket-row.ticket-grid .col {
+    font-size: 1rem;
+    line-height: 1;
+  }
+}
 
 /* ---------- Barra superior ---------- */
-.ticket-top, .search-wrap { width:100%; max-width:none; padding:0 20px; }
-.ticket-top { margin:12px auto 6px; display:flex; align-items:end; justify-content:space-between; gap:12px; }
+.ticket-top,
+.search-wrap {
+  width: 100%;
+  max-width: none;
+  padding: 0 20px;
+}
 
-.ticket-id { display:flex; gap:8px; align-items:end; flex-wrap:wrap; }
-#ticket-label { font-weight:700; letter-spacing:.2px; color:var(--text-weak); }
-.ticket-id .input { width:160px; }
+.ticket-top {
+  margin: 4px auto 2px;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* Search: mantener por encima del backdrop de sugerencias */
+.search-wrap {
+  position: relative;
+  z-index: 1;
+}
+
+/* Cuando hay un modal abierto, permitir que el backdrop lo cubra */
+.modal-open .search-wrap {
+  z-index: 0 !important;
+  position: static !important;
+  pointer-events: none !important;
+}
+
+.modal-open .search-row {
+  z-index: 0 !important;
+  position: static !important;
+  pointer-events: none !important;
+}
+
+.modal-open .holds-tabs {
+  z-index: 0 !important;
+  position: static !important;
+  pointer-events: none !important;
+}
+
+.cierre-open .search-wrap {
+  z-index: 0 !important;
+  position: static !important;
+  pointer-events: none !important;
+  opacity: .35 !important;
+}
+
+.cierre-open .search-row {
+  z-index: 0 !important;
+  position: static !important;
+  pointer-events: none !important;
+  opacity: .35 !important;
+}
+
+.cierre-open #suggestions {
+  display: none !important;
+}
+
+/* Cuando hay sugerencias abiertas, forzar que search esté por encima de cualquier backdrop */
+.sugg-open .search-wrap {
+  z-index: 2147483646 !important;
+  position: relative !important;
+}
+
+.sugg-open .search-row {
+  z-index: 2147483646 !important;
+  position: relative !important;
+}
+
+.modal-open.sugg-open .search-wrap {
+  z-index: 0 !important;
+  position: static !important;
+  pointer-events: none !important;
+}
+
+.modal-open.sugg-open .search-row {
+  z-index: 0 !important;
+  position: static !important;
+  pointer-events: none !important;
+}
+
+.modal-open.sugg-open #suggestions {
+  display: none !important;
+}
+
+/* Prioridad: cierre de caja siempre bajo el backdrop */
+.cierre-open .search-wrap {
+  z-index: 0 !important;
+  position: static !important;
+}
+
+.cierre-open .search-row {
+  z-index: 0 !important;
+  position: static !important;
+}
+
+.cierre-open .holds-tabs {
+  z-index: 0 !important;
+  visibility: hidden !important;
+}
+
+.cierre-open .pos-footer {
+  z-index: 1 !important;
+}
+
+/* ---------- Pestañas de tickets en espera ---------- */
+.holds-tabs {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: nowrap;
+  padding: 0;
+  margin: 0 0 0 8px;
+  position: relative;
+  z-index: 2147483646;
+  min-height: 34px;
+  max-height: 34px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  flex: 1;
+}
+
+.search-row {
+  display: flex;
+  align-items: center;
+  gap: 8px
+}
+
+.cc-actions {
+  margin-left: auto;
+}
+
+#cc-tickets-modal .cc-total {
+  font-weight: 800;
+  font-size: 16px;
+  color: var(--primary);
+  margin-left: auto;
+}
+
+#cc-tickets-modal .table {
+  table-layout: auto;
+}
+
+#cc-tickets-modal table th:nth-child(3),
+#cc-tickets-modal table td:nth-child(3) {
+  width: 110px;
+  max-width: 110px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#cc-tickets-modal table th:nth-child(2),
+#cc-tickets-modal table td:nth-child(2) {
+  white-space: nowrap;
+  min-width: 180px;
+  width: 180px;
+}
+
+#cc-tickets-modal table th:nth-child(4),
+#cc-tickets-modal table td:nth-child(4) {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#cc-tickets-modal .modal-card {
+  width: 60vw;
+  height: 60vh;
+  max-width: 60vw;
+  max-height: 60vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#cc-tickets-modal .modal-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+#cc-tickets-modal .table-container {
+  flex: 1 1 auto;
+  min-height: 0;
+  max-height: none;
+  overflow: auto;
+}
+
+.hold-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, .18);
+  font-weight: 800;
+  letter-spacing: .4px;
+  cursor: pointer;
+  flex: 0 0 auto;
+  transition: background .15s, box-shadow .15s, transform .05s, border-color .15s;
+}
+
+.hold-chip:hover {
+  background: color-mix(in oklab, var(--accent) 7%, transparent);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, .20);
+  border-color: rgba(255, 255, 255, .32);
+  transform: translateY(-1px);
+}
+
+.hold-chip:active {
+  transform: translateY(1px) scale(.98);
+}
+
+.hold-chip:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px color-mix(in oklab, var(--accent) 60%, #fff 10%);
+  border-color: color-mix(in oklab, var(--accent) 50%, #fff 10%);
+}
+
+.hold-chip .ico-clock {
+  display: inline-block;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+
+
+.ticket-id {
+  display: flex;
+  gap: 8px;
+  align-items: end;
+  flex-wrap: wrap;
+}
+
+#ticket-label {
+  font-weight: 900;
+  letter-spacing: .5px;
+  color: #ffe600;
+}
+
+.ticket-id .input {
+  width: 160px;
+  height: 34px;
+  font-size: 1.2rem;
+}
+
+.ticket-id #open-tickets-list {
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  padding-inline: 16px;
+}
+
+.pos-tooltip {
+  position: fixed;
+  z-index: 2147483647;
+  background: rgba(15, 23, 42, .96);
+  color: #e5e7eb;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 11px;
+  line-height: 1.3;
+  pointer-events: none;
+  box-shadow: 0 8px 18px rgba(15, 23, 42, .45);
+  max-width: 220px;
+  white-space: nowrap;
+}
 
 /* # visual delante del input de ticket (requiere contenedor .ticket-no-wrap) */
-.ticket-no-wrap { position:relative; display:inline-flex; align-items:center; }
-.ticket-no-wrap::before {
-  content:"#";
-  position:absolute; left:10px; top:50%; transform:translateY(-50%);
-  color:var(--text-weak);
+.ticket-no-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
 }
-.ticket-no-wrap > input#ticket-no { padding-left:22px; }
+
+.ticket-no-wrap::before {
+  content: "#";
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-weak);
+}
+
+.ticket-no-wrap>input#ticket-no {
+  padding-left: 22px;
+}
 
 /* Buscador */
-.search-wrap { margin:6px auto 10px; }
-.search-row { display:flex; gap:10px; align-items:center; }
-.input--short { flex:0 0 520px; max-width:60vw; }
-.input--qty { width:92px; text-align:center; font-weight:700; }
+.search-wrap {
+  margin: 6px auto 4px;
+}
+
+.search-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.search-row #edit-indicator {
+  margin-left: 8px;
+}
+
+.input--short {
+  flex: 0 0 520px;
+  max-width: 60vw;
+  height: 34px;
+  font-size: 1.2rem;
+}
+
+.input--qty {
+  width: 92px;
+  text-align: center;
+  font-weight: 700;
+  height: 34px;
+  font-size: 1.2rem;
+}
+
+.input--price {
+  width: 120px;
+  text-align: right;
+  height: 34px;
+  font-size: 1.2rem;
+  padding-left: 18px;
+}
+
+/* #clear eliminado */
+.input--qty::placeholder {
+  color: rgba(0, 0, 0, .45);
+  opacity: 1;
+}
+
+:root[data-theme="dark"] .theme-pro .input--qty::placeholder {
+  color: rgba(255, 255, 255, .55);
+}
+
+.price-wrap {
+  position: relative;
+}
+
+.price-wrap .price-prefix {
+  position: absolute;
+  left: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.1rem;
+  color: rgba(0, 0, 0, .45);
+  pointer-events: none;
+}
+
+:root[data-theme="dark"] .theme-pro .price-wrap .price-prefix {
+  color: rgba(255, 255, 255, .65);
+}
+
+.recargo-label {
+  position: absolute;
+  left: 50%;
+  bottom: 100%;
+  transform: translateX(-50%);
+  margin-bottom: 8px;
+  padding: 2px 8px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  color: #fee2e2;
+  background: #b91c1c;
+  border-radius: 999px;
+  text-transform: uppercase;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, .4);
+  pointer-events: none;
+  white-space: nowrap;
+  z-index: 10;
+}
+
+.recargo-label.hidden {
+  display: none;
+}
+
+.search-wrap #suggestions {
+  position: absolute;
+  top: 100%;
+  margin-top: 4px;
+}
+
+.search-wrap #suggestions .suggestions-list {
+  top: 0;
+  width: 100%;
+}
 
 /* Encabezados de search sin bordes redondeados */
-section.search-wrap, .search-wrap .card { border-radius:0; }
+section.search-wrap,
+.search-wrap .card {
+  border-radius: 0;
+}
 
 /* ---------- Columnas del ticket (6 columnas) ---------- */
 .lines-head,
-.ticket-line{
-  display:grid;
-  grid-template-columns:110px 1fr 170px 120px 140px 40px; /* CÓDIGO | PRODUCTO | CANTIDAD | PRECIO | SUBTOTAL | X */
-  column-gap:12px; align-items:center;
+.ticket-line {
+  display: grid;
+  grid-template-columns: minmax(90px, 130px) 1fr minmax(140px, 220px) minmax(100px, 160px) minmax(110px, 180px) 40px;
+  column-gap: 12px;
+  align-items: center;
+}
+
+@media (max-width: 1024px) and (max-height: 768px) {
+  .ticket-header {
+    font-size: .95rem;
+  }
+
+  .ticket-grid {
+    font-size: .9rem;
+  }
+
+  .lines-head,
+  .ticket-line {
+    column-gap: 6px;
+  }
+
+  .ticket-id .input {
+    font-size: .95rem;
+  }
+
+  .input--short {
+    font-size: .95rem;
+  }
+
+  .input--qty {
+    font-size: .95rem;
+  }
+
+  .lines-head {
+    padding: 8px 12px;
+  }
 }
 
 /* Encabezado fijo y alineado */
-.lines-head{
-  position:sticky; top:0; z-index:1;
-  padding:10px 16px; background:var(--card); border-bottom:1px solid var(--border);
-  font-size:12px; color:var(--text-weak); text-transform:uppercase; letter-spacing:.6px;
+.lines-head {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 10px 16px;
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+  font-size: 1.2rem;
+  color: var(--text-weak);
+  text-transform: uppercase;
+  letter-spacing: .6px;
 }
-.lines-head .col-code  { text-align:left; }
-.lines-head .col-name  { text-align:left; }
-.lines-head .col-qty   { text-align:center; }
-.lines-head .col-price { text-align:right; }
-.lines-head .col-sub   { text-align:right; }
+
+:root[data-theme="light"] .theme-pro .lines-head {
+  color: #000 !important;
+}
+
+.lines-head .col-code {
+  text-align: left;
+}
+
+.lines-head .col-name {
+  text-align: left;
+}
+
+.lines-head .col-qty {
+  text-align: center;
+}
+
+.lines-head .col-price {
+  text-align: right;
+}
+
+.lines-head .col-sub {
+  text-align: right;
+}
 
 /* Filas */
-.ticket-line { padding:10px 16px; border-top:1px solid var(--border); }
-.l-code  { text-align:left;  font-variant-numeric:tabular-nums; }
-.l-name  { text-align:left;  overflow:hidden; white-space:nowrap; text-overflow:ellipsis; }
-.l-qty   { display:flex; align-items:center; justify-content:center; gap:6px; }
-.l-price { text-align:right; font-variant-numeric:tabular-nums; }
-.l-sub   { text-align:right; font-variant-numeric:tabular-nums; font-weight:600; }
-.l-del   { justify-self:end; width:28px; height:28px; border:none; background:transparent; cursor:pointer; color:#f55; }
+.ticket-line {
+  padding: 6px 10px;
+  border-top: 1px solid var(--border);
+}
+
+.l-code {
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+
+.l-name {
+  text-align: left;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.l-qty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.l-price {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.l-sub {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.l-del {
+  justify-self: end;
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #f55;
+}
 
 /* Controles de cantidad */
-.qty-dec, .qty-inc {
-  min-width:28px; height:28px;
-  border:1px solid rgba(0,0,0,.15); background:#f7f7f7; border-radius:6px; cursor:pointer;
+.qty-dec,
+.qty-inc {
+  min-width: 28px;
+  height: 28px;
+  border: 1px solid rgba(0, 0, 0, .15);
+  background: #f7f7f7;
+  border-radius: 6px;
+  cursor: pointer;
 }
+
 .qty-input {
-  width:56px; height:28px; text-align:center; border:1px solid rgba(0,0,0,.15); border-radius:6px;
+  width: 56px;
+  height: 28px;
+  text-align: center;
+  border: 1px solid rgba(0, 0, 0, .15);
+  border-radius: 6px;
 }
 
 /* ---------- Footer: total + confirmar ---------- */
-.footer-actions { display:flex; align-items:center; gap:12px; justify-content:flex-end; padding:6px 0; }
-#total-chip{
-  display:inline-flex; align-items:center; gap:8px; padding:6px 10px;
-  border-radius:10px; background:#111; color:#fff; font-weight:600; font-variant-numeric:tabular-nums;
+.footer-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: flex-end;
+  padding: 6px 0;
 }
-#total-chip .label{ opacity:.8; font-weight:500; }
-#total-chip .value{ font-size:1.05rem; }
+
+#total-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  background: var(--muted);
+  color: #fff;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+#total-chip .label {
+  opacity: .8;
+  font-weight: 500;
+}
+
+#total-chip .value {
+  font-size: 1.05rem;
+}
 
 /* ---------- Modal: Tickets (lista larga y hover) ---------- */
-#tickets-modal .modal-card { width:min(900px,92vw); max-height:90vh; }
-#tickets-modal .modal-body { max-height:80vh; overflow:auto; } /* scroll dentro del modal */
+#tickets-modal .modal-card {
+  width: min(900px, 92vw);
+  max-height: 90vh;
+}
 
-#tickets-list { max-height:60vh; overflow:auto; }
-.tickets-list { border:1px solid var(--border); border-radius:12px; overflow:hidden; background:var(--card); }
+#tickets-modal .modal-body {
+  max-height: 80vh;
+  overflow: auto;
+}
+
+/* scroll dentro del modal */
+
+#tickets-list {
+  max-height: 60vh;
+  overflow: auto;
+}
+
+.tickets-list {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--card);
+}
 
 /* Si usás tarjetas de lista custom */
-.ticket-item{
-  display:grid;
-  grid-template-columns:110px 170px 1fr 140px 120px;
-  gap:10px; align-items:center; height:52px; padding:0 12px;
-  border-top:1px solid var(--border); cursor:pointer;
+.ticket-item {
+  display: grid;
+  grid-template-columns: 110px 170px 1fr 140px 120px;
+  gap: 10px;
+  align-items: center;
+  height: 52px;
+  padding: 0 12px;
+  border-top: 1px solid var(--border);
+  cursor: pointer;
 }
-.ticket-item:first-child{ border-top:0; }
-.ticket-item:hover{ background: color-mix(in oklab, var(--accent) 10%, transparent); }
+
+.ticket-item:first-child {
+  border-top: 0;
+}
+
+.ticket-item:hover {
+  background: color-mix(in oklab, var(--accent) 10%, transparent);
+}
 
 /* Si usás tabla dentro del modal */
-#tickets-list table tbody tr { transition: background .15s, transform .05s; cursor:pointer; }
+#tickets-list table tbody tr {
+  transition: background .15s, transform .05s;
+  cursor: pointer;
+}
+
 #tickets-list table tbody tr:hover {
   background: color-mix(in oklab, var(--accent) 12%, transparent);
   transform: translateY(-1px);
 }
 
-.ticket-no    { font-weight:700; white-space:nowrap; }
-.ticket-date  { color:var(--text-weak); white-space:nowrap; }
-.ticket-content{ overflow:hidden; text-overflow:ellipsis; white-space:nowrap; color:var(--text-weak); }
-.ticket-pay   { white-space:nowrap; font-weight:600; }
-.ticket-total { text-align:right; white-space:nowrap; font-weight:700; }
+.ticket-no {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.ticket-date {
+  color: var(--text-weak);
+  white-space: nowrap;
+}
+
+.ticket-content {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--text-weak);
+}
+
+.ticket-pay {
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.ticket-total {
+  text-align: right;
+  white-space: nowrap;
+  font-weight: 700;
+}
 
 /* ---------- Pay modal (compacto) ---------- */
-.pay-grid{ display:grid; grid-template-columns: repeat(2, minmax(220px,1fr)); gap:14px; }
+.pay-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+#pay-modal {
+  z-index: 100000;
+}
+
+.pos-pay-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 99990;
+  background: rgba(0, 0, 0, .45);
+}
+
 /* ===== Modal de Métodos de Pago (#pay-modal) ===== */
 
 #pay-modal {
@@ -123,10 +1179,9 @@ section.search-wrap, .search-wrap .card { border-radius:0; }
   display: flex;
   align-items: center;
   justify-content: center;
-  z-index: 100;
-  background: rgba(0, 0, 0, 0.55);
-  backdrop-filter: blur(4px);
-  transition: opacity 0.25s ease;
+  z-index: 100000;
+  background: transparent;
+  transition: opacity 0s;
 }
 
 #pay-modal.hidden {
@@ -135,27 +1190,24 @@ section.search-wrap, .search-wrap .card { border-radius:0; }
 }
 
 #pay-modal .modal-card {
-  background: #1f1f1f;
+  background: var(--panel);
   color: #fff;
-  width: min(540px, 92vw);
+  width: min(680px, 92vw);
   border-radius: 16px;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .25);
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  animation: payPop 0.25s ease;
+  animation: none;
 }
 
-@keyframes payPop {
-  from { transform: scale(0.96); opacity: 0; }
-  to { transform: scale(1); opacity: 1; }
-}
+/* Animación deshabilitada para rendimiento */
 
 /* ---------- Header ---------- */
 #pay-modal .modal-header {
-  background: #2a2a2a;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-  padding: 14px 18px;
+  background: linear-gradient(180deg, #1b0e2b 0%, #130a22 100%);
+  border-bottom: 1px solid rgba(139, 92, 246, 0.35);
+  padding: 16px 20px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -176,72 +1228,170 @@ section.search-wrap, .search-wrap .card { border-radius:0; }
   transition: color 0.2s;
 }
 
-#pay-modal .modal-close:hover { color: #fff; }
+#pay-modal .modal-close:hover {
+  color: #fff;
+}
 
 /* ---------- Cuerpo ---------- */
 #pay-modal .modal-body {
-  padding: 18px 20px;
+  padding: 20px 22px;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 18px;
 }
 
 /* grilla principal */
 .pay-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 12px;
+  grid-template-columns: repeat(2, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.pay-grid #pago-efectivo {
+  grid-column: 1 / -1;
+}
+
+.cash-input-prefix {
+  position: relative;
+}
+
+.cash-input-prefix .prefix {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-weight: 700;
+  color: var(--text);
+  pointer-events: none;
+}
+
+.cash-input-prefix input {
+  padding-left: 30px !important;
+}
+
+.cash-input-prefix input.error {
+  border: 2px solid #f97373;
+  box-shadow: 0 0 0 2px rgba(248, 113, 113, 0.5);
+}
+
+#pago-efectivo label {
+  font-size: .9rem;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--text-weak);
+}
+
+#efectivo-recibido {
+  font-size: 1.6rem !important;
+  font-weight: 800;
+  letter-spacing: .04em;
+  height: 48px;
+  box-sizing: border-box;
+}
+
+#efectivo-cambio {
+  font-size: 1.9rem !important;
+  font-weight: 900;
+  letter-spacing: .06em;
+  text-align: right;
+  background: color-mix(in oklab, var(--accent) 28%, #020617);
+  color: #f9fafb;
+  border-radius: 12px;
+  border: 2px solid color-mix(in oklab, var(--accent) 60%, transparent);
+  height: 48px;
+  box-sizing: border-box;
+}
+
+:root[data-theme="light"] .theme-pro #efectivo-cambio {
+  background: color-mix(in oklab, var(--accent) 4%, #ffffff);
+  color: #111827;
+  border-color: color-mix(in oklab, var(--accent) 30%, #e5e7eb);
 }
 
 /* cada método de pago */
+.pay-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 12px;
+}
+
 .pay-item {
   display: flex;
+  flex-direction: row;
   align-items: center;
-  gap: 10px;
-  padding: 12px 14px;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  border-radius: 12px;
-  background: rgba(255, 255, 255, 0.06);
-  color: #fff;
+  justify-content: flex-start;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--surface);
+  color: var(--text);
   cursor: pointer;
-  transition: all 0.2s ease;
-  font-weight: 500;
-  user-select: none;
+  position: relative;
 }
 
-.pay-item .ico .svg {
-  width: 24px;
-  height: 24px;
-  fill: currentColor;
-  opacity: 0.9;
+.pay-item .ico {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--muted);
+  border-radius: 4px;
+  color: var(--text-weak);
 }
 
-.pay-item .kbd {
-  font-size: 0.8rem;
-  padding: 0.1rem 0.4rem;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  border-radius: 6px;
-  color: #fff;
-  background: rgba(255, 255, 255, 0.1);
+.pay-item .ico svg {
+  width: 30px;
+  height: 30px;
+  stroke-width: 1.8;
 }
 
 .pay-item .label {
-  flex: 1;
-  font-weight: 600;
+  font-weight: 800;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+.pay-item .kbd {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  font-size: 0.75rem;
+  opacity: 1;
+  background: var(--muted);
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-weight: 700;
+  border: 1px solid var(--border);
   color: #fff;
 }
 
-.pay-item:hover {
-  background: rgba(255, 255, 255, 0.12);
-  border-color: rgba(255, 255, 255, 0.4);
+:root[data-theme="light"] .pay-item .kbd {
+  color: #000;
 }
 
-/* seleccionado */
 .pay-item[aria-pressed="true"] {
-  background: rgba(59, 130, 246, 0.25);
-  border-color: #3b82f6;
-  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25);
+  background: color-mix(in oklab, var(--primary) 10%, var(--surface));
+  border-color: var(--primary) !important;
 }
+
+.pay-item[aria-pressed="true"] .ico {
+  background: var(--primary);
+  color: white;
+}
+
+@media (max-width: 480px) {
+  .pay-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
 
 /* ---------- Footer ---------- */
 #pay-modal .modal-footer {
@@ -250,32 +1400,24 @@ section.search-wrap, .search-wrap .card { border-radius:0; }
   justify-content: flex-end;
   align-items: center;
   gap: 12px;
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
-  background: #2a2a2a;
+  border-top: 1px solid var(--border);
+  background: color-mix(in oklab, var(--panel) 96%, white 4%);
 }
 
 #pay-modal .btn {
-  background: #3b82f6;
+  background: var(--primary);
   color: #fff;
-  font-weight: 700;
-  border: none;
-  border-radius: 8px;
-  padding: 10px 20px;
+  font-weight: 600;
+  border-radius: 4px;
+  border: 1px solid var(--primary);
+  padding: 6px 12px;
   cursor: pointer;
-  transition: background 0.2s;
-}
-
-#pay-modal .btn:hover {
-  background: #2563eb;
 }
 
 #pay-modal .btn-ghost {
-  background: rgba(255, 255, 255, 0.1);
-  color: rgba(255, 255, 255, 0.85);
-}
-
-#pay-modal .btn-ghost:hover {
-  background: rgba(255, 255, 255, 0.2);
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid var(--border);
 }
 
 /* Responsive */
@@ -283,87 +1425,362 @@ section.search-wrap, .search-wrap .card { border-radius:0; }
   .pay-grid {
     grid-template-columns: 1fr;
   }
-}
-/* Tabla del modal de tickets con columna PAGO */
-#tickets-list thead th:nth-child(1){ width:90px; }   /* N# */
-#tickets-list thead th:nth-child(2){ width:160px; }  /* FECHA */
-#tickets-list thead th:nth-child(3){ width:160px; }  /* USUARIO */
-#tickets-list thead th:nth-child(4){ width:120px; }  /* PAGO */
-#tickets-list thead th:nth-child(6){ width:120px; }  /* TOTAL */
 
-#tickets-list .pago-cell{
+  .pay-item {
+    min-height: 72px;
+  }
+}
+
+#pago-mixto {
+  display: grid;
+  gap: 10px;
+}
+
+:root:not([data-theme="light"]) #pago-mixto .mixto-row select,
+:root:not([data-theme="light"]) #pago-mixto .mixto-row input {
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+#mixto-msg {
+  font-weight: 800;
+}
+
+#cc-modal .modal-card,
+#cc-new-modal .modal-card,
+#cc-pay-modal .modal-card,
+#salida-modal .modal-card {
+  width: min(520px, 94vw);
+  max-width: 94vw;
+}
+
+#cc-payments-modal .modal-card {
+  width: 50vw;
+  height: 50vh;
+  max-width: 50vw;
+  max-height: 50vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#cc-modal .modal-body,
+#cc-new-modal .modal-body,
+#cc-pay-modal .modal-body,
+#salida-modal .modal-body {
+  padding: 22px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+#cc-payments-modal .modal-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+#cc-payments-modal .table-container {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+}
+
+:root[data-theme="light"] .theme-pro #cc-list .cc-row .btn-ghost:hover {
+  color: #ffffff;
+}
+
+:root[data-theme="light"] .theme-pro #cc-list .cc-row .btn-ghost.danger:hover {
+  background: #000000;
+  border-color: #000000;
+  color: #ffffff;
+}
+
+:root[data-theme="light"] .theme-pro #cc-list .cc-row .btn[data-act="add"],
+:root[data-theme="light"] .theme-pro #cc-list .cc-row .btn[data-act="pay"] {
+  color: #000000;
+}
+
+:root[data-theme="light"] .theme-pro #cc-list .cc-row .btn[data-act="add"]:hover,
+:root[data-theme="light"] .theme-pro #cc-list .cc-row .btn[data-act="pay"]:hover {
+  color: #000000;
+}
+
+#cc-pay-modal .modal-header h3 {
+  font-size: 1.25rem;
+}
+
+#cc-pay-modal #cc-pay-client {
+  margin-bottom: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+#cc-pay-modal label[for="cc-pay-amount"] {
+  font-size: .95rem;
+  font-weight: 600;
+}
+
+#cc-pay-modal #cc-pay-amount {
+  font-size: 1.4rem;
+  padding: 10px 10px;
+  width: 100%;
+  max-width: 100%;
+  text-align: right;
+  letter-spacing: .04em;
+}
+
+/* Tabla del modal de tickets con columna PAGO */
+#tickets-list thead th:nth-child(1) {
+  width: 90px;
+}
+
+/* N# */
+#tickets-list thead th:nth-child(2) {
+  width: 160px;
+}
+
+/* FECHA */
+#tickets-list thead th:nth-child(3) {
+  width: 160px;
+}
+
+/* USUARIO */
+#tickets-list thead th:nth-child(4) {
+  width: 120px;
+}
+
+/* PAGO */
+#tickets-list thead th:nth-child(6) {
+  width: 120px;
+}
+
+/* TOTAL */
+
+#tickets-list .pago-cell {
   font-weight: 700;
   text-transform: uppercase;
   white-space: nowrap;
 }
-#tickets-list .venta-cell{
+
+#tickets-list .venta-cell {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
   color: var(--text-weak, #9ca3af);
 }
-#tickets-list .total-cell{
+
+#tickets-list .total-cell {
   text-align: right;
   font-variant-numeric: tabular-nums;
   font-weight: 700;
 }
 
 /* ---------- Responsive ---------- */
-@media (max-width:860px){
-  .lines-head, .ticket-line{
-    grid-template-columns:86px 1fr 150px 100px 110px 32px;
+@media (max-width:860px) {
+
+  .lines-head,
+  .ticket-line {
+    grid-template-columns: 108px 1fr 188px 125px 135px 40px;
   }
 }
-@media (max-width:560px){
-  .lines-head{ display:none; }
-  .ticket-line{
-    grid-template-columns:86px 1fr 1fr;
-    row-gap:6px;
+
+@media (max-width:560px) {
+  .lines-head {
+    display: none;
   }
-  .l-qty  { grid-column:1; justify-content:flex-start; }
-  .l-price{ grid-column:2; text-align:left; }
-  .l-sub  { grid-column:3; text-align:right; }
-  .l-del  { grid-column:3; justify-self:end; }
+
+  .ticket-line {
+    grid-template-columns: 86px 1fr 1fr;
+    row-gap: 6px;
+  }
+
+  .l-qty {
+    grid-column: 1;
+    justify-content: flex-start;
+  }
+
+  .l-price {
+    grid-column: 2;
+    text-align: left;
+  }
+
+  .l-sub {
+    grid-column: 3;
+    text-align: right;
+  }
+
+  .l-del {
+    grid-column: 3;
+    justify-self: end;
+  }
 }
 
 /* ===== Modal Tickets (lista simple) ===== */
-#tickets-modal .modal-card { width:min(900px, 94vw); max-height:90vh; }
-#tickets-modal .modal-body { max-height:80vh; overflow:auto; }
+#tickets-modal .modal-card {
+  width: min(960px, 94vw);
+  height: min(86vh, 640px);
+  display: flex;
+  flex-direction: column;
+}
 
-#tickets-list { max-height:65vh; overflow:auto; border:1px solid var(--border); border-radius:12px; background:var(--card); }
+#tickets-modal .modal-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+#tickets-modal .tickets-left {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#tickets-modal .tickets-toolbar {
+  display: flex;
+  gap: 8px;
+}
+
+#tickets-modal .tickets-toolbar #tickets-search,
+#tickets-modal .tickets-toolbar #tickets-search-product {
+  flex: 1 1 0;
+}
+
+#tickets-modal .tickets-toolbar #tickets-search {
+  max-width: none;
+}
+
+#tickets-list {
+  flex: 1 1 auto;
+  min-height: 0;
+  max-height: none;
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--card);
+}
 
 /* Tabla con header: N#, FECHA, USUARIO, VENTA, TOTAL */
-#tickets-list table{ width:100%; border-collapse:collapse; table-layout:fixed; }
-#tickets-list thead th{
-  position:sticky; top:0; z-index:1;
-  background: linear-gradient(90deg, var(--primary-700), var(--accent));
-  color:#fff; font-size:12px; text-transform:uppercase; letter-spacing:.5px;
-  text-align:left; padding:10px 12px;
+#tickets-list table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
 }
-#tickets-list thead th:nth-child(1){ width:90px; }   /* N# */
-#tickets-list thead th:nth-child(2){ width:160px; }  /* FECHA */
-#tickets-list thead th:nth-child(3){ width:160px; }  /* USUARIO */
-#tickets-list thead th:nth-child(5){ width:120px; }  /* TOTAL */
 
-#tickets-list tbody td{ padding:10px 12px; border-top:1px solid var(--border); vertical-align:middle; }
-#tickets-list tbody tr{ transition:background .15s, transform .05s; cursor:pointer; }
-#tickets-list tbody tr:hover{ background: color-mix(in oklab, var(--accent) 12%, transparent); transform: translateY(-1px); }
-#tickets-list tbody tr.active{ outline:2px solid var(--ring); }
+#tickets-list thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #2e1a5f;
+  /* violeta oscuro, color liso */
+  color: #fff;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  text-align: left;
+  padding: 10px 12px;
+}
 
-#tickets-list .venta-cell{
-  white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+#tickets-list thead th:nth-child(1) {
+  width: 90px;
+}
+
+/* N# */
+#tickets-list thead th:nth-child(2) {
+  width: 160px;
+}
+
+/* FECHA */
+#tickets-list thead th:nth-child(3) {
+  width: 160px;
+}
+
+/* USUARIO */
+#tickets-list thead th:nth-child(5) {
+  width: 120px;
+}
+
+/* TOTAL */
+
+#tickets-list tbody td {
+  padding: 10px 12px;
+  border-top: 1px solid var(--border);
+  vertical-align: middle;
+  background: transparent;
+  color: var(--text);
+}
+
+#tickets-list tbody tr {
+  cursor: pointer;
+}
+
+#tickets-list tbody tr.active {
+  outline: 2px solid var(--ring);
+}
+
+#tickets-list .venta-cell {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
   color: var(--text-weak);
 }
 
 /* Total a la derecha con cifras monoespaciadas */
-#tickets-list .total-cell{
-  text-align:right; font-weight:700; font-variant-numeric: tabular-nums;
+#tickets-list .total-cell {
+  text-align: right;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 1024px) and (max-height: 768px) {
+  #tickets-modal #tickets-list thead th:nth-child(3) {
+    width: 120px;
+  }
+
+  #tickets-modal #tickets-list tbody td:nth-child(3) {
+    width: 120px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+#tickets-modal #tickets-list thead th:last-child {
+  text-align: right !important;
+}
+
+#tickets-modal #tickets-list tbody td:last-child {
+  text-align: right !important;
+}
+
+#tickets-modal #tickets-list .total-cell {
+  text-align: right !important;
+}
+
+#tickets-modal #tickets-list thead th:nth-child(6) {
+  width: 120px;
 }
 
 /* Botón tacho opcional */
-.td-trash{ text-align:center; width:48px; }
-.btn-trash{ display:none; background:transparent; border:none; color:#f66; cursor:pointer; font-size:1.05rem; }
-#tickets-list tbody tr:hover .btn-trash{ display:inline-block; }
+.td-trash {
+  text-align: center;
+  width: 48px;
+}
+
+.btn-trash {
+  background: transparent;
+  border: none;
+  color: #f66;
+  cursor: pointer;
+  font-size: 1.05rem;
+}
 
 /* ===== Ticket layout ===== */
 
@@ -376,24 +1793,26 @@ section.search-wrap, .search-wrap .card { border-radius:0; }
 /* Cabecera + filas comparten el mismo grid */
 .ticket-grid {
   display: grid;
-  grid-template-columns: 120px 1fr 120px 120px 140px; /* [CODIGO][PRODUCTO][CANT][PRECIO][SUBTOTAL] */
+  grid-template-columns: minmax(120px, 180px) 1fr 48px minmax(160px, 240px) minmax(100px, 160px) minmax(110px, 180px);
   align-items: center;
   gap: .5rem;
 }
 
 .ticket-header {
   font-weight: 600;
-  font-size: .9rem;
+  font-size: 1.2rem;
   text-transform: uppercase;
   letter-spacing: .02em;
-  padding: .5rem .75rem;
-  border-bottom: 1px solid var(--border, #e5e7eb);
+  min-height: 56px;
+  padding: 10px 16px;
+  border-bottom: none;
   color: var(--muted-fg, #6b7280);
 }
 
 .ticket-row {
-  padding: .5rem .75rem;
-  border-bottom: 1px dashed var(--border, #e5e7eb);
+  min-height: 56px;
+  padding: 10px 16px;
+  border-bottom: none;
 }
 
 .ticket-row:hover {
@@ -403,7 +1822,7 @@ section.search-wrap, .search-wrap .card { border-radius:0; }
 /* Columnas */
 .ticket-grid .col.code {
   font-variant-numeric: tabular-nums;
-  color: var(--fg, #111827);
+  color: var(--text);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -418,6 +1837,8 @@ section.search-wrap, .search-wrap .card { border-radius:0; }
 .ticket-grid .col.qty {
   display: flex;
   align-items: center;
+  position: relative;
+  justify-content: center;
 }
 
 .ticket-grid .col.unit,
@@ -433,6 +1854,8 @@ section.search-wrap, .search-wrap .card { border-radius:0; }
   border: 1px solid var(--border, #d1d5db);
   border-radius: .5rem;
   font-variant-numeric: tabular-nums;
+  font-size: 1.2rem;
+  height: 34px;
 }
 
 /* Estado vacío */
@@ -446,48 +1869,75 @@ section.search-wrap, .search-wrap .card { border-radius:0; }
   font-variant-numeric: tabular-nums;
   font-weight: 700;
 }
+
+.footer-datetime,
+#footer-datetime {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
 /* ======= Estilo del texto MODIFICANDO (footer) ======= */
 .footer-status {
-  color: #ffe600;          /* color del texto */
-  font-weight: 900;        /* grosor */
-  font-size: 1.2rem;       /* tamaño */
+  color: #ffe600;
+  font-weight: 900;
+  /* grosor */
+  font-size: 1.2rem;
+  /* tamaño */
   text-transform: uppercase;
 
   letter-spacing: 1px;
 }
+
 /* ======== Estilo del contenedor del ticket ======== */
 .ticket-id {
-  display: flex;              /* pone el label y el input en la misma línea */
-  align-items: center;        /* centra verticalmente */
-  gap: 10px;                  /* espacio entre label e input */
+  display: flex;
+  /* pone el label y el input en la misma línea */
+  align-items: center;
+  /* centra verticalmente */
+  gap: 10px;
+  /* espacio entre label e input */
 }
 
 /* ======== Contenedor del ticket ======== */
 .ticket-id {
   display: flex;
-  align-items: center;        /* centra verticalmente */
-  gap: 10px;                  /* espacio entre label e input */
+  align-items: center;
+  gap: 10px;
 }
 
 /* ======== Texto "Ticket Nº (modificando)" ======== */
 .ticket-id #ticket-label {
   display: flex;
-  align-items: center;        /* alinea internamente el texto */
+  align-items: center;
+  /* alinea internamente el texto */
   font-weight: 900;
   color: #ffe600;
   font-size: 1.2rem;
   letter-spacing: 0.5px;
   text-transform: uppercase;
-  line-height: 1;             /* quita espacio extra arriba/abajo */
-  white-space: nowrap;        /* evita saltos de línea */
-  margin: 0;                  /* asegura que no haya margen por defecto */
-  padding: 2px 0 0 0;         /* ajustá el primer valor (2px) si querés bajarlo o subirlo un poco */
+  height: 34px;
+  line-height: 34px;
+  white-space: nowrap;
+  /* evita saltos de línea */
+  margin: 0;
+  padding: 0;
 }
 
 /* ===== Modo edición ===== */
 .ticket-id #ticket-label.editing {
-  color: #ffcc00;
-  text-shadow: 0 0 8px #ffcc00;
+  color: var(--text);
+  text-shadow: none;
+}
+
+:root[data-theme="light"] .theme-pro #edit-indicator,
+:root[data-theme="light"] .theme-pro .footer-status {
+  color: #ef4444;
+}
+
+:root[data-theme="light"] .theme-pro .cm-input {
+  background: #ffffff;
+  color: #111827;
+  border: 1px solid #d1d5db;
 }
 
 
@@ -499,29 +1949,104 @@ section.search-wrap, .search-wrap .card { border-radius:0; }
 /* ===== Productos en el ticket (texto blanco, layout prolijo) ===== */
 .ticket-lines,
 .ticket-header,
-.ticket-row { background: transparent; }
+.ticket-row {
+  background: transparent;
+}
 
 .ticket-header.ticket-grid .col,
 .ticket-row.ticket-grid .col {
-  color: #fff;                 /* texto blanco para visibilidad */
+  color: var(--text);
+}
+
+/* Barras en la columna Cantidad (header y filas) */
+.ticket-header.ticket-grid .col.qty {
+  text-align: center;
+  padding: 0 12px;
+}
+
+/* Sin pseudo-barras internas en CANTIDAD para mantener líneas de columna rectas */
+
+.ticket-row.ticket-grid .col.qty .qty-ctrl {
+  gap: 8px;
 }
 
 .ticket-header.ticket-grid {
-  border-bottom: 1px solid rgba(255,255,255,.18);
-  color: rgba(255,255,255,.8);
+  border-bottom: 1px solid var(--border);
+  color: var(--text-weak);
 }
 
 .ticket-row.ticket-grid {
-  border-top: 1px solid rgba(255,255,255,.12);
-  padding: 10px 12px;
+  border-top: 1px solid var(--border);
+  padding: 2px 6px;
+  min-height: 20px;
+}
+
+/* Aumentar tamaño de texto en las líneas del ticket */
+.ticket-row.ticket-grid .col {
+  font-size: .98rem;
+  line-height: 1;
+}
+
+.ticket-header.ticket-grid .col,
+.ticket-row.ticket-grid .col {
+  align-self: center;
+  display: flex;
+  align-items: center;
+}
+
+.ticket-row.ticket-grid .col {
+  display: flex;
+  align-items: center;
+}
+
+/* Separadores verticales entre columnas (header + filas) */
+.ticket-header.ticket-grid .col:not(:last-child),
+.ticket-row.ticket-grid .col:not(:last-child) {
+  border-right: 1px solid var(--border);
+  padding-right: .5rem;
+}
+
+/* Quitar separador entre PRODUCTO y BORRAR */
+.ticket-header.ticket-grid .col.name,
+.ticket-row.ticket-grid .col.name {
+  border-right: none !important;
+}
+
+/* Evitar barras extra alrededor de Cantidad: controlar solo las internas */
+.ticket-grid .col.del {
+  text-align: center;
 }
 
 /* columnas */
-.ticket-grid .col.code  { text-align: left;  font-variant-numeric: tabular-nums; }
-.ticket-grid .col.name  { text-align: left;  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.ticket-grid .col.qty   { text-align: center; }
-.ticket-grid .col.unit  { text-align: right; font-variant-numeric: tabular-nums; }
-.ticket-grid .col.sub   { text-align: right; font-variant-numeric: tabular-nums; font-weight: 700; }
+.ticket-grid .col.code {
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+
+.ticket-grid .col.name {
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ticket-grid .col.qty {
+  text-align: center;
+}
+
+.ticket-grid .col.unit {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.ticket-grid .col.sub {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
+/* Márgenes y centrado para buscador y botón Abrir */
+/* revert: se mantienen estilos originales del buscador y ticket */
 
 /* Controles de cantidad (+/-) */
 .qty-ctrl {
@@ -533,9 +2058,9 @@ section.search-wrap, .search-wrap .card { border-radius:0; }
 .qty-btn {
   min-width: 28px;
   height: 28px;
-  border: 1px solid rgba(255,255,255,.25);
-  background: rgba(255,255,255,.08);
-  color: #fff;
+  border: 1px solid var(--border);
+  background: color-mix(in oklab, var(--panel) 92%, white 8%);
+  color: var(--text);
   border-radius: 6px;
   line-height: 1;
   font-weight: 700;
@@ -547,15 +2072,60 @@ section.search-wrap, .search-wrap .card { border-radius:0; }
   transform: translateY(1px);
 }
 
+.ticket-grid .col.del {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-del {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: none;
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 12px;
+  line-height: 1;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background .2s ease, transform .2s ease, color .2s ease;
+}
+
+.btn-del svg {
+  width: 26px;
+  height: 26px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.8;
+}
+
+.btn-del:hover {
+  background: color-mix(in oklab, var(--accent) 12%, var(--surface));
+  color: var(--accent);
+}
+
+.btn-del:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.btn-del:active {
+  transform: translateY(1px);
+}
+
 .qty-input {
   width: 60px;
-  height: 28px;
+  height: 34px;
   text-align: center;
-  border: 1px solid rgba(255,255,255,.25);
-  background: rgba(255,255,255,.06);
-  color: #fff;
+  border: 1px solid var(--border);
+  background: var(--input-bg);
+  color: var(--text);
   border-radius: 6px;
   font-variant-numeric: tabular-nums;
+  font-size: 1.2rem;
 }
 
 /* Total junto al botón Confirmar */
@@ -563,13 +2133,20 @@ section.search-wrap, .search-wrap .card { border-radius:0; }
   margin-right: 12px;
   font-weight: 800;
   font-variant-numeric: tabular-nums;
-  color: #fff;
+  color: #ffe600;
 }
 
 /* ===== Ticket: textos blancos y SIN hover ===== */
 .ticket-header.ticket-grid .col,
 .ticket-row.ticket-grid .col {
-  color: #fff;
+  color: var(--text);
+}
+
+/* Botones globales en mayúscula */
+button,
+.btn,
+.btn-ghost {
+  text-transform: uppercase !important;
 }
 
 /* borrar cualquier hover heredado */
@@ -577,3 +2154,1440 @@ section.search-wrap, .search-wrap .card { border-radius:0; }
   background: transparent !important;
 }
 
+/* ==== Ticket: apagar cualquier highlight/outline amarillo de controles internos ==== */
+.ticket-lines :is(button, [role="button"], a, input, select, textarea):focus,
+.ticket-lines :is(button, [role="button"], a, input, select, textarea):focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Firefox */
+.ticket-lines :is(button, a, input, select, textarea):-moz-focusring {
+  outline: none !important;
+}
+
+.ticket-lines button::-moz-focus-inner {
+  border: 0;
+}
+
+/* Por si alguna hoja vieja forzaba amarillo vía border/outline color */
+.ticket-lines :is(button, a, input, select, textarea) {
+  outline-color: transparent !important;
+  border-color: inherit;
+}
+
+/* ==== Estilo de selección IGUAL al buscador (pastel suave), sin contornos ==== */
+.ticket-lines .ticket-line.is-active,
+.ticket-lines .ticket-row.is-active,
+.ticket-lines .ticket-line:focus,
+.ticket-lines .ticket-row:focus,
+.ticket-lines .ticket-line:focus-within,
+.ticket-lines .ticket-row:focus-within {
+  position: relative;
+  background: color-mix(in oklab, var(--accent) 15%, transparent) !important;
+  outline: none !important;
+  box-shadow: none !important;
+  transition: background .15s ease;
+}
+
+/* Barra lateral morada para fila activa */
+:root {
+  --ticketBar: color-mix(in oklab, var(--primary) 70%, var(--accent) 30%);
+}
+
+.ticket-lines .ticket-line.is-active::before,
+.ticket-lines .ticket-row.is-active::before,
+.ticket-lines .ticket-line:focus-within::before,
+.ticket-lines .ticket-row:focus-within::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: linear-gradient(180deg,
+      var(--ticketBar),
+      color-mix(in oklab, var(--ticketBar) 70%, var(--bg) 10%));
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+
+/* Hover coherente con el buscador */
+.ticket-lines .ticket-line:hover,
+.ticket-lines .ticket-row:hover {
+  background: color-mix(in oklab, var(--accent) 10%, transparent) !important;
+}
+
+.row-ticket.locked {
+  opacity: 1;
+  cursor: not-allowed;
+}
+
+/* Admin Gate activo: desbloquear visualmente filas y ocultar candado */
+.admin-gate-on .row-ticket.locked {
+  opacity: 1 !important;
+  cursor: pointer !important;
+}
+
+.admin-gate-on .row-ticket .t-id::after {
+  content: '' !important;
+}
+
+/* ==== TOTAL al lado del botón Confirmar ==== */
+.confirm-total {
+  display: inline-block;
+  padding: 6px 14px;
+  margin-right: 12px;
+  font-size: 1.8rem;
+  font-weight: 800;
+  line-height: 1;
+  border-radius: 8px;
+  color: #ffe600;
+  letter-spacing: -0.5px;
+  min-width: 150px;
+  text-align: center;
+}
+
+/* =======================================================
+   CONFIRM MODAL — versión premium POS (estructura real)
+   ======================================================= */
+
+.confirm-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, .45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2147483647;
+  animation: none;
+}
+
+@keyframes confirmFade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.confirm-box {
+  background: var(--panel);
+  color: #fff;
+  width: min(380px, 92vw);
+  padding: 26px 28px;
+  border-radius: 18px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, .45);
+  text-align: center;
+  animation: confirmPop .25s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+@keyframes confirmPop {
+  from {
+    transform: scale(.92);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.confirm-msg {
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: .3px;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.confirm-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.confirm-buttons button {
+  flex: 1;
+  padding: 12px 0;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 10px;
+  cursor: pointer;
+  border: none;
+  transition: all .18s ease;
+}
+
+/* botón NO */
+.confirm-cancel {
+  background: rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.confirm-cancel:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+/* botón SÍ */
+.confirm-ok {
+  background: #ef4444;
+  /* rojo POS */
+  color: #fff;
+  box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.25);
+}
+
+.confirm-ok:hover {
+  background: #dc2626;
+}
+
+/* Light mode: todo texto blanco en confirm → negro */
+[data-theme="light"] .confirm-box {
+  color: #000;
+}
+
+[data-theme="light"] .confirm-msg {
+  color: #000;
+}
+
+[data-theme="light"] .confirm-cancel {
+  color: #000;
+  background: rgba(0, 0, 0, 0.06);
+  border-color: rgba(0, 0, 0, 0.18);
+}
+
+[data-theme="light"] .confirm-ok {
+  color: #000;
+}
+
+/* footer vuelve a su posición fija por defecto (layout.css) */
+
+/* ===========================
+   Modal: Configurar conexión
+   =========================== */
+#server-config-modal .modal-card.server-config-card {
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow-1, 0 18px 60px rgba(0, 0, 0, .55));
+}
+
+#server-config-modal .modal-card {
+  width: min(860px, 96vw) !important;
+}
+
+#server-config-modal .modal-header {
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--border);
+}
+
+#server-config-modal .modal-footer {
+  background: var(--surface-2);
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+#server-config-modal .modal-body {
+  display: grid;
+  gap: 10px;
+}
+
+#server-config-modal .input-prefix {
+  position: relative;
+}
+
+#server-config-modal .input-prefix .prefix {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: .7;
+}
+
+#server-config-modal .input-prefix input {
+  padding-left: 30px;
+}
+
+.modal {
+  opacity: 0;
+  transform: translateY(8px) scale(.98);
+  transition: opacity .25s ease, transform .25s ease;
+}
+
+.modal.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.confirm-overlay {
+  animation: fadeUpIn .25s ease both;
+}
+
+@keyframes fadeUpIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Filas con micro‑interacción y entrada suave */
+.ticket-lines .ticket-row,
+.ticket-lines .ticket-line {
+  transition: background .12s ease;
+}
+
+.ticket-lines .ticket-row:hover,
+.ticket-lines .ticket-line:hover {
+  transform: none;
+}
+
+.ticket-lines .ticket-row.fade-in,
+.ticket-lines .ticket-line.fade-in {
+  animation: none;
+}
+
+@keyframes rowIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ticket-row.ticket-grid {
+  align-items: center;
+}
+
+#tickets-modal {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000000000;
+}
+
+#tickets-modal.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+#tickets-modal .modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100009;
+  background: rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  transition: opacity 0s;
+}
+
+#tickets-modal .modal-card {
+  position: relative;
+  z-index: 100011;
+  transform: none;
+  opacity: 0;
+  transition: opacity 0s;
+}
+
+#tickets-modal.show .modal-backdrop {
+  opacity: 1;
+}
+
+#tickets-modal.show .modal-card {
+  opacity: 1;
+}
+
+#tickets-modal .modal-header {
+  background: linear-gradient(to right, rgba(139, 92, 246, 0.1), rgba(255, 255, 255, 0.02));
+  border-bottom: 1px solid var(--pos-border);
+  padding: 1.5rem 2rem;
+}
+
+#tickets-modal .modal-header .header-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: rgba(139, 92, 246, 0.15);
+  border: 1px solid rgba(139, 92, 246, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a78bfa;
+  font-size: 1.5rem;
+}
+
+#tickets-modal .modal-header .header-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+#tickets-modal .modal-header h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+#tickets-modal .modal-header .modal-subtitle {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin-top: 2px;
+}
+
+#tickets-modal .modal-header .modal-close {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  transition: all 0.2s;
+  cursor: pointer;
+  margin-top: 0;
+}
+
+#tickets-modal .modal-header .modal-close:hover {
+  background: #ef4444;
+  border-color: #ef4444;
+  transform: rotate(90deg);
+}
+
+[data-theme="light"] #tickets-modal .modal-header {
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+[data-theme="light"] #tickets-modal .modal-header h3 {
+  color: #0f172a;
+  font-weight: 800;
+}
+
+[data-theme="light"] #tickets-modal .modal-header .modal-subtitle {
+  color: #64748b;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+[data-theme="light"] #tickets-modal .modal-header .header-icon {
+  background: rgba(0, 0, 0, 0.04);
+  color: #0f172a;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="light"] #tickets-modal .modal-header .modal-close {
+  background: rgba(0, 0, 0, 0.06) !important;
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+  color: #64748b;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+[data-theme="light"] #tickets-modal .modal-header .modal-close:hover {
+  background: #ef4444 !important;
+  border-color: #ef4444 !important;
+  color: #fff !important;
+  transform: rotate(90deg);
+}
+
+#holds-modal {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000000000;
+}
+
+#holds-modal.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+#holds-modal .modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100009;
+  background: rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  transition: opacity 0s;
+}
+
+#holds-modal.show .modal-backdrop {
+  opacity: 1;
+}
+
+#holds-modal.show .modal-card {
+  opacity: 1;
+}
+
+/* === Cierre de caja (index) prioridad altísima === */
+#cierre-modal {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2147483646;
+}
+
+#cierre-modal .modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483645;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+#cierre-modal .modal-card {
+  position: relative;
+  width: min(960px, 95vw);
+  min-height: 70vh;
+  max-height: 95vh;
+  display: flex;
+  flex-direction: column;
+  z-index: 2147483647 !important;
+}
+
+#cierre-modal .modal-body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+}
+
+/* =============================
+   Tema claro profesional (theme-pro)
+   ============================= */
+:root[data-theme="light"] .theme-pro {
+  --bg: #f6f7fb;
+  --card: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f3f5fa;
+  --border: rgba(17, 24, 39, .12);
+  --text: #111827;
+  --text-weak: #4b5563;
+  --primary: #000000;
+  --accent: #db2777;
+  --ring: rgba(124, 58, 237, .22);
+  --fg: #111827;
+  --row-hover: rgba(124, 58, 237, .10);
+  background: var(--bg);
+  color: var(--text);
+}
+
+:root[data-theme="light"] .theme-pro .ticket-head {
+  background: linear-gradient(90deg, color-mix(in oklab, var(--primary) 12%, transparent), color-mix(in oklab, var(--accent) 8%, transparent));
+  border-bottom: 1px solid var(--border);
+}
+
+:root[data-theme="light"] .theme-pro .ticket-header {
+  color: var(--text-weak);
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(90deg, color-mix(in oklab, var(--primary) 8%, transparent), color-mix(in oklab, var(--accent) 6%, transparent));
+}
+
+:root[data-theme="light"] .theme-pro .ticket-header.ticket-grid {
+  border-bottom: 2px solid color-mix(in oklab, var(--primary) 70%, var(--border));
+}
+
+:root[data-theme="light"] .theme-pro .ticket-header.ticket-grid .col {
+  color: var(--primary);
+}
+
+:root[data-theme="light"] .theme-pro .qty-btn {
+  border: 1px solid rgba(17, 24, 39, .18);
+  background: color-mix(in oklab, var(--panel) 90%, white 10%);
+  color: #1f2937;
+}
+
+:root[data-theme="light"] .theme-pro .qty-input {
+  border: 1px solid rgba(17, 24, 39, .16);
+  background: #fff;
+  color: #111827;
+}
+
+:root[data-theme="light"] .theme-pro #tickets-list {
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+
+:root[data-theme="light"] .theme-pro .pos-toast {
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+:root[data-theme="light"] .theme-pro .pos-toast.success {
+  background: color-mix(in oklab, var(--ok) 12%, var(--panel) 88%);
+  border-color: color-mix(in oklab, var(--ok) 70%, var(--border) 30%);
+  box-shadow: 0 10px 30px rgba(22, 163, 74, 0.30);
+}
+
+:root[data-theme="light"] .theme-pro #pay-modal .modal-card {
+  background: var(--card);
+  color: var(--text);
+}
+
+:root[data-theme="light"] .theme-pro #pay-modal .modal-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+:root[data-theme="light"] .theme-pro #pay-modal .modal-footer {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+}
+
+:root[data-theme="light"] .theme-pro .pay-item {
+  background: var(--panel);
+  border: 2px solid var(--border);
+  color: var(--text);
+}
+
+:root[data-theme="light"] .theme-pro .pay-item:hover {
+  box-shadow: 0 0 0 3px var(--ring);
+}
+
+:root[data-theme="light"] .theme-pro #pago-mixto select,
+:root[data-theme="light"] .theme-pro #pago-mixto input {
+  background: #fff;
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+/* Lectura clara de número de ticket y total en tema claro */
+:root[data-theme="light"] .theme-pro #ticket-label {
+  color: var(--primary);
+}
+
+:root[data-theme="light"] .theme-pro .confirm-total {
+  color: var(--primary);
+  border: none;
+  background: transparent;
+}
+
+/* === Modo claro general (sin depender de .theme-pro) === */
+:root[data-theme="light"] #pay-modal .modal-card {
+  background: var(--card);
+  color: var(--text);
+}
+
+:root[data-theme="light"] #pay-modal .modal-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+:root[data-theme="light"] #pay-modal .modal-close {
+  color: #000;
+}
+
+:root[data-theme="light"] #pay-modal .modal-close:hover {
+  color: #222;
+}
+
+:root[data-theme="light"] #pay-modal .modal-footer {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+}
+
+#pay-modal .pay-item.current {
+  box-shadow: 0 0 0 3px var(--ring);
+  border-color: color-mix(in oklab, var(--primary) 60%, black 4%);
+  position: relative;
+}
+
+#pay-modal .pay-item .current-hint {
+  position: absolute;
+  bottom: 6px;
+  right: 6px;
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--accent);
+}
+
+:root[data-theme="light"] .pay-item {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+:root[data-theme="light"] .pay-item:hover {
+  background: #f1f5f9;
+  border-color: #f1f5f9;
+  /* Still no visible "border" change on hover */
+}
+
+:root[data-theme="light"] .pay-item[aria-pressed="true"] {
+  background: color-mix(in oklab, var(--primary) 8%, white);
+  border-color: var(--primary) !important;
+  color: var(--primary);
+}
+
+:root[data-theme="light"] .pay-item[aria-pressed="true"] .ico {
+  background: var(--primary);
+  color: white;
+}
+
+
+:root[data-theme="light"] #pago-mixto .mixto-row select,
+:root[data-theme="light"] #pago-mixto .mixto-row input {
+  background: #fff;
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+:root[data-theme="light"] .pos-pay-backdrop {
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.root[data-theme="light"] #cierre-modal .modal-card .modal-actions #cm-confirm,
+:root[data-theme="light"] #cm-confirm,
+:root[data-theme="light"] .cm-btn.danger {
+  background: #dc2626;
+  color: #fff;
+  border: 1px solid color-mix(in oklab, #dc2626 70%, #000 8%);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05), 0 6px 18px rgba(220, 38, 38, 0.35);
+}
+
+.root[data-theme="light"] #cierre-modal .modal-card .modal-actions #cm-confirm:hover,
+:root[data-theme="light"] #cm-confirm:hover,
+:root[data-theme="light"] .cm-btn.danger:hover {
+  filter: brightness(1.05);
+}
+
+.root[data-theme="light"] #cierre-modal .modal-card .modal-actions #cm-confirm:active,
+:root[data-theme="light"] #cm-confirm:active,
+:root[data-theme="light"] .cm-btn.danger:active {
+  transform: translateY(1px);
+  box-shadow: 0 3px 10px rgba(220, 38, 38, 0.35);
+}
+
+.badge-holds {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  margin-left: 8px;
+  border-radius: 999px;
+  font-size: .78rem;
+  font-weight: 900;
+  background: #ef4444;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, .25);
+  box-shadow: 0 2px 8px rgba(239, 68, 68, .35);
+}
+
+.badge-holds.hidden {
+  display: none;
+}
+
+#holds-modal .modal-card {
+  width: 860px !important;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 100011;
+  transform: none;
+  opacity: 0;
+  transition: opacity 0s;
+}
+
+#holds-modal .modal-header {
+  background: linear-gradient(to right, rgba(139, 92, 246, 0.1), rgba(255, 255, 255, 0.02));
+  border-bottom: 1px solid var(--pos-border);
+  padding: 1.5rem 2rem;
+}
+
+#holds-modal .modal-header .header-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: rgba(139, 92, 246, 0.15);
+  border: 1px solid rgba(139, 92, 246, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a78bfa;
+  font-size: 1.5rem;
+}
+
+#holds-modal .modal-header .header-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+#holds-modal .modal-header h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+#holds-modal .modal-header .modal-close {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  color: #fff !important;
+  width: 36px !important;
+  height: 36px !important;
+  border-radius: 10px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 22px !important;
+  transition: all 0.2s !important;
+  cursor: pointer !important;
+  margin-top: 0 !important;
+  padding: 0 !important;
+  line-height: 1 !important;
+  box-shadow: none !important;
+}
+
+#holds-modal .modal-header .modal-close:hover {
+  background: #ef4444 !important;
+  border-color: #ef4444 !important;
+  transform: rotate(90deg) !important;
+  color: #fff !important;
+}
+
+#holds-modal .modal-body {
+  padding: 20px;
+  max-height: calc(3 * 70px);
+  overflow-y: auto;
+  flex: 0 0 auto;
+}
+
+#holds-list {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--card);
+  display: flex;
+  flex-direction: column;
+}
+
+#holds-modal .ticket-row-mini {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 70px;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  transition: background 0.2s;
+  cursor: pointer;
+}
+
+#holds-modal .ticket-row-mini:last-child {
+  border-bottom: 0;
+}
+
+#holds-modal .ticket-row-mini:hover {
+  background: rgba(139, 92, 246, 0.05);
+}
+
+#holds-modal .mini-actions {
+  display: flex;
+  gap: 8px;
+}
+
+#holds-modal .hold-sum {
+  color: var(--text);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+#holds-modal .hold-date {
+  color: var(--text-weak);
+  margin-left: 6px;
+}
+
+[data-theme="light"] #holds-modal .modal-header {
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+[data-theme="light"] #holds-modal .modal-header h3 {
+  color: #0f172a;
+  font-weight: 800;
+}
+
+[data-theme="light"] #holds-modal .modal-header .muted {
+  color: #64748b;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+[data-theme="light"] #holds-modal .modal-header .header-icon {
+  background: rgba(0, 0, 0, 0.04);
+  color: #0f172a;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="light"] #holds-modal .modal-header .modal-close {
+  background: rgba(0, 0, 0, 0.06) !important;
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+  color: #64748b !important;
+  width: 36px !important;
+  height: 36px !important;
+  border-radius: 10px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 22px !important;
+  transition: all 0.2s !important;
+  cursor: pointer !important;
+  padding: 0 !important;
+  line-height: 1 !important;
+  box-shadow: none !important;
+}
+
+[data-theme="light"] #holds-modal .modal-header .modal-close:hover {
+  background: #ef4444 !important;
+  border-color: #ef4444 !important;
+  color: #fff !important;
+  transform: rotate(90deg) !important;
+}
+
+[data-theme="light"] #holds-list {
+  background: #ffffff;
+  border-color: #e2e8f0;
+}
+
+[data-theme="light"] #holds-modal .ticket-row-mini {
+  border-bottom-color: #e2e8f0;
+  color: #0f172a;
+}
+
+[data-theme="light"] #holds-modal .ticket-row-mini:hover {
+  background: rgba(99, 102, 241, 0.05);
+}
+
+[data-theme="light"] #holds-modal .hold-sum {
+  color: #0f172a;
+}
+
+[data-theme="light"] #holds-modal .hold-date {
+  color: #64748b;
+}
+
+@media (max-width: 1366px) {
+  .input--short {
+    flex: 0 0 440px;
+    max-width: 58vw;
+  }
+
+  .ticket-id .input {
+    width: 140px;
+  }
+}
+
+@media (max-width: 1280px) {
+  .input--short {
+    flex: 0 0 400px;
+    max-width: 56vw;
+  }
+}
+
+@media (max-width: 1024px) {
+  .input--short {
+    flex: 0 0 360px;
+    max-width: 54vw;
+  }
+}
+
+@media (max-height: 700px) {
+  .ticket--full {
+    height: clamp(50vh, 60vh, calc(100vh - 160px));
+  }
+
+  #tickets-list {
+    max-height: 55vh;
+  }
+}
+
+#confirm.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  padding: 6px 18px;
+  border-radius: 10px;
+  color: #fff;
+  gap: 8px;
+  box-sizing: border-box;
+  min-width: 140px;
+}
+
+#confirm.btn .svg {
+  width: 22px;
+  height: 22px;
+}
+
+#confirm.btn .btn-label {
+  white-space: nowrap;
+  font-weight: 800;
+  letter-spacing: .3px;
+}
+
+/* Override fuerte para que el botón confirmar sea compacto y el ícono se vea */
+.theme-pro #confirm.btn {
+  padding: 6px 18px !important;
+  height: 36px !important;
+  border-radius: 10px;
+}
+
+.theme-pro #confirm.btn svg {
+  display: block;
+  width: 22px;
+  height: 22px;
+  stroke: #fff !important;
+  fill: none;
+}
+
+#confirm.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  padding: 6px 18px;
+  border-radius: 10px;
+  color: #fff;
+  gap: 8px;
+  box-sizing: border-box;
+  min-width: 140px;
+}
+
+#hold.btn-ghost .svg {
+  display: block;
+  width: 22px;
+  height: 22px;
+}
+
+#open-holds.btn-icon {
+  position: relative;
+}
+
+#open-holds .ico-clock {
+  display: inline-block;
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+#open-holds .badge-holds {
+  position: absolute;
+  right: -6px;
+  top: -6px;
+  margin-left: 0;
+}
+
+/* Hover de botones de herramientas en modo claro: mantener estilo sutil, no negro sólido */
+:root[data-theme="light"] .theme-pro #hold.btn-ghost:hover,
+:root[data-theme="light"] .theme-pro #open-holds.btn:hover,
+:root[data-theme="light"] .theme-pro #devolucion-open.btn-ghost:hover,
+:root[data-theme="light"] .theme-pro #cc-open.btn-ghost:hover,
+:root[data-theme="light"] .theme-pro #salida-open.btn-ghost:hover {
+  background: color-mix(in oklab, var(--primary) 22%, var(--surface-2) 78%);
+  color: var(--text);
+  border-color: color-mix(in oklab, var(--primary) 38%, var(--border) 62%);
+}
+
+/* --- Arqueo / Cierre Modal (Responsive & Premium) --- */
+#cierre-modal .modal-backdrop {
+  background: transparent !important;
+  backdrop-filter: none !important;
+}
+
+#cierre-modal .modal-card {
+  width: 50vw;
+  max-width: 95vw;
+  height: auto;
+  max-height: 90vh;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+#cierre-modal .stat {
+  width: 90%;
+  margin: 6px auto;
+  padding: 10px 14px;
+  background: var(--input-bg);
+  border: 1px solid transparent;
+  border-radius: 8px;
+  transition: all 0.2s;
+  display: flex;
+  justify-content: space-between;
+}
+
+#cierre-modal .stat:hover {
+  background: var(--muted);
+  border-color: var(--primary);
+  transform: scale(1.02);
+}
+
+/* === CM Card & CM Arqueo Style (Premium) === */
+/* === UNIFIED PREMIUM BACKDROPS === */
+.cm-backdrop,
+.um-backdrop,
+.ag-backdrop,
+.dr-backdrop,
+.confirm-overlay,
+.modal-backdrop,
+.caja-cierre-backdrop,
+.pos-pay-backdrop,
+.sugg-backdrop,
+#caja-gate {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  background: rgba(0, 0, 0, 0.22) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  z-index: 1000000 !important;
+}
+
+/* Specific z-index overrides: Gate must be HIGHER than general backdrops */
+#caja-gate {
+  z-index: 2147483646 !important;
+}
+
+.confirm-overlay {
+  z-index: 2147483647 !important;
+}
+
+.modal-backdrop {
+  z-index: -1 !important;
+}
+
+.modal,
+.modal-class,
+.pos-pay-shell,
+.cm-backdrop,
+.um-backdrop,
+.ag-backdrop,
+.dr-backdrop {
+  z-index: 1000001 !important;
+}
+
+.modal-card,
+.cm-card,
+.um-card,
+.ag-card,
+.dr-card,
+.gate-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-2xl);
+  border-radius: 16px;
+  overflow: hidden;
+  animation: modalPopArq 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  display: flex;
+  flex-direction: column;
+}
+
+#diarios-modal .modal-card,
+#admin-gate .modal-card,
+.cm-card,
+.um-card {
+  animation: none !important;
+}
+
+@keyframes modalPopArq {
+  0% {
+    opacity: 0;
+    transform: scale(0.95) translateY(10px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.cm-arqueo-card {
+  background: linear-gradient(135deg, var(--panel), color-mix(in oklab, var(--panel) 95%, black 5%));
+}
+
+.cm-hd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.cm-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+
+.cm-bd {
+  padding: 1.5rem;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.cm-ft {
+  padding: 1.25rem 1.5rem;
+  border-top: 1px solid var(--border);
+  background: color-mix(in oklab, var(--panel) 97%, black 3%);
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+}
+
+/* Listado de Arqueos */
+#cm-arq-list {
+  background: var(--input-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  /* Max 7 items: ~56px each. 7 * 56 = 392. 
+     Using 400px fixed for consistent "max 7" look on most screens. */
+  max-height: 400px;
+  overflow-y: auto;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.cm-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  background: transparent;
+  width: 100%;
+  text-align: left;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  color: var(--text);
+  min-height: 56px;
+  border-left: 3px solid transparent;
+}
+
+.cm-row:last-child {
+  border-bottom: none;
+}
+
+.cm-row:hover {
+  background: color-mix(in oklab, var(--primary) 8%, var(--muted) 92%);
+  padding-left: 20px;
+  border-left-color: var(--primary);
+}
+
+.cm-col-main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+}
+
+.cm-row-title {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.cm-row-sub {
+  font-size: 0.8rem;
+  opacity: 0.6;
+}
+
+.cm-col-side {
+  text-align: right;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.cm-row-amount {
+  font-weight: 800;
+  font-family: inherit;
+  font-size: 1.1rem;
+  color: var(--primary);
+}
+
+.cm-row-chevron {
+  font-size: 1.2rem;
+  opacity: 0.4;
+  transition: transform 0.2s;
+}
+
+.cm-row:hover .cm-row-chevron {
+  transform: translateX(4px);
+  opacity: 1;
+  color: var(--primary);
+}
+
+.cm-btn {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cm-btn:hover {
+  background: var(--muted);
+  border-color: var(--text-muted);
+  transform: translateY(-1px);
+}
+
+.cm-btn.primary {
+  background: var(--primary);
+  color: white;
+  border-color: transparent;
+}
+
+.cm-btn.danger {
+  background: rgba(239, 68, 68, 0.1);
+  color: #ef4444;
+  border-color: rgba(239, 68, 68, 0.2);
+}
+
+.cm-btn.danger:hover {
+  background: #ef4444;
+  color: white;
+}
+
+/* === Warning Gate (Caja Cerrada) Premium Styles === */
+.gate-card {
+  border: 1px solid var(--border) !important;
+  background: linear-gradient(145deg, var(--panel), color-mix(in oklab, var(--panel) 94%, black 6%)) !important;
+  box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.5), 0 18px 36px -18px rgba(0, 0, 0, 0.5) !important;
+  border-radius: 20px !important;
+  animation: modalPopArq 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+}
+
+.gate-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+  padding: 24px 28px !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 16px !important;
+}
+
+.gate-icon-circle {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: rgba(234, 179, 8, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #eab308;
+  flex-shrink: 0;
+}
+
+.gate-title {
+  font-size: 1.5rem !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.02em !important;
+  margin: 0 !important;
+}
+
+.gate-body {
+  padding: 28px !important;
+  font-size: 1.15rem !important;
+  line-height: 1.6 !important;
+  color: var(--text-muted) !important;
+  text-align: left !important;
+}
+
+.gate-footer {
+  padding: 20px 28px !important;
+  background: rgba(0, 0, 0, 0.1) !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.05) !important;
+  display: flex !important;
+  justify-content: flex-end !important;
+  gap: 12px !important;
+}
+
+.gate-btn {
+  padding: 12px 24px !important;
+  border-radius: 12px !important;
+  font-weight: 700 !important;
+  font-size: 1rem !important;
+  transition: all 0.2s !important;
+}
+
+.gate-btn-ghost {
+  background: transparent !important;
+  border: 1px solid var(--border) !important;
+  color: var(--text) !important;
+}
+
+.gate-btn-ghost:hover {
+  background: var(--muted) !important;
+}
+
+.gate-btn-primary {
+  background: #eab308 !important;
+  color: #000 !important;
+  border: none !important;
+  box-shadow: 0 4px 12px rgba(234, 179, 8, 0.3) !important;
+}
+
+.gate-btn-primary:hover {
+  filter: brightness(1.1) !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 6px 16px rgba(234, 179, 8, 0.4) !important;
+}
+
+.gate-btn-danger {
+  background: rgba(239, 68, 68, 0.1) !important;
+  border: 1px solid rgba(239, 68, 68, 0.2) !important;
+  color: #ef4444 !important;
+}
+
+.gate-btn-danger:hover {
+  background: #ef4444 !important;
+  color: white !important;
+}
+
+/* Títulos negros en modo claro */
+[data-theme="light"] .picker-table th,
+[data-theme="light"] .picker-table thead,
+[data-theme="light"] .lines-head,
+[data-theme="light"] .lines-head div {
+  color: #000 !important;
+}

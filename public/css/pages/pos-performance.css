@@ -1,0 +1,525 @@
+/* ================================================================
+   PERFORMANCE OVERRIDE — Loaded AFTER pos-premium.css
+   Strips ALL heavy visual effects while keeping layout/structure.
+   ================================================================ */
+
+/* === GLOBAL: Kill ALL animations, transitions, transforms === */
+*,
+*::before,
+*::after {
+    animation: none !important;
+    animation-duration: 0s !important;
+    transition: none !important;
+    transition-duration: 0s !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    text-shadow: none !important;
+    will-change: auto !important;
+    backface-visibility: visible !important;
+    -webkit-backface-visibility: visible !important;
+}
+
+/* === GLOBAL: No hover transforms === */
+*:hover {
+    transform: none !important;
+    filter: none !important;
+}
+
+*:active {
+    transform: none !important;
+}
+
+/* === System fonts only (no Google Fonts) === */
+body,
+.theme-pro,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+button,
+input,
+select,
+textarea,
+.cm-title,
+.cc-name,
+.ticket-empty,
+.btn-user,
+.btn-caja-toggle,
+#ticket-label,
+.confirm-buttons button,
+.arq-section-title,
+.gate-title,
+.footer-datetime,
+#footer-datetime {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif !important;
+}
+
+/* === Body: flat background === */
+body {
+    background: var(--bg) !important;
+}
+
+/* === Remove ALL box-shadows globally === */
+.card,
+section,
+form,
+.modal-card,
+.cm-card,
+.um-card,
+.ag-card,
+.dr-card,
+.gate-card,
+.cm-arqueo-card,
+.cc-card,
+.cc-avatar,
+.btn,
+.btn-icon,
+.btn-ghost,
+.btn-user,
+.btn-caja-toggle,
+.pay-item,
+.pay-item[aria-pressed="true"],
+.confirm-box,
+.confirm-ok,
+.confirm-cancel,
+.stat-card,
+.arq-info-card,
+.pos-toast,
+.toast-card,
+.badge-holds,
+#holds-badge,
+.turno-dot,
+.turno-dot.open,
+.arqueo-badge,
+.recargo-label,
+.hold-chip,
+.cierre-total-glance,
+.btn-confirm-cierre,
+.gate-btn-primary,
+.gate-btn-danger,
+.cierre-main-content,
+.ticket-id .input,
+#cm-arq-list,
+.header-actions .btn-icon,
+.header-actions .btn-ghost.gear-link,
+.theme-toggle,
+#server-config-modal .modal-card.server-config-card,
+#tickets-list,
+#holds-list,
+#pay-modal .modal-card,
+.cc-premium-card,
+.ticket-id,
+.arq-metodo-item {
+    box-shadow: none !important;
+}
+
+/* === Flat backgrounds: Remove ALL gradients === */
+.theme-pro .admin-header {
+    background: var(--surface-2) !important;
+}
+
+.theme-pro .admin-header h2 {
+    background: none !important;
+    -webkit-background-clip: unset !important;
+    -webkit-text-fill-color: var(--text) !important;
+    background-clip: unset !important;
+    color: var(--text) !important;
+}
+
+.theme-pro .modal-header h3 {
+    background: none !important;
+    -webkit-background-clip: unset !important;
+    -webkit-text-fill-color: var(--text) !important;
+    background-clip: unset !important;
+}
+
+.theme-pro .ticket-head {
+    background: var(--surface-2) !important;
+}
+
+.btn-caja-toggle.caja-open {
+    background: var(--ok) !important;
+}
+
+.btn-caja-toggle.caja-closed {
+    background: var(--danger) !important;
+}
+
+.confirm-ok {
+    background: #10b981 !important;
+}
+
+.cierre-total-glance {
+    background: var(--primary) !important;
+    border-radius: 8px !important;
+}
+
+.cierre-main-content {
+    background: rgba(30, 41, 59, 0.3) !important;
+    border-radius: 8px !important;
+}
+
+.cm-hd {
+    background: #2e1a5f !important;
+}
+
+.cm-arqueo-card .cm-hd {
+    background: #2e1a5f !important;
+}
+
+.cm-arqueo-card .cm-bd {
+    background: var(--bg) !important;
+}
+
+.cm-arqueo-card {
+    background: var(--panel) !important;
+    border-radius: 8px !important;
+}
+
+.gate-card {
+    background: var(--panel) !important;
+    border-radius: 8px !important;
+}
+
+.gate-btn-primary {
+    background: #eab308 !important;
+}
+
+.arq-info-card {
+    background: rgba(30, 41, 59, 0.5) !important;
+    border-radius: 8px !important;
+}
+
+.arq-info-card.arq-system-summary {
+    background: rgba(30, 41, 59, 0.7) !important;
+}
+
+.arq-col::after {
+    display: none !important;
+}
+
+.cc-avatar {
+    background: #6366f1 !important;
+    border-radius: 8px !important;
+}
+
+.cc-card {
+    border-radius: 8px !important;
+}
+
+.cc-card.has-debt {
+    background: rgba(239, 68, 68, 0.08) !important;
+}
+
+.cc-card.clean {
+    background: rgba(16, 185, 129, 0.08) !important;
+}
+
+.cc-card::before {
+    display: none !important;
+}
+
+.cc-premium-card .modal-header {
+    background: #2e1a5f !important;
+}
+
+[data-theme="light"] .cm-arqueo-card .cm-hd,
+[data-theme="light"] .cc-premium-card .modal-header {
+    background: #4f46e5 !important;
+}
+
+.cierre-card .modal-header {
+    background: #2e1a5f !important;
+}
+
+#cierre-modal .modal-card {
+    background: var(--panel) !important;
+}
+
+#pay-modal .modal-footer {
+    background: var(--panel) !important;
+}
+
+/* === Simplify border-radius everywhere === */
+.modal-card,
+.cm-card,
+.gate-card,
+.cm-arqueo-card,
+.stat-card,
+.pay-item,
+.cc-card,
+.arq-info-card,
+.arq-metodo-item,
+.cierre-main-content,
+.cierre-total-glance,
+.btn-confirm-cierre,
+.hold-chip,
+.cc-status-pill,
+.tickets-list,
+#tickets-list,
+#holds-list,
+.ticket-id {
+    border-radius: 8px !important;
+}
+
+/* === Remove pseudo-elements decorations === */
+.ticket-lines .ticket-line.is-active::before,
+.ticket-lines .ticket-row.is-active::before,
+.ticket-lines .ticket-line:focus-within::before,
+.ticket-lines .ticket-row:focus-within::before {
+    display: none !important;
+}
+
+/* === Scrollbar: ultra simple === */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #555;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+/* === Modal show/hide: instant, no fade === */
+.modal {
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+.modal.show {
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+.modal.hidden {
+    display: none !important;
+}
+
+#tickets-modal .modal-backdrop,
+#tickets-modal .modal-card,
+#holds-modal .modal-backdrop,
+#holds-modal .modal-card {
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+#tickets-modal.hidden .modal-backdrop,
+#tickets-modal.hidden .modal-card,
+#holds-modal.hidden .modal-backdrop,
+#holds-modal.hidden .modal-card {
+    opacity: 0 !important;
+}
+
+.confirm-overlay {
+    animation: none !important;
+}
+
+/* === Toast: instant show/hide === */
+.pos-toast,
+.toast-card {
+    transform: none !important;
+    opacity: 1 !important;
+}
+
+.pos-toast.show,
+.toast-card.show {
+    transform: none !important;
+    opacity: 1 !important;
+}
+
+.pos-toast.hide,
+.toast-card.hide {
+    transform: none !important;
+    opacity: 0 !important;
+}
+
+.pos-toast::after,
+.toast-card::after {
+    display: none !important;
+}
+
+/* Exception: allow toast progress bar animation */
+.toast-progress {
+    animation: toast-progress-shrink var(--duration, 3000ms) linear forwards !important;
+}
+
+/* === Light mode overrides === */
+[data-theme="light"] .confirm-box {
+    background: #ffffff !important;
+}
+
+[data-theme="light"] .cc-card {
+    background: #f8fafc !important;
+}
+
+[data-theme="light"] .cc-card.has-debt {
+    background: #fef2f2 !important;
+}
+
+[data-theme="light"] .cc-card.clean {
+    background: #f0fdf4 !important;
+}
+
+[data-theme="light"] .arq-info-card {
+    background: #f1f5f9 !important;
+}
+
+[data-theme="light"] .arq-col {
+    background: #ffffff !important;
+}
+
+[data-theme="light"] .arq-col-stats {
+    background: #f8fafc !important;
+}
+
+[data-theme="light"] .arq-col-cash {
+    background: #ffffff !important;
+}
+
+[data-theme="light"] .arq-sub-hd {
+    background: #ffffff !important;
+}
+
+[data-theme="light"] .cierre-card .modal-header {
+    background: #4f46e5 !important;
+}
+
+/* === Pay success: instant === */
+.pay-success .pay-circle,
+.pay-success .checkmark,
+.pay-success .pay-text {
+    animation: none !important;
+}
+
+/* === Hover: keep simple color change only === */
+.cc-card:hover {
+    transform: none !important;
+}
+
+.arq-info-card:hover {
+    transform: none !important;
+}
+
+.detail-row:hover {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+.cm-row:hover {
+    padding-left: 16px !important;
+}
+
+.cm-row:hover .cm-row-chevron {
+    transform: none !important;
+}
+
+/* === Focus: simple border only === */
+#confirm:focus,
+#confirm:focus-visible {
+    outline: 2px solid var(--accent) !important;
+    box-shadow: none !important;
+    filter: none !important;
+}
+
+/* === Ticket ID: flat, no background === */
+.ticket-id {
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+}
+
+[data-theme="light"] .ticket-id {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* === Theme Toggle: fix icon positioning === */
+#theme-toggle {
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+#theme-toggle .theme-toggle-icon {
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    width: 20px !important;
+    height: 20px !important;
+    stroke: currentColor !important;
+    fill: none !important;
+    stroke-width: 2 !important;
+    stroke-linecap: round !important;
+    stroke-linejoin: round !important;
+}
+
+/* Dark mode: show sun, hide moon */
+#theme-toggle .icon-sun {
+    display: block !important;
+}
+
+#theme-toggle .icon-moon {
+    display: none !important;
+}
+
+/* Light mode: show moon, hide sun */
+[data-theme="light"] #theme-toggle .icon-sun {
+    display: none !important;
+}
+
+[data-theme="light"] #theme-toggle .icon-moon {
+    display: block !important;
+}
+
+/* === LIGHT MODE: Remove celestial backgrounds from titles === */
+[data-theme="light"] .theme-pro .admin-header h2,
+[data-theme="light"] .theme-pro #ticket-label,
+[data-theme="light"] .theme-pro .modal-header h3,
+[data-theme="light"] .cc-premium-card .modal-header h3,
+[data-theme="light"] .diarios-premium-card .modal-header h3,
+[data-theme="light"] .cierre-card .modal-header h3,
+[data-theme="light"] .salida-premium-card .modal-header h3,
+[data-theme="light"] .dev-premium-card .modal-header h3 {
+    background: none !important;
+    background-image: none !important;
+    -webkit-background-clip: initial !important;
+    background-clip: initial !important;
+    -webkit-text-fill-color: #1e293b !important;
+    color: #1e293b !important;
+    text-shadow: none !important;
+}
+
+/* === DARK MODE: Remove background from Ticket Nº label === */
+.theme-pro #ticket-label {
+    background: none !important;
+    background-image: none !important;
+}
+
+/* === MODALS & CARDS: Remove transparency (Opaque) === */
+.modal-card,
+.theme-pro .modal-card,
+.ticket.card.ticket--full {
+    background: #0f172a !important;
+    /* Solid dark */
+    opacity: 1 !important;
+    backdrop-filter: none !important;
+}
+
+[data-theme="light"] .modal-card,
+[data-theme="light"] .theme-pro .modal-card,
+[data-theme="light"] .ticket.card.ticket--full {
+    background: #ffffff !important;
+    /* Solid white */
+    opacity: 1 !important;
+}

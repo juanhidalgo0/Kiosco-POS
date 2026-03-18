@@ -1,63 +1,104 @@
-<!-- users.html -->
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8"/>
-  <title>Usuarios • Admin</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8"/>
+<title>Usuarios • Admin</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
 <link rel="stylesheet" href="/css/base.css">
 <link rel="stylesheet" href="/css/layout.css">
+<link rel="stylesheet" href="/css/pages/pos.css">
+<link rel="stylesheet" href="/css/pages/admin.css">
 <link rel="stylesheet" href="/css/components/buttons.css">
 <link rel="stylesheet" href="/css/components/form.css">
 <link rel="stylesheet" href="/css/components/modal.css">
 <link rel="stylesheet" href="/css/components/table.css">
 <link rel="stylesheet" href="/css/components/badges.css">
-
-<link rel="stylesheet" href="/css/pages/users.css">   <!-- users.html -->
+<link rel="stylesheet" href="/css/pages/users.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
 </head>
-<body>
-  <header class="admin-header">
-    <h1>Usuarios</h1>
-    <nav class="admin-actions">
-      <a class="btn" href="admin.html">Volver al admin</a>
-      <button class="btn" id="u-new">Nuevo usuario</button>
-    </nav>
-  </header>
+<body class="theme-pro">
+<header class="admin-header">
+  <h2>Usuarios</h2>
+  <nav class="admin-actions">
+    <button id="theme-toggle" class="btn-icon theme-toggle" title="Alternar tema" aria-label="Tema" aria-pressed="false">
+      <svg class="theme-toggle-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="3.2" />
+        <path d="M12 2v2.4M12 19.6V22M4.4 4.4 6 6M18 18l1.6 1.6M2 12h2.4M19.6 12H22M4.4 19.6 6 18M18 6l1.6-1.6" />
+      </svg>
+      <svg class="theme-toggle-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M21 12.8A8.5 8.5 0 0 1 11.2 3a6.8 6.8 0 1 0 9.8 9.8Z" />
+      </svg>
+    </button>
+    <a class="btn primary" href="admin.html">Volver</a>
+    <button class="btn primary" id="u-new">Nuevo usuario</button>
+  </nav>
+</header>
 
-  <main class="admin-main">
-    <section>
-      <table class="table">
-        <thead><tr><th>ID</th><th>Usuario</th><th>Nombre</th><th>Rol</th><th></th></tr></thead>
-        <tbody id="u-tbody"><tr><td colspan="5">Cargando…</td></tr></tbody>
-      </table>
-    </section>
-  </main>
-
-  <!-- Modal CRUD usuario -->
-  <div id="u-modal" class="modal hidden">
-    <div class="modal-backdrop"></div>
-    <div class="modal-card">
-      <header><span id="u-title">Nuevo usuario</span><button class="modal-close" data-close="u-modal">×</button></header>
-      <section class="grid">
-        <label>Usuario <input id="u-username" /></label>
-        <label>Nombre <input id="u-fullname" /></label>
-        <label>Rol
-          <select id="u-role">
-            <option value="empleado">empleado</option>
-            <option value="admin">admin</option>
-          </select>
-        </label>
-        <label>Contraseña <input id="u-pass" type="password" placeholder="(dejar vacío para no cambiar)"/></label>
-        <div id="u-error" class="muted" style="color:#ff6b6b; display:none;"></div>
-      </section>
-      <footer>
-        <button id="u-cancel">Cancelar</button>
-        <button id="u-save" class="primary">Guardar</button>
-      </footer>
+<main class="admin-main">
+  <section class="card card--users">
+    <div class="section-head">
+      <h3>Usuarios</h3>
+      <div class="users-tools">
+        <button class="btn" id="u-change-admin-pass">Cambiar contraseña de admin</button>
+      </div>
     </div>
+    <div class="content">
+      <div class="table-container">
+    <table class="table users-table">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Usuario</th>
+          <th>Nombre</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="u-tbody">
+        <tr><td colspan="4" class="loading">Cargando usuarios...</td></tr>
+      </tbody>
+    </table>
+    </div>
+    </div>
+  </section>
+</main>
+
+<div id="u-modal" class="modal hidden">
+  <div class="modal-backdrop"></div>
+  <div class="modal-card">
+    <header><span id="u-title">Nuevo usuario</span><button class="modal-close" data-close="u-modal">×</button></header>
+    <section class="grid">
+      <label>Usuario <input id="u-username"/></label>
+      <label>Nombre completo <input id="u-fullname"/></label>
+      <label>Contraseña <input id="u-pass" type="password" placeholder="(dejar vacío para no cambiar)"/></label>
+      <div id="u-error" class="muted" style="color:#ff6b6b;display:none;"></div>
+    </section>
+    <footer>
+      <button id="u-cancel">Cancelar</button>
+      <button id="u-save" class="primary">Guardar</button>
+    </footer>
+  </div>
+</div>
+
+<div id="admin-pass-modal" class="modal hidden">
+  <div class="modal-backdrop"></div>
+  <div class="modal-card">
+    <header><span>Cambiar contraseña de admin</span><button class="modal-close" data-close="admin-pass-modal">×</button></header>
+    <section class="grid">
+      <label>Contraseña actual <input id="ap-current" type="password"/></label>
+      <label>Nueva contraseña <input id="ap-new1" type="password"/></label>
+      <label>Repetir nueva <input id="ap-new2" type="password"/></label>
+      <div id="ap-error" class="muted" style="color:#ff6b6b;display:none;"></div>
+    </section>
+    <footer>
+      <button id="ap-cancel">Cancelar</button>
+      <button id="ap-save" class="primary">Guardar</button>
+    </footer>
+  </div>
   </div>
 
-  <script src="users.js"></script>
+<script type="module" src="/js/core/modal.js"></script>
+<script type="module" src="/js/core/utils.js"></script>
+<script src="users.js"></script>
 </body>
 </html>

@@ -10,6 +10,7 @@ async function handle(res) {
   if (!res.ok) {
     let txt = '';
     try { txt = await res.text(); } catch {}
+    try { if (res.status === 401) { window.toggleLoginOverlay?.(true); } } catch {}
     throw new Error(`${res.status}: ${txt || res.statusText}`);
   }
   try { return await res.json(); } catch { return {}; }
@@ -54,7 +55,15 @@ export async function cerrarTurno() {
     headers: JSON_HEADERS,
     credentials: 'include'
   });
-  return handle(res); // tu backend devuelve { ok:true, ... }
+  if (res.ok) return handle(res);
+  try {
+    const txt = await res.text();
+    const j = JSON.parse(txt||'{}');
+    if (res.status===400 && (j?.error||'')==='NO_HAY_TURNO_ABIERTO') {
+      return { ok:true, cierre:{ total:0, tickets:0 }, turno:{ abierto:false } };
+    }
+  } catch {}
+  return handle(res);
 }
 
 // Totales de ingresos (si usás en pantalla de cierre)
@@ -85,6 +94,19 @@ export async function buscarProductos(q) {
     credentials: 'include'
   });
   return handle(res);
+}
+
+export async function getOfertasActivas() {
+  try {
+    const res = await fetch('/api/ofertas/activas', {
+      credentials: 'include'
+    });
+    const data = await handle(res);
+    if (!Array.isArray(data)) return [];
+    return data;
+  } catch {
+    return [];
+  }
 }
 
 // --------------------
@@ -119,7 +141,7 @@ export async function eliminarTicket(numero, payload = {}) {
 
 // Lista últimos N tickets
 export async function listarTicketsDB(limit = 30) {
-  const url = '/api/tickets/list?limit=' + encodeURIComponent(limit);
+  const url = '/api/tickets?limit=' + encodeURIComponent(limit);
   const res = await fetch(url, { credentials: 'include' });
   return handle(res);
 }

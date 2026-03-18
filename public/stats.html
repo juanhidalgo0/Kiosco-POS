@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Estadísticas – Maxikiosco POS</title>
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/layout.css">
+  <link rel="stylesheet" href="/css/components/buttons.css">
+  <link rel="stylesheet" href="/css/components/form.css">
+  <link rel="stylesheet" href="/css/components/modal.css">
+  <link rel="stylesheet" href="/css/components/table.css">
+  <link rel="stylesheet" href="/css/components/badges.css">
+  <link rel="stylesheet" href="/css/pages/pos.css">
+  <link rel="stylesheet" href="/css/pages/admin.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/css/pages/stats-premium.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body class="theme-pro stats-page">
+
+  <header class="admin-header">
+    <h2>Estadísticas</h2>
+    <nav class="admin-actions">
+      <button id="open-modal-cajas" class="btn btn-ghost" type="button">Cierres de caja</button>
+      <button id="open-modal-diarios" class="btn btn-ghost" type="button">Diarios</button>
+      <button id="open-modal-virtual" class="btn btn-ghost" type="button">Virtual</button>
+      <button id="open-modal-top" class="btn btn-ghost" type="button">Productos</button>
+      <a class="btn" href="/admin.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"
+          style="width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;">
+          <path d="M10 6L5 12l5 6"></path>
+          <path d="M5 12h13"></path>
+        </svg>
+        <span>Volver</span>
+      </a>
+      <button id="theme-toggle" class="btn-icon theme-toggle" title="Alternar tema" aria-label="Tema oscuro"
+        aria-pressed="false">
+        <svg class="theme-toggle-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round"></circle>
+          <path
+            d="M12 2v2.2M12 19.8V22M4.22 4.22 5.8 5.8M18.2 18.2 19.78 19.78M2 12h2.2M19.8 12H22M4.22 19.78 5.8 18.2M18.2 5.8 19.78 4.22"
+            fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        <svg class="theme-toggle-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M21 12.3A7.5 7.5 0 0 1 11.7 3 6 6 0 1 0 21 12.3Z" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      </button>
+      <button id="st-reload" class="btn-icon theme-toggle" type="button" title="Recargar aplicación"
+        aria-label="Recargar aplicación">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 4v6h6" />
+          <path d="M4 10a8 8 0 1 1 2.34 5.66" />
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card card--stats">
+      <div class="stats-head">
+        <h3>Resumen del período</h3>
+        <div class="stats-tools">
+          <select id="st-range" class="input" aria-label="Rango rápido">
+            <option value="todo">TODO</option>
+            <option value="hoy">Hoy</option>
+            <option value="7">7 días</option>
+            <option value="30">30 días</option>
+          </select>
+          <input type="date" id="st-from" class="input" aria-label="Desde" />
+          <input type="date" id="st-to" class="input" aria-label="Hasta" />
+          <button id="st-apply" class="btn">Aplicar</button>
+          <button id="st-clear" class="btn btn-ghost">Limpiar</button>
+          <button id="st-export" class="btn btn-sm" type="button" aria-label="Exportar Excel">
+            <svg viewBox="0 0 20 20" aria-hidden="true"
+              style="width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;">
+              <path d="M10 3v9m0 0l-4-4m4 4l4-4" />
+              <path d="M4 14h12v3H4z" />
+            </svg>
+            <span>Excel</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="content">
+        <section class="stats-columns">
+          <div class="stats-left">
+
+            <section class="kpi-grid">
+              <div class="kpi-card kpi-card--ventas">
+                <div class="kpi-icon-wrapper"><i class="fas fa-dollar-sign"></i></div>
+                <div class="kpi-title">Ventas totales</div>
+                <div id="kpi-ventas" class="kpi-value">—</div>
+              </div>
+              <div class="kpi-card kpi-card--tickets">
+                <div class="kpi-icon-wrapper"><i class="fas fa-receipt"></i></div>
+                <div class="kpi-title">Tickets</div>
+                <div id="kpi-tickets" class="kpi-value">—</div>
+              </div>
+              <div class="kpi-card kpi-card--promedio">
+                <div class="kpi-icon-wrapper"><i class="fas fa-calculator"></i></div>
+                <div class="kpi-title">Ticket promedio</div>
+                <div id="kpi-promedio" class="kpi-value">—</div>
+              </div>
+              <div class="kpi-card kpi-card--metodo">
+                <div class="kpi-icon-wrapper"><i class="fas fa-credit-card"></i></div>
+                <div class="kpi-title">Método más usado</div>
+                <div id="kpi-metodo" class="kpi-value">—</div>
+              </div>
+            </section>
+
+
+            <section class="charts-grid">
+              <div class="chart-card chart-card-ganancias-panel" id="chart-ganancias-card">
+                <div class="chart-title">
+                  <span>Ganancias (resumen)</span>
+                  <div class="chart-actions">
+                    <button id="ganancias-panel-mode" class="chart-switch" type="button" data-mode="bars">
+                      <span class="chart-switch-label">Curva</span>
+                      <span class="chart-switch-track"><span class="chart-switch-thumb"></span></span>
+                      <span class="chart-switch-label">Barras</span>
+                    </button>
+                    <button id="open-modal-ganancias" class="btn btn-ghost btn-sm" type="button">Ampliar</button>
+                    <button id="export-ganancias-panel" class="btn btn-sm" type="button"
+                      aria-label="Exportar CSV de ganancias">
+                      <svg viewBox="0 0 20 20" aria-hidden="true"
+                        style="width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;">
+                        <path d="M10 3v9m0 0l-4-4m4 4l4-4" />
+                        <path d="M4 14h12v3H4z" />
+                      </svg>
+                      <span>CSV</span>
+                    </button>
+                  </div>
+                </div>
+                <div id="chart-ganancias-panel">
+                  <canvas id="ganancias-panel-canvas"></canvas>
+                </div>
+              </div>
+              <div class="chart-card" id="chart-metodo-card">
+                <div class="chart-title">
+                  <span>Ventas por método</span>
+                  <div class="chart-actions">
+                    <button id="open-modal-metodo" class="btn btn-ghost btn-sm" type="button">Ampliar</button>
+                    <button id="export-metodo" class="btn btn-sm" type="button"
+                      aria-label="Exportar CSV de distribución por método">
+                      <svg viewBox="0 0 20 20" aria-hidden="true"
+                        style="width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;">
+                        <path d="M10 3v9m0 0l-4-4m4 4l4-4" />
+                        <path d="M4 14h12v3H4z" />
+                      </svg>
+                      <span>CSV</span>
+                    </button>
+                  </div>
+                </div>
+                <div id="chart-metodo" class="bar-chart"></div>
+              </div>
+              <div class="chart-card" id="chart-usuarios-card">
+                <div class="chart-title">
+                  <span>Ventas por usuario</span>
+                  <div class="chart-actions">
+                    <button id="open-modal-usuarios" class="btn btn-ghost btn-sm" type="button">Ampliar</button>
+                    <button id="export-usuarios" class="btn btn-sm" type="button"
+                      aria-label="Exportar CSV de ventas por usuario">
+                      <svg viewBox="0 0 20 20" aria-hidden="true"
+                        style="width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;">
+                        <path d="M10 3v9m0 0l-4-4m4 4l4-4" />
+                        <path d="M4 14h12v3H4z" />
+                      </svg>
+                      <span>CSV</span>
+                    </button>
+                  </div>
+                </div>
+                <div id="chart-usuarios" class="bar-chart"></div>
+              </div>
+              <div class="chart-card" id="chart-hora-card">
+                <div class="chart-title">
+                  <span>Ventas por hora</span>
+                  <div class="chart-actions">
+                    <button id="open-modal-hora" class="btn btn-ghost btn-sm" type="button">Ampliar</button>
+                    <button id="export-hora" class="btn btn-sm" type="button"
+                      aria-label="Exportar CSV de ventas por hora">
+                      <svg viewBox="0 0 20 20" aria-hidden="true"
+                        style="width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;">
+                        <path d="M10 3v9m0 0l-4-4m4 4l4-4" />
+                        <path d="M4 14h12v3H4z" />
+                      </svg>
+                      <span>CSV</span>
+                    </button>
+                  </div>
+                </div>
+                <div id="chart-hora"><canvas id="chart-hora-canvas"></canvas></div>
+              </div>
+              <div class="chart-card chart-card-ventas-dia-panel" id="chart-dia-card">
+                <div class="chart-title">
+                  <span>Ventas por día</span>
+                  <div class="chart-actions">
+                    <button id="open-modal-dia" class="btn btn-ghost btn-sm" type="button">Ampliar</button>
+                    <button id="export-dia" class="btn btn-sm" type="button"
+                      aria-label="Exportar CSV de ventas por día">
+                      <svg viewBox="0 0 20 20" aria-hidden="true"
+                        style="width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;">
+                        <path d="M10 3v9m0 0l-4-4m4 4l4-4" />
+                        <path d="M4 14h12v3H4z" />
+                      </svg>
+                      <span>CSV</span>
+                    </button>
+                  </div>
+                </div>
+                <div id="chart-dia" class="bar-chart"></div>
+              </div>
+            </section>
+            <section id="section-tickets" class="table-section hidden">
+              <div class="section-head">
+                <h3>Tickets del período</h3>
+              </div>
+              <div class="table-container">
+                <table class="table stats-tickets">
+                  <thead>
+                    <tr>
+                      <th>N°</th>
+                      <th>Fecha</th>
+                      <th>Usuario</th>
+                      <th>Método</th>
+                      <th style="text-align:right">Total</th>
+                    </tr>
+                  </thead>
+                  <tbody id="st-tbody">
+                    <tr>
+                      <td colspan="5" style="padding:12px">Cargando…</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+          </div>
+          <div class="stats-right">
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <div id="hora-range-modal" class="modal-class hidden" aria-hidden="true" role="dialog" aria-label="Rango horario">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card modal-content" style="max-width:420px">
+      <div class="modal-header">
+        <h3>Filtrar por hora</h3>
+        <button class="btn btn-ghost" id="close-hora-range">Cerrar</button>
+      </div>
+      <div class="modal-body">
+        <div style="display:flex; flex-direction:column; gap:12px;">
+          <div id="hora-range-summary"
+            style="font-size:13px; padding:6px 10px; border-radius:999px; border:1px solid var(--border); background:color-mix(in oklab, var(--accent) 6%, transparent);">
+            Mostrando todas las horas del día
+          </div>
+          <div style="display:flex; flex-direction:row; gap:16px;">
+            <div style="flex:1; min-width:0;">
+              <label style="display:block; margin-bottom:4px; opacity:.8;">Desde</label>
+              <div id="hora-from-value"
+                style="font-size:20px; font-weight:900; margin-bottom:4px; font-variant-numeric:tabular-nums;">--:--
+              </div>
+              <div id="hora-from-list"
+                style="max-height:220px; overflow:auto; border-radius:12px; border:1px solid var(--border); padding:4px;">
+              </div>
+            </div>
+            <div style="flex:1; min-width:0;">
+              <label style="display:block; margin-bottom:4px; opacity:.8;">Hasta</label>
+              <div id="hora-to-value"
+                style="font-size:20px; font-weight:900; margin-bottom:4px; font-variant-numeric:tabular-nums;">--:--
+              </div>
+              <div id="hora-to-list"
+                style="max-height:220px; overflow:auto; border-radius:12px; border:1px solid var(--border); padding:4px;">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer" style="display:flex; justify-content:flex-end; gap:8px;">
+        <button class="btn btn-ghost" id="hora-range-clear">Limpiar</button>
+        <button class="btn" id="hora-range-apply">Aplicar</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="tickets-modal" class="modal hidden" role="dialog" aria-labelledby="tickets-title" aria-modal="true">
+    <div class="modal-card wide">
+      <div class="modal-header">
+        <div class="header-info">
+          <div class="header-icon">
+            <i class="fa-solid fa-hourglass-end"></i>
+          </div>
+          <div>
+            <h3 id="tickets-title">Tickets en Espera</h3>
+            <div id="tickets-subtitle" class="modal-subtitle"></div>
+          </div>
+        </div>
+        <button class="modal-close" data-close="tickets-modal" aria-label="Cerrar">×</button>
+      </div>
+      <div class="modal-body">
+        <section class="tickets-left">
+          <div class="tickets-toolbar">
+            <input id="tickets-search" class="input" placeholder="Buscar ticket por número…" />
+            <select id="tickets-user-filter" class="input">
+              <option value="">Todos los usuarios</option>
+            </select>
+            <button id="tickets-hour-filter" class="btn btn-ghost" type="button">Filtrar por hora</button>
+          </div>
+          <div id="tickets-list" class="tickets-list"></div>
+          <div class="tickets-list-actions">
+            <button id="tickets-ver-todos" class="btn btn-ghost">📜 Ver todos los tickets</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modales: Tickets, Usuarios, Top, Sin Ventas -->
+  <div id="modal-tickets" class="modal-class hidden" aria-hidden="true" role="dialog" aria-label="Tickets del período">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card modal-content">
+      <div class="modal-header">
+        <h3>Tickets del período</h3><button class="btn btn-ghost" id="close-modal-tickets">Cerrar</button>
+      </div>
+      <div class="modal-body">
+        <div class="table-container">
+          <table class="table stats-tickets">
+            <thead>
+              <tr>
+                <th>N°</th>
+                <th>Fecha</th>
+                <th>Usuario</th>
+                <th>Método</th>
+                <th style="text-align:right">Total</th>
+              </tr>
+            </thead>
+            <tbody id="st-tbody-modal">
+              <tr>
+                <td colspan="5" style="padding:12px">Cargando…</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-top" class="modal-class hidden" aria-hidden="true" role="dialog" aria-label="Productos">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card modal-content">
+      <div class="modal-header">
+        <div class="modal-title">
+          <h3>Productos</h3>
+          <div id="top-period" class="modal-subtitle"></div>
+        </div>
+        <button class="btn btn-ghost" id="close-modal-top">Cerrar</button>
+      </div>
+      <div class="modal-body">
+        <div style="display:flex; gap:8px; align-items:center; justify-content:space-between; margin-bottom:8px;">
+          <input id="top-search" class="input" placeholder="Buscar producto…" aria-label="Buscar producto" />
+          <button id="product-toggle" class="btn btn-ghost btn-sm" type="button">Ver productos sin ventas</button>
+        </div>
+        <div id="chart-top-modal" class="bar-chart"></div>
+        <div id="sinventas-container-modal" class="table-container" style="display:none;">
+          <table class="table stats-sinventas">
+            <thead>
+              <tr>
+                <th>Producto</th>
+              </tr>
+            </thead>
+            <tbody id="sinventas-tbody-modal">
+              <tr>
+                <td style="padding:12px">Cargando…</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-diarios" class="modal-class hidden" aria-hidden="true" role="dialog"
+    aria-label="Diarios vendidos por día">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card modal-content">
+      <div class="modal-header">
+        <div class="modal-title">
+          <h3>DIARIOS — TOTAL: <span id="diarios-total"></span></h3>
+          <div id="diarios-period" class="modal-subtitle"></div>
+        </div>
+        <button class="btn btn-ghost" id="close-modal-diarios">Cerrar</button>
+      </div>
+      <div class="modal-body">
+        <div id="chart-diarios" class="bar-chart"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-virtual" class="modal-class hidden" aria-hidden="true" role="dialog"
+    aria-label="Virtual vendido por día">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card modal-content">
+      <div class="modal-header">
+        <div class="modal-title">
+          <h3>VIRTUAL — TOTAL: <span id="virtual-total"></span></h3>
+          <div id="virtual-period" class="modal-subtitle"></div>
+        </div>
+        <button class="btn btn-ghost" id="close-modal-virtual">Cerrar</button>
+      </div>
+      <div class="modal-body">
+        <div id="chart-virtual" class="bar-chart"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-ganancias" class="modal-class hidden" aria-hidden="true" role="dialog"
+    aria-label="Ganancias por día y hora">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card modal-content">
+      <div class="modal-header">
+        <div class="modal-title">
+          <h3>Ganancias — TOTAL: <span id="ganancias-total"></span></h3>
+          <div id="ganancias-period" class="modal-subtitle"></div>
+        </div>
+        <button class="btn btn-ghost" id="close-modal-ganancias">Cerrar</button>
+      </div>
+      <div class="modal-body">
+        <div class="row" style="gap:8px; margin-bottom:8px;">
+          <button id="gan-dia-btn" class="btn btn-sm primary">Por día</button>
+          <button id="gan-hora-btn" class="btn btn-sm">Por hora</button>
+          <button id="gan-chart-mode" class="chart-switch" type="button" data-mode="bars">
+            <span class="chart-switch-label">Barras</span>
+            <span class="chart-switch-track"><span class="chart-switch-thumb"></span></span>
+            <span class="chart-switch-label">Curva</span>
+          </button>
+        </div>
+        <div class="chart-grid">
+          <div class="chart-card" id="ganancias-dia-card">
+            <div class="chart-title">Ganancias por día</div>
+            <canvas id="ganancias-dia-canvas"></canvas>
+          </div>
+          <div class="chart-card" id="ganancias-hora-card" style="display:none">
+            <div class="chart-title">Ganancias por hora</div>
+            <canvas id="ganancias-hora-canvas"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-cajas" class="modal-class hidden" aria-hidden="true" role="dialog" aria-label="Cierres de caja">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card modal-content">
+      <div class="modal-header">
+        <div class="modal-title">
+          <h3>Cierres de caja</h3>
+          <div id="cajas-period" class="modal-subtitle"></div>
+        </div>
+        <button class="btn btn-ghost" id="open-cierres-folder">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="fill:#ffffff;">
+            <path d="M20 6h-8l-2-2H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2z">
+            </path>
+          </svg>
+          <span>Ver carpeta</span>
+        </button>
+        <button class="btn btn-ghost" id="close-modal-cajas">Cerrar</button>
+      </div>
+      <div class="modal-body">
+        <div class="table-container">
+          <table class="table stats-cajas">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Usuario</th>
+                <th>Inicio</th>
+                <th>Fin</th>
+                <th style="text-align:right">Tickets</th>
+                <th style="text-align:right">Total</th>
+                <th>Acciones</th>
+              </tr>
+            </thead>
+            <tbody id="cajas-tbody-modal">
+              <tr>
+                <td colspan="7" style="padding:12px">Cargando…</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="modal-dia" class="modal-class hidden" aria-hidden="true" role="dialog"
+    aria-label="Ventas por día y ganancias">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card modal-content modal-dia-wide">
+      <div class="modal-header">
+        <div class="modal-title">
+          <h3>Ventas por día</h3>
+          <div class="modal-subtitle" id="dia-period-label"></div>
+        </div>
+        <div class="modal-header-actions">
+          <button id="dia-mode-ventas" class="btn btn-sm primary">Ventas</button>
+          <button id="dia-mode-ganancias" class="btn btn-sm">Ganancias</button>
+          <button id="dia-chart-mode" class="chart-switch" type="button" data-mode="bars">
+            <span class="chart-switch-label">Barras</span>
+            <span class="chart-switch-track"><span class="chart-switch-thumb"></span></span>
+            <span class="chart-switch-label">Curva</span>
+          </button>
+          <button class="btn btn-ghost" id="close-modal-dia">Cerrar</button>
+        </div>
+      </div>
+      <div class="modal-body dia-modal-body">
+        <div class="dia-layout">
+          <div class="dia-chart-panel">
+            <canvas id="chart-dia-modal-canvas"></canvas>
+          </div>
+          <div class="dia-list-panel">
+            <div class="dia-list-header">
+              <span class="dia-list-title">Detalle por día</span>
+              <span class="dia-list-count" id="dia-list-count"></span>
+            </div>
+            <div id="chart-dia-modal-list" class="dia-list-scroll"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="modal-hora" class="modal-class hidden" aria-hidden="true" role="dialog" aria-label="Ventas por hora">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card modal-content">
+      <div class="modal-header">
+        <h3>Ventas por hora</h3>
+        <button id="hora-chart-mode" class="chart-switch chart-switch-compact" type="button" data-mode="line">
+          <span class="chart-switch-label">Curva</span>
+          <span class="chart-switch-track"><span class="chart-switch-thumb"></span></span>
+          <span class="chart-switch-label">Barras</span>
+        </button>
+        <button class="btn btn-ghost" id="close-modal-hora">Cerrar</button>
+      </div>
+      <div class="modal-body">
+        <canvas id="chart-hora-modal-canvas"></canvas>
+      </div>
+    </div>
+  </div>
+  <div id="modal-metodo" class="modal-class hidden" aria-hidden="true" role="dialog" aria-label="Ventas por método">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card modal-content">
+      <div class="modal-header">
+        <div class="modal-title">
+          <h3>VENTAS POR METODO — TOTAL: <span id="metodo-total"></span></h3>
+          <div id="metodo-period" class="modal-subtitle"></div>
+        </div>
+        <button class="btn btn-ghost" id="close-modal-metodo">Cerrar</button>
+      </div>
+      <div class="modal-body">
+        <div class="row" style="gap:8px; margin-bottom:8px;">
+          <button id="metodo-serie-btn" class="btn btn-sm primary">Serie temporal</button>
+          <button id="metodo-circular-btn" class="btn btn-sm">Distribución</button>
+          <button id="metodo-chart-mode" class="chart-switch" type="button" data-mode="line">
+            <span class="chart-switch-label">Curva</span>
+            <span class="chart-switch-track"><span class="chart-switch-thumb"></span></span>
+            <span class="chart-switch-label">Barras</span>
+          </button>
+        </div>
+        <div class="chart-grid">
+          <div class="chart-card" id="metodo-line-card">
+            <div class="chart-title">Serie temporal por método</div>
+            <canvas id="chart-metodo-line-canvas"></canvas>
+          </div>
+          <div class="chart-card" id="metodo-circular-card" style="display:none">
+            <div class="chart-title">Distribución por método</div>
+            <canvas id="chart-metodo-circular-canvas"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="modal-usuarios" class="modal-class hidden" aria-hidden="true" role="dialog" aria-label="Ventas por usuario">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card modal-content">
+      <div class="modal-header">
+        <h3>Ventas por usuario</h3><button class="btn btn-ghost" id="close-modal-usuarios">Cerrar</button>
+      </div>
+      <div class="modal-body">
+        <div style="display:flex; flex-direction:column; gap:12px;">
+          <div style="height:260px;">
+            <canvas id="chart-users-total-canvas-modal"></canvas>
+          </div>
+          <div class="table-container">
+            <table class="table stats-usuarios">
+              <thead>
+                <tr>
+                  <th>Usuario</th>
+                  <th>Tickets</th>
+                  <th style="text-align:right">Total</th>
+                </tr>
+              </thead>
+              <tbody id="usuarios-tbody-modal">
+                <tr>
+                  <td colspan="3" style="padding:12px">Cargando…</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <script type="module" src="/js/core/utils.js"></script>
+    <script src="/stats.js"></script>
+</body>
+
+</html>

@@ -1,35 +1,348 @@
-/* === users.css — Administración de usuarios === */
-.admin-header{
+/* === users.css — Administración de usuarios (versión profesional) === */
+
+/* --- ENCABEZADO --- */
+.admin-header{}
+.admin-header h1{}
+.admin-actions{}
+
+/* --- CUERPO PRINCIPAL --- */
+.admin-main {
+  padding: 16px;
+  background: color-mix(in oklab, var(--card) 94%, var(--bg));
+  border-radius: 0 0 12px 12px;
+}
+
+.card.card--users{ width:100%; max-width: 1200px; margin:0 auto; }
+.card.card--users .section-head{
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+  margin-bottom:6px; padding:6px 10px;
+  background: linear-gradient(90deg, color-mix(in oklab, var(--accent) 9%, transparent), color-mix(in oklab, var(--primary) 6%, transparent));
+  border-bottom:1px solid var(--border);
+  border-top-left-radius:10px; border-top-right-radius:10px;
+}
+.card.card--users .section-head h3{ margin:0; }
+.card.card--users .users-tools{ display:flex; align-items:center; gap:10px; }
+.card.card--users .table-container{ max-height: 72vh; overflow-y:auto; overflow-x:hidden; padding-right:0; }
+
+/* Scroll container + sticky header como admin */
+.table-container {
+  max-height: 60vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-right: 16px;
+  margin-top: 10px;
+  border-radius: 8px;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+.table-container thead {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+/* Acciones: header centrado, botones pegados a la derecha */
+.users-table thead th:last-child{ text-align:right; padding-right:12px }
+.users-table tbody td.actions-col{
+  text-align:right;
+  display:flex; flex-direction:row; align-items:center; justify-content:flex-end; gap:8px;
+  padding-right:14px;
+}
+.users-table .actions-col .btn,
+.users-table .actions-col .btn-ghost{ margin-left:0 }
+
+/* === TABLA DE USUARIOS === */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: color-mix(in oklab, var(--card) 95%, var(--bg));
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow-1);
+}
+
+.users-table { table-layout: fixed; width: 100%; }
+
+.users-table thead th {
+  color: #fff;
+  text-align: left;
+  padding: 8px 8px;
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.table tbody td {
+  text-align: left;
+  padding: 10px 8px;
+  font-size: 13px;
+  color: var(--text);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.table tbody tr:hover {
+  background: color-mix(in oklab, var(--accent) 10%, transparent);
+  transition: background 0.15s ease-in-out;
+}
+
+/* Última columna (botón Editar) */
+.actions-col {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Column widths and overflow handling */
+.users-table th,
+.users-table td { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.users-table th:nth-child(1), .users-table td:nth-child(1) { width: 12%; }
+.users-table th:nth-child(2), .users-table td:nth-child(2) { width: 30%; }
+.users-table th:nth-child(3), .users-table td:nth-child(3) { width: 34%; }
+.users-table th:nth-child(4), .users-table td:nth-child(4) { width: 24%; }
+
+.users-table td.actions-col { white-space: normal; overflow: visible; }
+.users-table .actions-col .btn,
+.users-table .actions-col .btn-ghost { padding: 6px 8px; font-size: 12px; }
+.users-table .actions-col .btn,
+.users-table .actions-col .btn-ghost{ border-top:none; border-bottom:none }
+/* Acciones: Editar rosa sólido, Eliminar rojo sólido */
+.users-table .actions-col .btn-ghost[data-ed],
+.users-table .actions-col .btn[data-ed]{
+  background: var(--primary); color:#fff;
+  border:1px solid color-mix(in oklab, var(--primary) 60%, black 4%);
+}
+.users-table .actions-col .btn-ghost[data-ed]:hover,
+.users-table .actions-col .btn[data-ed]:hover{ background: var(--primary-600); }
+
+.users-table .actions-col .btn[data-del]{
+  background: var(--danger); color:#fff;
+  border:1px solid color-mix(in oklab, var(--danger) 60%, black 6%);
+}
+.users-table .actions-col .btn[data-del]:hover{ filter: brightness(1.06); }
+
+/* === BOTÓN EDITAR con ícono SVG === */
+.btn-edit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: linear-gradient(135deg, var(--primary), color-mix(in oklab, var(--primary) 80%, #020617 20%));
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+  min-width: 80px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.btn-edit svg {
+  width: 15px;
+  height: 15px;
+  fill: currentColor;
+  opacity: 0.9;
+}
+
+.btn-edit:hover {
+  background: linear-gradient(135deg, #2196f3, #1565c0);
+  transform: translateY(-1px) scale(1.04);
+}
+
+/* Fila de carga */
+.loading {
+  text-align: center;
+  color: var(--text-weak);
+  padding: 16px;
+}
+
+
+
+/* --- ESTADOS --- */
+.loading {
+  text-align: center;
+  color: var(--text-weak);
+  padding: 16px;
+}
+
+/* --- MODAL --- */
+.modal-card {
+  background: #1e1e1e;
+  color: #e8eef7;
+  border: 1px solid #333;
+  border-radius: 16px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.6);
+  overflow: hidden;
+  min-width: 360px;
+}
+.modal-card header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  background: #262626;
+  border-bottom: 1px solid #333;
+  font-weight: 800;
+  font-size: 16px;
+  color: #e8eef7;
+}
+
+.modal-card section {
+  padding: 18px;
+}
+
+.modal-card footer {
+  padding: 14px 18px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+/* --- FORMULARIO --- */
+.grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--text-weak);
+}
+
+.grid input,
+.grid select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #333;
+  background: #121212;
+  color: #e8eef7;
+  transition: 0.2s;
+}
+
+.grid input:focus,
+.grid select:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(59,130,246,0.25);
+}
+
+.role-select.role-admin {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.25);
+  background: rgba(37,99,235,0.08);
+}
+.role-select.role-empleado {
+  border-color: #10b981;
+  box-shadow: 0 0 0 3px rgba(16,185,129,0.25);
+  background: rgba(16,185,129,0.08);
+}
+
+/* opciones legibles en dark */
+.role-select option {
+  background: #1e1e1e;
+  color: #e8eef7;
+}
+
+/* botones en usuarios panel: azul como admin */
+.users-table .btn {
+  background: #1976d2;
+  border-color: #1565c0;
+  color: #fff;
+}
+.users-table .btn:hover { background: #1565c0; }
+.users-table .btn-ghost {
+  color: #64b5f6;
+  border-color: #2b3a4a;
+}
+.users-table .btn-ghost:hover { background: rgba(25,118,210,.12); }
+
+/* top actions buttons */
+/* === Botones azules unificados en Users === */
+.admin-actions .btn,
+.admin-actions a.btn,
+.admin-actions .btn.primary,
+.admin-actions a.btn.primary {
+  background: #1976d2;
+  border-color: #1565c0;
+  color: #fff;
+}
+.admin-actions .btn:hover,
+.admin-actions a.btn:hover,
+.admin-actions .btn.primary:hover,
+.admin-actions a.btn.primary:hover { background: #1565c0; }
+
+/* confirm box buttons */
+.confirm-box .btn {
+  background: #1976d2;
+  border-color: #1565c0;
+  color: #fff;
+}
+.confirm-box .btn-ghost {
+  color: #64b5f6;
+  border-color: #2b3a4a;
+}
+.confirm-box .btn-ghost:hover { background: rgba(25,118,210,.12); }
+
+@media (max-width: 700px) {
+  .grid { grid-template-columns: 1fr; }
+}
+/* Encabezado de sección: título a la izquierda y acción a la derecha */
+.admin-main .card h3{
   display:flex; align-items:center; justify-content:space-between;
-  padding:16px 20px; border-bottom:1px solid var(--border);
-  background: color-mix(in oklab, var(--card) 85%, var(--bg)); backdrop-filter:blur(6px)
 }
-.admin-header h1{ margin:0; font-size:20px; letter-spacing:.3px }
-.admin-actions{ display:flex; gap:10px; align-items:center }
+.admin-main .card h3 #u-change-admin-pass{ margin-left:0; }
+/* Botón Cambiar contraseña: rosa sólido */
+#u-change-admin-pass{ background: var(--accent); color:#fff; border:1px solid color-mix(in oklab, var(--accent) 60%, black 6%); }
+#u-change-admin-pass:hover{ filter: brightness(1.06); }
+.users-table thead th:nth-child(3),
+.users-table tbody td:nth-child(3){ padding-right: 0; }
+.users-table thead th:last-child,
+.users-table tbody td:last-child{ padding-left: 0; }
+.admin-actions .btn{ height:34px; padding:6px 10px; }
 
-.admin-main{ padding:20px }
-
-.table{ width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--border); border-radius:16px; overflow:hidden; box-shadow:var(--shadow-1) }
-.table thead th{
-  text-align:left; font-weight:700; color:var(--text);
-  background: linear-gradient(90deg, var(--accent), color-mix(in oklab, var(--accent) 65%, #000));
-  padding:12px 14px; border-bottom:1px solid var(--border); letter-spacing:.5px; text-transform:uppercase; font-size:12px
+@media (max-width: 1200px){
+  .admin-main{ padding: 12px; }
+  .card.card--users .section-head{ padding:6px 8px; }
+  .users-table thead th{ font-size: 12px; padding: 8px 6px; }
+  .table tbody td{ font-size: 12px; padding: 8px 6px; }
 }
-.table tbody td{ padding:12px 14px; border-bottom:1px solid rgba(255,255,255,.06) }
-.table tbody tr:hover{ background: rgba(255,255,255,.03) }
-.actions-col{ display:flex; gap:8px }
-
-/* modal CRUD (reusa .modal de layout.css) */
-.modal.show{ display:flex }
-.modal.hidden{ display:none }
-.modal-card header{ display:flex; align-items:center; justify-content:space-between; padding:14px 16px; border-bottom:1px solid var(--border); font-weight:800 }
-.modal-card section{ padding:16px }
-.modal-card footer{ padding:12px 16px; border-top:1px solid var(--border); display:flex; justify-content:flex-end; gap:10px }
-.modal-close{ border:none; background:transparent; color:var(--text); font-size:20px; cursor:pointer }
-
-/* form grid */
-.grid{ display:grid; gap:12px; grid-template-columns:1fr 1fr }
-.grid label{ display:flex; flex-direction:column; gap:6px; font-size:14px; color:var(--text-weak) }
-.grid input,.grid select{ width:100%; padding:10px 12px; border-radius:10px; border:1px solid var(--border); background:rgba(255,255,255,.06); color:var(--text) }
-@media (max-width:700px){ .grid{ grid-template-columns:1fr } }
-.grid input:focus,.grid select:focus{ outline:none; border-color:var(--accent); box-shadow:0 0 0 3px rgba(168,85,247,.25) }
+@media (max-width: 980px){
+  .card.card--users{ max-width: 96vw; }
+  .table-container{ max-height: 64vh; }
+}
+@media (max-width: 860px){
+  .admin-actions .btn{ height:32px; padding:6px 8px; }
+  .btn-edit{ font-size: 11px; padding: 5px 8px; min-width: 76px; }
+}
+@media (max-width: 1440px){
+  .admin-main{ padding: 14px; }
+  .users-table thead th{ font-size: 12px; padding: 10px 8px; }
+  .table tbody td{ font-size: 13px; padding: 10px 8px; }
+}
+@media (max-width: 1366px){
+  .admin-main{ padding: 12px; }
+  .card.card--users .section-head{ padding:6px 8px; }
+  .users-table thead th{ font-size: 12px; padding: 8px 6px; }
+  .table tbody td{ font-size: 12px; padding: 8px 6px; }
+}
+@media (max-width: 1280px){
+  .table-container{ max-height: 58vh; }
+}
+@media (max-width: 1024px){
+  .table-container{ max-height: 56vh; }
+  .btn-edit{ font-size: 11px; padding: 5px 8px; min-width: 76px; }
+}
+@media (max-height: 700px){
+  .table-container{ max-height: 52vh; }
+}

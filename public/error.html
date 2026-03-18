@@ -1,0 +1,82 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Error al cargar</title>
+  <style>
+    body{font-family:system-ui,Segoe UI,Roboto,Arial;margin:0;padding:24px;background:#101316;color:#e6e6e6}
+    .card{background:#171a1f;border:1px solid #30343b;border-radius:10px;padding:16px;margin-top:12px}
+    h1{font-size:22px;margin:0 0 6px}
+    .row{display:grid;grid-template-columns:160px 1fr;gap:8px;align-items:start}
+    pre{background:#0f1216;border:1px solid #3b3f46;border-radius:8px;padding:12px;overflow:auto;max-height:50vh}
+    .btn{display:inline-block;margin-top:12px;padding:10px 14px;border-radius:8px;border:1px solid #3b3f46;background:#1f2430;color:#fff;text-decoration:none}
+  </style>
+  </head>
+<body>
+  <h1>No se pudo cargar la aplicación</h1>
+  <div class="card">
+    <div class="row"><div>Motivo</div><div id="reason">—</div></div>
+    <div class="row"><div>Mensaje</div><div id="message">—</div></div>
+    <div class="row"><div>Puerto</div><div id="port">—</div></div>
+    <div class="row"><div>Entorno</div><div id="env">—</div></div>
+    <div class="row"><div>Log</div><div id="log">—</div></div>
+    <div style="margin-top:10px">Detalles</div>
+    <pre id="details">—</pre>
+    <a class="btn" id="copy" href="#">Copiar detalles</a>
+    <div style="margin-top:16px">
+      <div><strong>Chequeos detectados</strong></div>
+      <ul id="issues" style="margin:8px 0 0 18px"></ul>
+    </div>
+  </div>
+
+  <script>
+    (function(){
+      const qs = new URLSearchParams(location.search);
+      const reason = qs.get('reason') || 'UNKNOWN';
+      let details = {};
+      try{ details = JSON.parse(decodeURIComponent(qs.get('d')||'{}')||'{}'); }catch{}
+      const msg = details && details.error ? String(details.error) : '';
+      const port= details && details.port != null ? String(details.port) : '';
+      const env = details && details.isDev ? 'desarrollo' : 'producción';
+      const log = details && details.logFile ? String(details.logFile) : '';
+      const pretty = JSON.stringify(details, null, 2);
+      const set = (id, v)=>{ var el = document.getElementById(id); if (el) el.textContent = v || '—'; };
+      set('reason', reason);
+      set('message', msg);
+      set('port', port);
+      set('env', env);
+      set('log', log);
+      set('details', pretty);
+      try {
+        const ul = document.getElementById('issues');
+        const diag = details && details.diag || {};
+        const issues = (diag && diag.issues) || [];
+        const portStatus = (diag && diag.portStatus) || {};
+        const items = [];
+        for (const codeMsg of issues) {
+          const code = codeMsg.code || 'UNKNOWN';
+          const msg  = codeMsg.msg || String(code);
+          let tip = '';
+          if (code === 'VC_REDIST_MISSING') tip = 'Instalá Visual C++ Redistributable (x64): https://aka.ms/vs/17/release/vc_redist.x64.exe';
+          if (code === 'PORT_IN_USE') tip = 'Cambiá el puerto del servidor (ej: 3100) o cerrá la app que usa 3000';
+          if (code === 'NO_WRITE_USERDATA') tip = 'Ejecutar como administrador o revisar antivirus/permisos de escritura';
+          if (code === 'NODE_BIN_MISSING') tip = 'Reinstalá la aplicación (paquete incompleto)';
+          if (code === 'SERVER_SCRIPT_MISSING') tip = 'Paquete dañado: falta server.mjs en recursos';
+          items.push(`${msg}${tip ? ' — '+tip : ''}`);
+        }
+        const ports = Object.keys(portStatus);
+        if (ports.length) {
+          items.push('Estado de puertos: ' + ports.map(p=>`${p}:${portStatus[p]}`).join(', '));
+        }
+        if (ul) {
+          if (!items.length) ul.innerHTML = '<li>Sin problemas detectados automáticamente</li>';
+          else ul.innerHTML = items.map(t=>`<li>${t}</li>`).join('');
+        }
+      } catch {}
+      const btn = document.getElementById('copy');
+      if (btn) btn.addEventListener('click', function(e){ e.preventDefault(); try{ navigator.clipboard.writeText(`Motivo: ${reason}\nMensaje: ${msg}\nPuerto: ${port}\nEntorno: ${env}\nLog: ${log}\n\n${pretty}`); }catch{} });
+    })();
+  </script>
+</body>
+</html>

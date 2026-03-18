@@ -1,6 +1,375 @@
-/* === modal.css — estilos específicos de modales POS === */
-.kbd{
-  display:inline-flex; align-items:center; justify-content:center; min-width:22px; height:22px; padding:0 6px; margin-right:8px;
-  font-size:12px; font-weight:700; line-height:1; border:1px solid var(--border); border-radius:6px;
-  background:color-mix(in oklab, var(--panel) 88%, white 12%); color:var(--text-weak);
+/* === modal.css — estilos específicos de modales POS (LIGHT) === */
+.kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  margin-right: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--text-weak);
+}
+
+#picker-modal.hidden {
+  display: none !important;
+}
+
+#picker-modal .picker-card,
+#picker-modal .modal-content,
+#picker-modal .modal-content.picker {
+  width: 820px !important;
+  max-height: 92vh !important;
+  background: var(--panel) !important;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+}
+
+.modal-content.picker {
+  width: 820px;
+  height: 720px;
+  max-height: 92vh;
+  background: var(--panel);
+  border-radius: 8px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border);
+}
+
+#picker-modal .modal-header {
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#picker-modal .modal-header h3 {
+  margin: 0;
+  color: var(--text);
+  font-size: 20px;
+}
+
+#picker-close {
+  font-size: 26px;
+  background: transparent;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
+
+#picker-modal .modal-body {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+#picker-search {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 6px;
+  background: var(--input-bg);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-size: 16px;
+}
+
+#picker-list {
+  flex: 1;
+  overflow-y: auto !important;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.picker-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  color: #ddd;
+}
+
+.picker-table thead {
+  position: sticky;
+  top: 0;
+  background: var(--surface);
+  color: var(--text-weak);
+  font-size: 14px;
+  z-index: 10;
+}
+
+:root[data-theme="light"] .picker-table thead,
+:root[data-theme="light"] .picker-table th {
+  color: #000 !important;
+}
+
+.picker-table th,
+.picker-table td {
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.picker-row {
+  cursor: pointer;
+}
+
+.picker-row:hover {
+  background: #333;
+}
+
+.picker-row.active {
+  background: #5a2cff !important;
+  color: #fff !important;
+  font-weight: bold;
+}
+
+#picker-modal .modal-footer {
+  padding: 12px;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  text-align: right;
+}
+
+#picker-list table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+#picker-tbody tr {
+  cursor: pointer;
+}
+
+#picker-tbody td {
+  padding: 8px 10px;
+  vertical-align: middle;
+  font-size: 14px;
+  color: var(--text);
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pk-code {
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+
+.pk-name {
+  text-align: left;
+}
+
+.pk-price {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.pk-stock {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.picker-table td.pk-code,
+.picker-table th:first-child {
+  width: 180px;
+}
+
+#picker-tbody tr:hover {
+  background: rgba(236, 72, 153, .10);
+}
+
+#picker-tbody tr.active,
+#picker-tbody tr.is-active {
+  background: rgba(236, 72, 153, .22) !important;
+}
+
+.confirm-box {
+  background: #1e1e1e;
+  color: #e8eef7;
+  border: 1px solid #333;
+  padding: 20px;
+  border-radius: 8px;
+  min-width: 320px;
+  text-align: center;
+}
+
+:root[data-theme="light"] .confirm-overlay {
+  background: rgba(15, 23, 42, .45) !important;
+}
+
+:root[data-theme="light"] .confirm-box {
+  background: #ffffff !important;
+  color: #0f172a !important;
+  border: 1px solid rgba(15, 23, 42, .12) !important;
+}
+
+.confirm-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.confirm-buttons button {
+  padding: 10px 16px;
+}
+
+.modal-class {
+  position: fixed !important;
+  inset: 0 !important;
+  align-items: center !important;
+  justify-content: center !important;
+  z-index: 2147483647 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+}
+
+.modal-class.hidden {
+  display: none !important;
+}
+
+.modal-class .modal-backdrop {
+  z-index: -1 !important;
+}
+
+.modal-card {
+  background: var(--panel);
+  color: var(--text);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+*:root[data-theme="light"] .modal-card {
+  background: #ffffff;
+}
+
+#login-card {
+  width: min(520px, 92vw);
+}
+
+#admin-gate .modal-card {
+  width: min(520px, 92vw);
+}
+
+.modal-header {
+  background: var(--panel);
+  border-bottom: 1px solid var(--border);
+}
+
+*:root[data-theme="light"] .modal-header {
+  background: rgba(99, 102, 241, 0.08);
+}
+
+.modal-body {
+  background: var(--panel);
+}
+
+*:root[data-theme="light"] .modal-body {
+  background: #f9fafb;
+}
+
+.modal-footer {
+  background: var(--panel);
+  border-top: 1px solid var(--border);
+}
+
+#modal-hora .modal-card,
+#modal-hora .modal-content {
+  width: 920px !important;
+  height: 560px !important;
+  max-width: 92vw !important;
+  max-height: 86vh !important;
+  display: flex !important;
+  flex-direction: column !important;
+  overflow: hidden !important;
+}
+
+#modal-hora .modal-header {
+  padding: 12px 16px !important;
+}
+
+#modal-hora .modal-body {
+  padding: 12px !important;
+  flex: 1 1 auto !important;
+  display: flex !important;
+}
+
+#modal-hora .modal-body canvas {
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+}
+
+.pwd-field {
+  position: relative;
+  display: block
+}
+
+.pwd-field .input {
+  padding-right: 44px
+}
+
+.pwd-toggle {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: var(--text-weak);
+  cursor: pointer;
+}
+
+.pwd-toggle:hover {
+  color: var(--accent)
+}
+
+.pwd-toggle .icon {
+  width: 20px;
+  height: 20px
+}
+
+.pwd-toggle .icon-eye-off {
+  display: none
+}
+
+.pwd-toggle.showing {
+  color: var(--accent);
+  background: rgba(236, 72, 153, .14);
+  border-radius: 999px;
+}
+
+.pwd-toggle.showing .icon-eye {
+  display: none
+}
+
+.pwd-toggle.showing .icon-eye-off {
+  display: block
+}
+
+.modal-class .modal-card,
+.modal-class .modal-content {
+  position: relative !important;
+  z-index: 2147483646 !important;
 }

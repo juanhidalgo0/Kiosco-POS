@@ -19,7 +19,7 @@ export function initFooterTicker({ el }) {
 
   // Actualización inicial + intervalo
   tick();
-  const interval = setInterval(tick, 2000);
+  const interval = setInterval(tick, 15000);
 
   // Detener ticker al cerrar turno
   document.addEventListener('turno:cerrado', () => {

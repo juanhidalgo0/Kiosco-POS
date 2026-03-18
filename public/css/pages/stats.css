@@ -1,0 +1,192 @@
+/* ======== RESET / BASE ======== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+h2,
+h3 {
+  margin: 0 0 12px 0;
+}
+
+a,
+button {
+  cursor: pointer;
+}
+
+/* ======== HEADER ======== */
+.stats-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 24px;
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--border);
+}
+
+.stats-header h2 {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.stats-header .actions {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: color-mix(in oklab, var(--accent) 10%, var(--surface));
+}
+
+/* ======== GRID ======== */
+.grid {
+  display: grid;
+  gap: 20px;
+  padding: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+/* ======== CARD ======== */
+.card {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.card h3 {
+  margin-bottom: 14px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* ===== STATS CARD ===== */
+.stats-card {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 12px;
+}
+
+.stat-item {
+  background: color-mix(in oklab, var(--accent) 10%, transparent);
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.stat-item .label {
+  font-size: 13px;
+  opacity: .7;
+}
+
+.stat-item .value {
+  margin-top: 4px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* ===== PAYMENT LIST STYLE ===== */
+.stats-card.payment {
+  display: block;
+}
+
+.stats-card.payment .stat-item {
+  background: transparent;
+  border-radius: 0;
+  padding: 10px 0;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+}
+
+.stats-card.payment .stat-item:last-child {
+  border-bottom: none;
+}
+
+.stats-card.payment .stat-item .label {
+  font-size: 15px;
+  opacity: .85;
+}
+
+.stats-card.payment .stat-item .value {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* ===== TABLE ===== */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: 8px 6px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.table th {
+  opacity: .7;
+}
+
+.table td:last-child {
+  text-align: right;
+}
+
+/* ===== LIST ===== */
+.list {
+  padding-left: 18px;
+  line-height: 1.8;
+  opacity: .85;
+}
+
+/* ===== TOAST ===== */
+#toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--card);
+  padding: 12px 20px;
+  border-radius: 10px;
+  color: var(--text);
+  opacity: 0;
+  pointer-events: none;
+  font-size: 15px;
+}
+
+#toast.show {
+  opacity: 1;
+}
+
+/* ===== LOADER ===== */
+.loader {
+  border: 3px solid var(--border);
+  border-top: 3px solid var(--text);
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  animation: spin .8s linear infinite;
+  margin: 10px auto;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

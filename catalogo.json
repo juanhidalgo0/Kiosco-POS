@@ -1,0 +1,2994 @@
+[
+  {
+    "data-nombre": "HEINEKEN LATA X 473",
+    "nombre": "Heineken Lata x473",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748019970/heineken_sldqcl.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Latas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "GROLSCH CERVEZA EN LATA X 473",
+    "nombre": "Grolsch Lata x473",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748019969/grolsch_ov17ec.jpg",
+    "categoria": "Cerveza",
+    "subcategoria": "Latas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "IMPERIAL APA LATA X 473",
+    "nombre": "Imperial APA Lata x473",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748019970/impApa_gddzxs.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Latas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "IMPERIAL GOLDEN LATA X 473",
+    "nombre": "Imperial Golden Lata x473",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748019970/impGolden_ssvmtz.png",
+    "categoria": "Cerveza",
+    "subcategoria": "Latas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "IMPERIAL IPA LATA X 473",
+    "nombre": "Imperial IPA X473",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748019970/impIpa_ucbep3.jpg",
+    "categoria": "Cerveza",
+    "subcategoria": "Latas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "IMPERIAL STOUT LATA X 473",
+    "nombre": "Imperial Stout Lata X473",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748019971/impNegra_qj8pxj.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Latas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "QUILMES LATA  473 CM3",
+    "nombre": "Quilmes Lata X473",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748019972/quilmes_uvx6yq.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Latas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "QUILMES IPA LATA X 473",
+    "nombre": "Quilmes IPA Lata x473",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748019972/quilmesIpa_kqzmxj.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Latas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "QUILMES LATA STOUT X 473",
+    "nombre": "Quilmes Stout Lata x473",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748019973/quilmesStout_owxfex.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Latas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "SANTA FE CERVEZA LATA X 473",
+    "nombre": "Santa Fe Lata x473",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748019973/santaFe_kjvvxr.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Latas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "STELLA ARTOIS LATA X 473",
+    "nombre": "Stella Lata x473",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748019974/stella_mt7t4e.png",
+    "categoria": "Cerveza",
+    "subcategoria": "Latas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "ANDES CERVEZA IPA X473",
+    "nombre": "Andes IPA X473",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748019968/andesIpa_haispe.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Latas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "ANDES ROJA LATA X 473",
+    "nombre": "Andes Roja x473",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748019968/andesRoja_lmcohx.jpg",
+    "categoria": "Cerveza",
+    "subcategoria": "Latas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "ANDES NEGRA LATA X 473",
+    "nombre": "Andes Negra Lata x473",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748019969/andesNegra_sxfwoq.png",
+    "categoria": "Cerveza",
+    "subcategoria": "Latas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "ANDES RUBIA LATA X 473",
+    "nombre": "Andes Rubia Lata x473",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748019969/andesRubia_ro8snc.png",
+    "categoria": "Cerveza",
+    "subcategoria": "Latas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "361 CERVEZA LATA X 473",
+    "nombre": "361 Lata x473",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748019975/361_dbfr49.jpg",
+    "categoria": "Cerveza",
+    "subcategoria": "Latas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "CORONA LATA X 410",
+    "nombre": "Corona Lata x410",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748019969/corona_ihrgl4.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Latas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "BRAHMA LATA PACK X 6",
+    "nombre": "Brahma 473ml x6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017569/imagenesWeb/brahma_lata_pack_x_6.jpg",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "QUILMES LATA X 473 PACK X 6",
+    "nombre": "Quilmes 473ml x6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017570/imagenesWeb/quilmes_lata_x_473_pack_x_6.jpg",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "ISENBECK PACK X 6",
+    "nombre": "Isenbeck 473ml x6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017571/imagenesWeb/isenbeck_pack_x_6.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "BUDWEISER LATA PACK X 6",
+    "nombre": "Budweiser 473ml x6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017573/imagenesWeb/budweiser_lata_pack_x_6.png",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "STELLA ARTOIS LATA X 473 PACK X 6",
+    "nombre": "Stella 473ml x6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017574/imagenesWeb/stella_artois_lata_x_473_pack_x_6.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "361 CERVEZA LATA PACK X 6",
+    "nombre": "361 473ml x6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017576/imagenesWeb/361_cerveza_lata_pack_x_6.png",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "QUILMES LATA NEGRA PACK X 6",
+    "nombre": "Quilmes Stout 473ml x6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017577/imagenesWeb/quilmes_lata_negra_pack_x_6.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "SANTA FE CERVEZA PACK X 6",
+    "nombre": "Santa Fe 473ml x6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017580/imagenesWeb/santa_fe_cerveza_pack_x_6.jpg",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "HEINEKEN CERVEZA EN LATA PACK X 6",
+    "nombre": "Heineken 473ml 6x",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017581/imagenesWeb/heineken_cerveza_en_lata_pack_x_6.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "GROLSCH CERVEZA LATA PACK X 6",
+    "nombre": "Grolsch 473ml x6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017582/imagenesWeb/grolsch_cerveza_lata_pack_x_6.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "ANDES CERVEZA LATA ROJA NEGRA IPA PACK X 6",
+    "nombre": "Andes Rubia 473ml x6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017566/imagenesWeb/andes_rubia_lata_x_473.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "ANDES CERVEZA LATA ROJA NEGRA IPA PACK X 6",
+    "nombre": "Andes Roja 473ml x6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017563/imagenesWeb/andes_roja_lata_x_473.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "ANDES CERVEZA LATA ROJA NEGRA IPA PACK X 6",
+    "nombre": "Andes Ipa 473ml x6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017562/imagenesWeb/andes_cerveza_ipa_x473.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "ANDES CERVEZA LATA ROJA NEGRA IPA PACK X 6",
+    "nombre": "Andes Negra 473ml x6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017565/imagenesWeb/andes_negra_lata_x_473.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "AMSTEL PACK X 6",
+    "nombre": "Amstel 473ml x6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017588/imagenesWeb/amstel_pack_x_6.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "IMPERIAL CERVEZA EN LATA PACK X 6",
+    "nombre": "Imperial Lager 473ml x6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017589/imagenesWeb/imperial_lager_x_473.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "IMPERIAL GOLDEN LATA PACK X 6",
+    "nombre": "Imperial Golden 473ml x6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017590/imagenesWeb/imperial_golden_lata_pack_x_6.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "IMPERIAL IPA/APA/NEGRA LATA PACK X 6",
+    "nombre": "Imperial IPA 473ml X6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017592/imagenesWeb/imperial_ipa_apa_negra_lata_pack_x_6.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "IMPERIAL IPA/APA/NEGRA LATA PACK X 6",
+    "nombre": "Imperial Roja 473ml X6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748018626/improja_ckxsu6.png",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "IMPERIAL IPA/APA/NEGRA LATA PACK X 6",
+    "nombre": "Imperial APA 473ml X6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748018626/impapa_fe8x1h.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "IMPERIAL IPA/APA/NEGRA LATA PACK X 6",
+    "nombre": "Imperial Cream Stout 473ml X6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748018626/impstout_g41bm5.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "WARSTEINER CERVEZA LATA PACK X 6",
+    "nombre": "Warsteiner 473ml X6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017597/imagenesWeb/warsteiner_cerveza_lata_pack_x_6.jpg",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "SCHNEIDER CERV LATA PACK X 6",
+    "nombre": "Schneider 473ml X6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017598/imagenesWeb/schneider_cerv_lata_pack_x_6.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "CORONA CERVEZA LATA PACK X 6",
+    "nombre": "Corona 410ml X6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017568/imagenesWeb/corona_lata_x_410.jpg",
+    "categoria": "Cerveza",
+    "subcategoria": "Packs",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "PEPSI X 1.5",
+    "nombre": "Pepsi x1.5 LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748020846/pepsi1-5_zo9nql.jpg",
+    "categoria": "Gaseosas",
+    "subcategoria": "Linea Pepsi",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "MIRINDA X 1,5 LTROS.",
+    "nombre": "Mirinda x 1.5LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748020854/mirinda-15_biberb.jpg",
+    "categoria": "Gaseosas",
+    "subcategoria": "Linea Pepsi",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "MANAOS GASEOSA X 2.25 LTS",
+    "nombre": "Manaos Cola x2.25 LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017996/clzaxahy8tzq3ftfzqqg.jpg",
+    "categoria": "Gaseosas",
+    "subcategoria": "Linea Manaos",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "MANAOS GASEOSA X 2.25 LTS",
+    "nombre": "Manaos Cola x2.25 LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017996/clzaxahy8tzq3ftfzqqg.jpg",
+    "categoria": "Gaseosas",
+    "subcategoria": "Linea Manaos",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "MANAOS GASEOSA X 2.25 LTS",
+    "nombre": "Manaos Lima x2.25 LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017990/hrsksbv1wf7yo3eidit1.jpg",
+    "categoria": "Gaseosas",
+    "subcategoria": "Linea Manaos",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "MANAOS GASEOSA X 2.25 LTS",
+    "nombre": "Manaos Pomelo x2.25 LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017990/hqs2e5slexj7sib94e00.jpg",
+    "categoria": "Gaseosas",
+    "subcategoria": "Linea Manaos",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "MANAOS SODA X 2 LTS",
+    "nombre": "Manaos Soda x2 LT",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017992/hc4z8nrurxwdcazcays0.jpg",
+    "categoria": "Gaseosas",
+    "subcategoria": "Linea Manaos",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "COCA LATA X 354",
+    "nombre": "Coca Cola Lata x354ml",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017611/imagenesWeb/coca_lata_x_354.webp",
+    "categoria": "Gaseosas",
+    "subcategoria": "Linea Coca",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "COCA LIGHT X 500",
+    "nombre": "Coca Cola ZERO x 500ml.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017612/imagenesWeb/coca_light_x_500.webp",
+    "categoria": "Gaseosas",
+    "subcategoria": "Linea Coca",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "COCA COLA X 1 LTS",
+    "nombre": "Coca Cola x 1LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017614/imagenesWeb/coca_cola_x_1_lts.webp",
+    "categoria": "Gaseosas",
+    "subcategoria": "Linea Coca",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "COCA COLA  X 1,5 LTROS.",
+    "nombre": "Coca Cola x 1.5LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017615/imagenesWeb/coca_cola__x_1%2C5_ltros..webp",
+    "categoria": "Gaseosas",
+    "subcategoria": "Linea Coca",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "COCA COLA ZERO X 1,5 LTROS",
+    "nombre": "Coca Cola ZERO x 1.5LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017616/imagenesWeb/coca_cola_zero_x_1%2C5_ltros.jpg",
+    "categoria": "Gaseosas",
+    "subcategoria": "Linea Coca",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "COCA COLA X 2.25",
+    "nombre": "Coca Cola x 2.25LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017618/imagenesWeb/coca_cola_x_2.25.webp",
+    "categoria": "Gaseosas",
+    "subcategoria": "Linea Coca",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "COCA COLA ZERO X 2.25",
+    "nombre": "Coca Cola ZERO x 2.25LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017619/imagenesWeb/coca_cola_zero_x_2.25.webp",
+    "categoria": "Gaseosas",
+    "subcategoria": "Linea Coca",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "COCA COLA X 3",
+    "nombre": "Coca Cola x 3LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017620/imagenesWeb/coca_cola_x_3.webp",
+    "categoria": "Gaseosas",
+    "subcategoria": "Linea Coca",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "FANTA X 500",
+    "nombre": "Fanta x 500ml.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017621/imagenesWeb/fanta_x_500.webp",
+    "categoria": "Gaseosas",
+    "subcategoria": "Linea Coca",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "FANTA NARANJA X 1,5 LTRO",
+    "nombre": "Fanta x 1.5LT",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017623/imagenesWeb/fanta_naranja_x_1%2C5_ltro.webp",
+    "categoria": "Gaseosas",
+    "subcategoria": "Linea Coca",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "FANTA X 2.25",
+    "nombre": "Fanta x 2.25LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017624/imagenesWeb/fanta_x_2.25.webp",
+    "categoria": "Gaseosas",
+    "subcategoria": "Linea Coca",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "FANTA X 3",
+    "nombre": "Fanta x 3LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748017625/imagenesWeb/fanta_x_3.webp",
+    "categoria": "Gaseosas",
+    "subcategoria": "Linea Coca",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "BUDWEISER CERVEZA LATA X 473",
+    "nombre": "Budweiser Lata x473",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748019970/budweiser_z1hgq1.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Latas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "BRAHMA LATA X473",
+    "nombre": "Brahma Lata x473",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748019969/brahma_yieplu.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Latas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "MILLER X 710",
+    "nombre": "Miller x710",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748123019/rpfipokpdkqroxdchijf.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Latones",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "BUDWEISER CERVEZA LATA X 710",
+    "nombre": "Budweiser x710",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748123019/vh68g5iokedhyxijhien.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Latones",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "QUILMES LATON X 710",
+    "nombre": "Quilmes x710",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748123020/ewc2opoirxvoyrxraqgm.png",
+    "categoria": "Cerveza",
+    "subcategoria": "Latones",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "STELLA ARTOIS LATA X 710",
+    "nombre": "Stella Artois x710",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748123020/m1rrzzhtxvbyvjsl24zn.png",
+    "categoria": "Cerveza",
+    "subcategoria": "Latones",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "SCHNEIDER CERVEZA LATA X 710",
+    "nombre": "Schneider x710",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748123020/m1rrzzhtxvbyvjsl24zn.png",
+    "categoria": "Cerveza",
+    "subcategoria": "Latones",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "BRAHMA LATON X 710",
+    "nombre": "Brahma x710",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748123019/mnp6kawavapffzew00du.jpg",
+    "categoria": "Cerveza",
+    "subcategoria": "Latones",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "AMSTEL CERVEZA EN LATA X 710",
+    "nombre": "Amstel x710",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748123019/redz5hllwwiz8gnkt2xa.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Latones",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "HEINEKEN CERVEZA LATA X 710",
+    "nombre": "Heineken x710",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748123019/rx8mnfsomwkfo5vrt3th.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Latones",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "PATAGONIA VERA IPA BOTELLA X 710",
+    "nombre": "Patagonia Vera IPA X710",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748124786/fwcb10yb4eigkg0opdgs.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Botellas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "PATAGONIA LAGER DEL SUR X 730",
+    "nombre": "Patagonia Lager del Sur x710",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748124785/a9pqhhlfd78gtcf0rqb7.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Botellas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "PATAGONIA BOHEMIAN X 730",
+    "nombre": "Patagonia Bohemian Pilsener x710",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748124784/gksmkaylmrrkeap136cq.jpg",
+    "categoria": "Cerveza",
+    "subcategoria": "Botellas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "PATAGONIA AMBAR LAGER X 730",
+    "nombre": "Patagonia Amber Lager x710",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748124784/gbcq532snlcy7mzpz1wj.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Botelllas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "PATAGONIA IPA KM 24.7 X 730",
+    "nombre": "Patagonia 24.7 x710",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748124784/fwebtpy3yrefnwpxibou.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Botellas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "CORONA X 710",
+    "nombre": "Corona x710",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748124783/v7y7ckhxmdb0cnuas8wn.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Botellas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "PATAGONIA AMBAR LAGER X 730",
+    "nombre": "Patagonia Amber Lager x710",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748124784/gbcq532snlcy7mzpz1wj.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Botellas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "361 CERVEZA DESCARTABLE X 1000",
+    "nombre": "361 Cerveza x1 Litro",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748124783/emiqh0x63ndzmjcu6ida.jpg",
+    "categoria": "Cerveza",
+    "subcategoria": "Botellas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "SANTA JULIA VINO TINTO DULCE X750",
+    "nombre": "Santa Julia Tinto Dulce x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237614/eoman9vtalgfu3wvi0ue.png",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "SANTA FILOMENA X 700",
+    "nombre": "Santa Filomena x700",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237614/hyiuigxxdlkhbrzgw3bi.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "QUARA MALBEC X 750",
+    "nombre": "Quara x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237607/jtwkaacz4knuas2qdunz.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "SANTA FILOMENA VINO PATERO TINTO X 1.125",
+    "nombre": "Santa Filomena x1.125",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237607/qzl1byllypcwucl49suw.png",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "POSTALES BIVAR CAB-MALB X 750",
+    "nombre": "Postales x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237607/qyjah90nmq9achidxtsn.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "PORTILLO MALBEC X 750",
+    "nombre": "Portillo Malbec x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237607/moesxz6okm4yadm5emjz.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "PERRO CALLEJERO VINO TINTO X 750",
+    "nombre": "Perro Callejero x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237606/nzkxlysigb1dglc9ma3z.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "PECADO VINO TINTO X 750",
+    "nombre": "Pecado x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237606/luzub92kl2xox1ohhkrx.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "NAMPE MALBEC",
+    "nombre": "Nampe Malbec x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237601/fiyqlmciml5mzzjdxgnc.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "OTRO LOCO MAS X750",
+    "nombre": "Otro Loco Más x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237602/wdebhkrl8xrtnhswrtqt.png",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "SUC MICHEL TORINO TINTO X 700",
+    "nombre": "Michel Torino Tinto x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237601/qtvonr4qyrsr6mri4qi8.webp",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "SUC M.TORINO TINTO ABOCADO X 700",
+    "nombre": "Michel Torino Abocado x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237601/t74riujcfndlo8ympy6b.webp",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "NAVARRO CORREA LOS ARBOLES CAB SAUV X 750",
+    "nombre": "Los Árboels Cabernet x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237596/ptjej8csxkekdtlwyada.webp",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "NAVARRO C. LOS ARBOLES MALBEC X 700",
+    "nombre": "Los Árboles Malbec x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237596/dhmmf2tiuln8fxwuffry.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "LOPEZ VINO MALBEC X 750",
+    "nombre": "López Malbec x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237596/unwwk2r2jszjmxrisdss.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "LATITUD 33 VINO MALBEC X 700",
+    "nombre": "Latitud 33 Malbec x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237595/lkwc5yw0hj9jc1ouaqyc.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "HORMIGA NEGRA VINO MALBEC X 750",
+    "nombre": "Hormiga Negra x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237595/vjzojby1uyujswpmngio.png",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "LAS MORAS CABERNET SAUVIG. X 750",
+    "nombre": "Finca Las Moras Cabernet x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237591/wqmbbuuaavpvcefepwxl.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "ESTANCIA MENDOZA CABERNET MALBEC X 700",
+    "nombre": "Estancia Mendoza Cab-Malbec x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237591/avrsw8upl9vaic8c53cv.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "EMILIA RED BLEND X 750",
+    "nombre": "Emilia Red Blend x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237591/sveaflgwkgi8flhavtki.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "DADA NRO 8 CHOCOLATE X 700",
+    "nombre": "Dadá #8 x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237590/rzyquoyxdyqqnrnqcpmt.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "DON VALENTIN LACRADO",
+    "nombre": "Don Valentín Lacrado x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237590/nqmwxboednb4lityk60d.webp",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "DADA 1 X750ML",
+    "nombre": "Dadá #1 x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237589/pssl1dh1oarum4vwjukr.webp",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "CORDERO CON PIEL DE LOBO MALBEC",
+    "nombre": "Cordero con Piel de Lobo x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237587/qnhi7h87bfakqdy2q9pa.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "CONEJO VERDE VINO TINTO X 700",
+    "nombre": "Conejo Verde x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237586/abxmyzzwx1x0tjkd9vxh.png",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "CUESTA DEL MADERO VINO TINTO X 750",
+    "nombre": "Cuesta Del Madero x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237587/fv5syacnwgeibb5vk5dk.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "CIRCUS MALBEC X 750",
+    "nombre": "Circus Malbec x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237586/dpxkn9q4qqcfvlnfx5gl.webp",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "CABARCENO VINO PATERO TINTO X 750",
+    "nombre": "Cabarceno Patero x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237583/wv1wisaoqxmtkyavk4pb.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "BENJAMIN MALBEC X 750",
+    "nombre": "Benjamin Malbec x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237582/zbtrnuyuwq6lrp481ljz.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "NORTON 1895 RED BLEND X 750",
+    "nombre": "1895 Red Blend x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237582/asmfai0q2hbbnqc0ynhn.png",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "CABARCENO VINO PATERO X 1.125",
+    "nombre": "Cabarceno Patero x1.125",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237582/lvl42jpccparilltcavw.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "ALMA MORA MALBEC X 750",
+    "nombre": "Alma Mora Malbec x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237582/yi6mt86lz7mc8evwvdcz.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "ALMA MORA CABERNET SAUVIGNON X 700",
+    "nombre": "Alma Mora Cabernet",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237582/ocfmulelywmf2xa2lgvu.webp",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "VIÑAS DE BALBO X 1.125",
+    "nombre": "Viñas de Balbo x1.125",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237582/sfwxcvmvilaycrpcwrxv.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "VIÑAS DE ALVEAR X 1.125",
+    "nombre": "Viña de Alvear x1.125",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237582/t1rdthtsv3zbbue40swm.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "VIÑA MAYOR VINO TINTO X 700",
+    "nombre": "Viña Mayor x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237582/moyy3egs1gxjqsspxbi7.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "UVITA TINTO TETRA X 1 LTRO.",
+    "nombre": "Uvita Tinto",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237581/mx1acb1r30pxrmcokbhi.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "UVITA  TINTO DULCE TETRA X 1LT",
+    "nombre": "Uvita Tinto Dulce",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237581/u8bbwjiuxscxupezntcm.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "TORO VIEJO TINTO X 1.125",
+    "nombre": "Toro Clásico x1.125",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237581/plug7jz5davg8bbz84jq.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "TORO VIEJO CLASICO X 700",
+    "nombre": "Toro Clásico x700",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237581/sgxideqjtglq5ldrv8d7.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "TERMIDOR TETRA TINTO X 1 LTS",
+    "nombre": "Termidor",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237581/grxakkt1sz4arlnokppz.png",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "UVITA VINO TINTO BOTELLON X 1.125 LTS",
+    "nombre": "Uvita Botellón x1.125",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237581/ak2aeq1hakuadj88c2yv.webp",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "VIÑALBA MALBEC X 700",
+    "nombre": "Viñalba Malbec x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748237581/npij1ngph6bvyh7epyvy.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Tinto",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "UVITA BLANCO TETRABRIK X 1 LTO.",
+    "nombre": "Uvita Blanco",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748410937/lksuesc4aajkqhi2oooy.webp",
+    "categoria": "Vinos",
+    "subcategoria": "Blanco",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "UVITA TETRA BLANCO DULCE X 1 LTRO",
+    "nombre": "Uvita Blanco Dulce",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748410937/q2bcm4msuwgjouc8tdir.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Blanco",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "NEW AGE X 750",
+    "nombre": "New Age x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748410938/tgm8pq1rlpxpi4sz9edo.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Blanco",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "NORTON COSECHA TARDIA BLANCO X 7750",
+    "nombre": "Cosecha Tardía x750",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748410938/lfcnbjoo6kkmn5lhsepl.jpg",
+    "categoria": "Vinos",
+    "subcategoria": "Blanco",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "TANG TODOS LOS SABORES",
+    "nombre": "TANG",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748503845/zdtdyrnkri9xer6gtnvc.jpg",
+    "categoria": "Jugos",
+    "subcategoria": "En Sobre",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "ARCOR JUGO EN SOBRE",
+    "nombre": "ARCOR",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748503845/rjcxv2wvfuu1grhzryej.jpg",
+    "categoria": "Jugos",
+    "subcategoria": "En Sobre",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "CLIGHT TODOS LOS SABORES",
+    "nombre": "CLIGHT",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748503845/evwtw0gilgaadrykhf0w.png",
+    "categoria": "Jugos",
+    "subcategoria": "En Sobre",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "ADES FRUTAS TROPICALES X 1 LTS",
+    "nombre": "ADES Frutas Tropicales x 1LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748504655/npyuirlnhbraxj8bt0bx.webp",
+    "categoria": "Jugos",
+    "subcategoria": "Baggio/Cepita/Ades",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "ADES NARANJA X 1 LTS",
+    "nombre": "ADES Naranja x 1LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748504655/npyuirlnhbraxj8bt0bx.webp",
+    "categoria": "Jugos",
+    "subcategoria": "Baggio/Cepita/Ades",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "ADES MANZANA X 1",
+    "nombre": "ADES Manzana x 1LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748504655/npyuirlnhbraxj8bt0bx.webp",
+    "categoria": "Jugos",
+    "subcategoria": "Baggio/Cepita/Ades",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "ADES NARANJA X 200",
+    "nombre": "ADES Naranja x 200ml.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748504654/qutfcpivp3vhi3vmlrxu.webp",
+    "categoria": "Jugos",
+    "subcategoria": "Baggio/Cepita/Ades",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "ADES MANZANA X 200",
+    "nombre": "ADES Manzana x 200ml.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748504652/pekkoqpvyw0itlbvoope.webp",
+    "categoria": "Jugos",
+    "subcategoria": "Baggio/Cepita/Ades",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "ADES FRUTAS TROPICALES X 200",
+    "nombre": "ADES Frutas Tropicales x 200ml.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748504650/btb9hhg0kwr265ykyvy3.webp",
+    "categoria": "Jugos",
+    "subcategoria": "Baggio/Cepita/Ades",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "BAGGIO MULTIFRUTA X 1",
+    "nombre": "Baggio Multrifruta x 1LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748504624/az8dftxpjdg7vsnq3tix.png",
+    "categoria": "Jugos",
+    "subcategoria": "Baggio/Cepita/Ades",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "BAGGIO MANZANAN X 1",
+    "nombre": "Baggio Manzana x 1LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748504623/am7bryz4vklkovfd15hq.webp",
+    "categoria": "Jugos",
+    "subcategoria": "Baggio/Cepita/Ades",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "BAGGIO NARANJA X 1",
+    "nombre": "Baggio Naranja  x 1LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748504623/vsucjg6uieatu1umjzhc.webp",
+    "categoria": "Jugos",
+    "subcategoria": "Baggio/Cepita/Ades",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "BAGGIO NARANJA X 200",
+    "nombre": "Baggio Naranja x 200ml.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748504622/at0g7i9veupfp097rgge.jpg",
+    "categoria": "Jugos",
+    "subcategoria": "Baggio/Cepita/Ades",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "BAGGIO MULTIFRUTA X 200",
+    "nombre": "Baggio Multifruta x 200ml.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748504623/q0vxugiv7jcutmmojhzm.jpg",
+    "categoria": "Jugos",
+    "subcategoria": "Baggio/Cepita/Ades",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "BAGGIO MANZANA X 200",
+    "nombre": "Baggio Manzana x 200ml.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748504624/mcruadglpgukt3jch9wq.jpg",
+    "categoria": "Jugos",
+    "subcategoria": "Baggio/Cepita/Ades",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "CEPITA DUR DELIC X 1 LTS",
+    "nombre": "Cepita Naranja Tentación x 1LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748504634/jyd5eoap3wr00yxfzogh.webp",
+    "categoria": "Jugos",
+    "subcategoria": "Baggio/Cepita/Ades",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "CEPITA DUR DELIC X 1 LTS",
+    "nombre": "Cepita Durazno Delicioso x 1LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748504636/xtg1ryhtu6iz9slwx4yk.jpg",
+    "categoria": "Jugos",
+    "subcategoria": "Baggio/Cepita/Ades",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "CEPITA NARANJA TENTACION X 1 LTS",
+    "nombre": "Cepita Naranja Tentación x 1.5LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748504635/xonc0sbfbu1puida9mnf.webp",
+    "categoria": "Jugos",
+    "subcategoria": "Baggio/Cepita/Ades",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "CEPITA DURAZNO DELICIOSO X 1.5",
+    "nombre": "Cepita Durazno Delicioso x 1.5LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748504634/fv1th6yva0ofbs9hdwt3.png",
+    "categoria": "Jugos",
+    "subcategoria": "Baggio/Cepita/Ades",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "VILLA DEL SUR LEVITE PERA X 1.5 LTS",
+    "nombre": "Levité Pera x 1.5LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748505783/ploqdi8xoxb6j0j5uosh.webp",
+    "categoria": "Jugos",
+    "subcategoria": "Agua Saborizada",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "VILLA DEL SUR LEVITE NARANJA X 1.5",
+    "nombre": "Levité Naranja x 1.5LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748505782/tkuto91zmgw6gqbsfzu2.webp",
+    "categoria": "Jugos",
+    "subcategoria": "Agua Saborizada",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "VILLA DEL SUR LEVITE MANZANA X 1.5 LTS",
+    "nombre": "Levité Manzana x 1.5LT",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748505780/iobyyh63iwm3thoslpyl.webp",
+    "categoria": "Jugos",
+    "subcategoria": "Agua Saborizada",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "VILLA DEL SUR LEVITE POMELO X 1.5 LTS",
+    "nombre": "Levité Pomelo x 1.5LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748505779/esxoiuyignb3juuthed9.webp",
+    "categoria": "Jugos",
+    "subcategoria": "Agua Saborizada",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "AQUARIUS UVA X 1.5",
+    "nombre": "Aquarius  Uva x 1.5LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748505775/bd7j0jqmw5vus5rprmoy.webp",
+    "categoria": "Jugos",
+    "subcategoria": "Agua Saborizada",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "AQUARIUS POMELO X 1.5",
+    "nombre": "Aquarius Pomelo x 1.5LT.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748505773/ryjl0od5ebjritxgg62e.webp",
+    "categoria": "Jugos",
+    "subcategoria": "Agua Saborizada",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "AQUARIUS MANZANA X 1.5",
+    "nombre": "Aquarius Manzana x 1.5LT",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748505766/cwuzg9rnuozpdbutqp7g.webp",
+    "categoria": "Jugos",
+    "subcategoria": "Agua Saborizada",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "AQUARIUS PERA X 1.5",
+    "nombre": "Aquarius Pera x 1.5LT",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748505770/yfxqd6lvaa6emumv8kw1.webp",
+    "categoria": "Jugos",
+    "subcategoria": "Agua Saborizada",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "AQUARIUS POMELO X 500",
+    "nombre": "Aquarius Pomelo x 500ml.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748505774/vmbsypiyux6x1hq3moz5.webp",
+    "categoria": "Jugos",
+    "subcategoria": "Agua Saborizada",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "AQUARIUS PERA X 500 ML",
+    "nombre": "Aquarius Pera x 500ml.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748505771/tuvyh0uu3lke6tznwwed.webp",
+    "categoria": "Jugos",
+    "subcategoria": "Agua Saborizada",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "AQUARIUS NARANJA X 500 CM3",
+    "nombre": "Aquarius Naranja x 500ml.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748505769/moepr9dov39bymsxi7cb.jpg",
+    "categoria": "Jugos",
+    "subcategoria": "Agua Saborizada",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "AQUARIUS MANZANA X 500 ML",
+    "nombre": "Aquarius Manzana x 500ml.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748505768/dxxp7cehdqckqlwbb67u.webp",
+    "categoria": "Jugos",
+    "subcategoria": "Agua Saborizada",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "AQUARIUS UVA X 500 CM3",
+    "nombre": "Aquarius Uva x 500ml.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748505766/rj3sorsb3ac1hiuguvt6.webp",
+    "categoria": "Jugos",
+    "subcategoria": "Agua Saborizada",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "IMPERIAL LAGER X 473",
+    "nombre": "Imperial Lager x473",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748019970/impLager_asbpjq.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Latas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "WARSTEINER CERVEZA EN LATA X 473",
+    "nombre": "Warsteiner x473",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748019975/warsteiner_yvvlqp.webp",
+    "categoria": "Cerveza",
+    "subcategoria": "Latas",
+    "tercer_categoria": "Bebidas"
+  },
+  {
+    "data-nombre": "MILKA ALMENDRAS X 155",
+    "nombre": "Milka Almendras x155g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537848/jg2kenhoeowbdk5xfssj.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "MILKA OREO X 300",
+    "nombre": "Milka Oreo MMMAX x 300g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537862/pbqi9qd8wvcynsns2nmg.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "MILKA OREO X 100 GR IMPORTADO",
+    "nombre": "Milka Oreo x 100gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537859/wwkjdauwdysseseop8bx.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "MILKA LECHE X 150",
+    "nombre": "Milka Leche x 150g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537858/mzk9sn56zujovidjkxwt.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "MILKA LECHE X 55 GR",
+    "nombre": "Milka Leche x 55g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537858/rlizvyqdcvwpjr8kpgvp.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "MILKA CHOCO SWING X 300",
+    "nombre": "Milka Choco-Swing MMMAX x 300g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537856/wjlzpibmih0h8qruobpp.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "MILKA CHOCO PAUSE OREO X 45 GR",
+    "nombre": "Milka Choco Pause Oreo x 45g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537855/p1aoamwueavf9ghph3on.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "MILKA CHOCO PAUSE X 45 GR",
+    "nombre": "Milka Choco Pause Leche x  45g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537853/matmyytrfsrm5qpqsisf.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "MILKA CASTAÑAS CON CARAMELO X 55",
+    "nombre": "Milka Castañas Con Caramelo x 55g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537851/hzu68daexbsot7yigs4d.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "MILKA OREO BLANCO X 55 GR",
+    "nombre": "Milka Oreo Blanco x 55g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537851/xz1bebwkjujlhxvfjrix.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "MILKA AVELLANAS ENTERAS X 95 GR",
+    "nombre": "Milka Avellanas Enteras x 100g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537848/mmwvushhb6u5ik7djlrl.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "MILKA ALMENDRAS X 55 GR",
+    "nombre": "Milka Almendras x 55g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537848/oz1cn4h3byeca3ezfjls.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "MANTECOL X 111GR",
+    "nombre": "Mantecol x 110gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537848/m5rwfxtjvtlixfgef4nw.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "MANTECOL X 64GR",
+    "nombre": "Mantecol x 64gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537845/r5oklgkvtywihi46r3ag.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "MANTECOL X 26GR",
+    "nombre": "Mantecol x 26gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748538565/gcu7oxszbenj6jzid1jf.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "KIT KAT TRIPLE CHOCOLATE X 41.5 GR",
+    "nombre": "Kit-Kat Triple Chocolate x 41gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537844/qeuwjlexlg6nfcnbclui.png",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "KIT KAT 4 FINGER DARK X 41.5 GR",
+    "nombre": "Kit-Kat Dark x 41gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537844/ceam50wlikuuqcekzuf9.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "KIT KAT 4 FINGER LECHE X 41.5 GR",
+    "nombre": "Kit-Kat Clásico Leche x 41gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537843/nvnnokskcci6se4vcwvw.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "GEORGALOS CHOCO FULL MANI X 160 GR",
+    "nombre": "Full Maní x 160gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537841/gvh04tbn0rznfh8hsjfg.png",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "GEORGALOS FULL MANI CHOCOLATE X 110",
+    "nombre": "Full Maní x 100gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537841/qrwlxauipucv17mjrm2o.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "GEORGALOS FULL MANI CHOCOLATE X 35",
+    "nombre": "Full Maní x 35g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537840/afhl3nf5vcz1gvfoz1ie.png",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "DAQUI CHOCOLATE CON LECHE Y MANI X 70GM",
+    "nombre": "Daqui x 70g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537839/kq1j2lrrzbadhi0mh82s.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "DAQUI CHOCOLATE C/MANI X 40 GR",
+    "nombre": "Daqui x 40g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537837/tj6uydw3fw45bxrp9uel.png",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER TRES PLACERES X 55",
+    "nombre": "Cofler Tres Placeres x 55g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537838/faz0bnbtqd0vtmfupitk.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER + ROCKLETS X 55",
+    "nombre": "Cofler Rocklets 55g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537835/tsxx9wg0zljnlyc01qla.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER LECHE X 55",
+    "nombre": "Cofler Leche x 55g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537832/nile3hiarv37yvhjrfeg.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER ALMENDRAS X 55",
+    "nombre": "Cofler Almendras x 55g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537828/ti2d1pujyb5t2gynuopp.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER + ROCKLETS X 140",
+    "nombre": "Cofler Rocklets x 140g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537835/tvyhhhvc6zx5hydaoyyf.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER LECHE  X 140",
+    "nombre": "Cofler Leche x 140g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537834/v7xrqoj7q63le6cwi4eh.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER ALMENDRAS X 140",
+    "nombre": "Cofler Almendras x 140g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537829/khwknpipvmxtubwunrib.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "ROCKLETS BARRA X 44 GR",
+    "nombre": "Rocklets Barra x 44g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537831/g6ojtzfysgthniyk5us5.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER BARRA COCO X 40 GR",
+    "nombre": "Cofler Barra Coco x 40gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537830/yldnplfzlnu8i2hxaciz.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER AIREADO MIXTO X 55",
+    "nombre": "Cofler Aireado Mixto x 55gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537827/z8bxoudnjsn5hlzrrj2r.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER AIR LECHE X 55",
+    "nombre": "Cofler Aireado Leche x 55g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537826/icupkotjn8nygoxz8xcw.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER AIREADO ALMENDRAS X 55",
+    "nombre": "Cofler Aireado Almendras x 55g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537825/s7qzdcmxvm3wy3mobbo9.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "SHOT CHOCOLATE X 35",
+    "nombre": "Shot x 35g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537824/wovpsaryvtqnnfehx1wx.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "SHOT TABLETA X  90",
+    "nombre": "Shot x 90g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537822/whv6r55jvfmyxn6pkv0w.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "SHOT COCOLATE X 170",
+    "nombre": "Shot x 170g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537823/ls33rsukpyvbux3gybyp.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "CADBURY TRES SUEÑOS X 82GR",
+    "nombre": "Cadbury Tres Sueños x 82g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537822/kxr50zcuz1wkdzf4qutp.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "CADBURY TRES SUEÑOS X 25 GR",
+    "nombre": "Cadbury Tres Sueños x 25g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537821/o6ozqh3l5si2qtq2gyyg.png",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "CADBURY INTENSE X 25 GR",
+    "nombre": "Cadbury Intense 50% cacao x 25g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537819/q5lnqdwo5hhxkcw0rftf.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "CADBURY YOGHURT FRUTILLA 162GR",
+    "nombre": "Cadbury Yoghurt Frutilla x 162g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537819/u9muobbq9aj17cm2fbak.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "CADBURY YOGURTH FRUTILLA  X 82GR",
+    "nombre": "Cadbury Yoghurt Frutilla x 82g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537818/xun0tzfwxzovrwghlpye.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "CADBURY YOGHURT FRUTILLA X 29 GR",
+    "nombre": "Cadbury Yoghurt Frutilla x 29g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537818/q8xby34wwpne1s11j3qd.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "CADBURY ALMANDRAS X 82GR",
+    "nombre": "Cadbury Almendras x 82g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537817/cppryxblawavzi9due14.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "BON O BON CHOCOLATE RELLENO C/BON O BON X 160 GR",
+    "nombre": "Bon o Bon Chocolate Relleno x 160gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537815/kcdml7zzxawepmmvrccz.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "BON O BON OBLEA XL",
+    "nombre": "Bon o Bon Oblea XL",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537815/kyvjimeiow7mzlixvrau.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "BON O BON OBLEA NEGRA X 30 GMS",
+    "nombre": "Bon o Bon Oblea Negra x 30gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537815/nxokwnijvzwo345u5ymj.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER BLOCK X 110 GM",
+    "nombre": "Block x 110gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537814/mpuicxww8coza7tphl1g.png",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER BLOCK X 38 GS",
+    "nombre": "Block x 38gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537813/igbub3fkpco9kwxcbp6m.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER BLOCK MITI MITI X 170GR",
+    "nombre": "Block Miti-Miti x 170gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537812/sbs7o45uwlgzvwmaupmo.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER BLOCK X 1 KG",
+    "nombre": "Block \"Blockazo\" x 1Kg.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537812/mxzwme4idwqbtmbh7y9g.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER BLOCK X 300",
+    "nombre": "Block x 300gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537811/gpw8htkobczpvuegcnwk.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER BLOCK X 170",
+    "nombre": "Block x 170gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537810/nmuaaklvkbba7otuphm1.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "ARCOR CHOCOLATE DUO X 95GR",
+    "nombre": "Arcor Chocolate Dúo x 95gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537810/kgr6xiextobyrkd887r9.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "ARCOR CHOCOLATE CON MANI X 95GR",
+    "nombre": "Arcor Chocolate con Maní x 95gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537809/ccofgssjfrbvnubgyjjb.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "ARCOR CHOCOLATE  50 % CACAO X 95 GR",
+    "nombre": "Arcor 50% cacao x 95gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537808/dkdpmivxml2ws37uuznr.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "AGUILA X 150 GMS",
+    "nombre": "Aguila x 150gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537808/x9ptak4e8nowo6dtqqeb.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "AGUILA CHOCOLATE BARRA 60 % CACAO X 150",
+    "nombre": "Aguila 60$ cacao x 150gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537807/imje2zrgo1xpqqufdnwv.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "VIZZIO CHOCOLATE CON ALMENDRAS X 100",
+    "nombre": "Vizzio Chocolate con Almendras x 100gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537806/wj96oxkegx42tmefk1py.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "TOFI LECHE X 55 GS",
+    "nombre": "Tofi x 55gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537806/orolyhebppnp3lzqinjp.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "TOFI NEGRO X 28 GMS",
+    "nombre": "Tofi x 28gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537805/csosu8o633l3vufcflss.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "TODDY CHOCOLATE RELLENO C/MOUSSE X 60 R",
+    "nombre": "Toddy Mousse x 60gr",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537804/lgfu04ig8wz6retdyc1o.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "TODDY CHOCOLATE RELLENO LECHE X 60 GR",
+    "nombre": "Toddy Chocolate Leche x 60gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537804/olegsdble7b8o3bwlhyl.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "NESTLE CHOCOLATE CLASSIC MEIOAMARGO X 80 GR",
+    "nombre": "Nestlé Chocolate Semi-Amargo x 80g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537804/ekw9reqgktij5pohgrtu.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "NESTLE CHOCOLATE CLASSIC AO LEITE X 80 GR",
+    "nombre": "Nestlé Classic Leche x 80g.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537804/izlgexnkv1zondjqpsgm.png",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "NESTLE CHOCOLATE CLASSIC DUO X 50 GR",
+    "nombre": "Nestlé Classic Dúo x 80gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537804/pmmbahvyetbfero2oorn.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "NESTLE CHOCOLATE CRUNCH X 80 GR",
+    "nombre": "Nesté Crunch x 80gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537803/vt2gq2p084ccsj9io8jv.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "NESTLE CHOCOLATE CLASSIC DIPLOMATA X 80 GR",
+    "nombre": "Nestlé Classic Diplomata x 80gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748537804/vnjqv07aop0szwxfrqej.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Negro",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER BLOCK BLANCO X 38 GR",
+    "nombre": "Block Blanco x 38gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748548998/bfqvl0mrnxooc4qri7ka.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Blancos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "TOFI BLANCO X 27 GMS",
+    "nombre": "Tofi Blanco x 28gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748549007/zpw0zkxnzwxuuotrdkrh.png",
+    "categoria": "Chocolates",
+    "subcategoria": "Blancos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "TODDY CHOCOLATE RELLENO BCO X 60 GR",
+    "nombre": "Toddy Cookies & Cream x 60gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748549006/hhe7xzhlbl8uhiakzpqo.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Blancos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "NESTLE CHOCOLATE CALAK BCO X 80 GR",
+    "nombre": "Nestlé Classic Blanco x 80gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748549005/qrlnp9jxkq48pjmrlhim.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Blancos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "MILKA OREO BLANCO X 155",
+    "nombre": "Milka Oreo Blanco x 155gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748549004/vpzglj0vbwuenc6b4cz6.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Blancos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "MILKA BLANO X 55",
+    "nombre": "Milka Blanco x 55gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748549003/nynsedimtbk1jkky6hlq.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Blancos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "KIT KAT 4 WHITE X 41.5GR",
+    "nombre": "Kit-Kat Blanco x 41gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748549002/rryeruildkhvvxovegrq.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Blancos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER BLANCO Y CHOCOLINAS X 55",
+    "nombre": "Cofler Blanco Chocolinas x 55gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748549001/n9nan410cv3vglmlnxuy.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Blancos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER AIREADO BLANCO X 100",
+    "nombre": "Cofler Aireado Blanco x 100gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748549000/jquvxd2thvzpa320ts9w.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Blancos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "SHOT CHOCO C/MANI BLANCO X 35 GRS",
+    "nombre": "Shot Blanco x 35gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748548999/shygjug8ydohdurirtcz.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Blancos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "ARCOR CHOCOLATE BLANCO CON MANI X 95GR",
+    "nombre": "Arcor Chocolate Blanco x 95gr",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748548998/oiixovjsbcdsyhj6v1yh.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Blancos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "BON O BON OBLEA BLANCA X 30 GS",
+    "nombre": "Oblea Bon o Bon x 30gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748548998/qu8qbzzfcuedw9d345wk.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Blancos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "AGUILA CHOCOLATE BARRA BLANCO X 100",
+    "nombre": "Aguila Chocolate Blanco x 100gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748548997/f7t97ivs4ue8xucpehvo.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Blancos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "BEL BOMBONES SURTIDOS CAJA X 20 UN",
+    "nombre": "Bel Bombones Surtidos Caja x 20.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748944635/mygwdyrlzietgke7oblg.png",
+    "categoria": "Chocolates",
+    "subcategoria": "Cajas de Chocolates",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "ARCOR BOMBON EL KIOSCO EN CASA",
+    "nombre": "Arcor \"El Kiosco en Casa\"",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748944635/avzp2eeeopjwliiay39h.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Cajas de Chocolates",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "NESTLE ESPECIALIDADES X 251 GR",
+    "nombre": "Nestlé Especialidades",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748944633/zx79vz39x5uwjx6o8ktx.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Cajas de Chocolates",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "BON O BON COCO CAJA X 18",
+    "nombre": "Bon o Bon Coco Caja x18",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748944633/fyoe2oiqlaj69ri3ah4k.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Cajas de Chocolates",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "BON O BON CLASICO CAJA X 30 UN",
+    "nombre": "Bon o Bon Negro Caja x30",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748944633/twccdpuux3k3kvpw0iwo.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Cajas de Chocolates",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "BON O BON COCO CAJA X 18",
+    "nombre": "Bon o Bon Coco Caja x 18",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748944633/fyoe2oiqlaj69ri3ah4k.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Cajas de Chocolates",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "BON O BON BLANCO CAJA X 30 UN",
+    "nombre": "Bon o Bon Blanco Caja x30.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748944633/xripn5lia4qbkogup9xk.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Cajas de Chocolates",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "BON O BON CON CHOCOLINAS CAJA X 18 UN",
+    "nombre": "Bon o Bon Chocolinas Caja x18.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748944633/uayjakwo9k6ydmdoypdg.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Cajas de Chocolates",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "FERRERO ROCHER X 4",
+    "nombre": "Ferrero Rocher x4.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748944634/fe5qm2xahjcqysmjcf7m.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Cajas de Chocolates",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "FERRERO ROCHER BOMBONES X 100",
+    "nombre": "Ferrero Rocher x8",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748944634/lrvwr4eyr7thvsfjmbom.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Cajas de Chocolates",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "FERRERO ROCHER BOMBONERA X 24",
+    "nombre": "Ferrero Rocher x24.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748944634/f3xopiblni2pzoixq3oz.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Cajas de Chocolates",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "FERRERO ROCHER X 12 UN",
+    "nombre": "Ferrero Rocher x12.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748945322/uyjqugv7jrwlw2oxhjvp.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Cajas de Chocolates",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "BON O BON AGUILA CAJA",
+    "nombre": "Bon o Bon Águila Caja x18.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748944635/drhrcwd8czufogzhbvkr.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Cajas de Chocolates",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "MARROC CACHAFAZ",
+    "nombre": "Marroc Cachafaz",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748946960/rwfxzutziuvzt25quwos.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Bocaditos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "MARROC",
+    "nombre": "Marroc Felfort",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748946959/f2216mtfozvbnfotfuqc.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Bocaditos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "LICORITA FELFORT",
+    "nombre": "Licorita Felfort",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748946958/qggmta0dnth4qdflrvxk.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Bocaditos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "KOOKY BON",
+    "nombre": "Kooky Bon",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748946957/qrqmrxe42rcpjla96ang.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Bocaditos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "JORGITO CONITO DE DULCE DE LECHE",
+    "nombre": "Conito De DDL Jorgito",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748946956/uqbsyccztegbosut9npq.png",
+    "categoria": "Chocolates",
+    "subcategoria": "Bocaditos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "JACKELIN BOMBON DE DULCE DE LECHE",
+    "nombre": "Jackelin",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748946956/hl615gaffmaf6utc6a8t.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Bocaditos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "HOLANDA BOCADITO",
+    "nombre": "Holanda",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748946955/yrdajagpxhxqxdcyjrgf.png",
+    "categoria": "Chocolates",
+    "subcategoria": "Bocaditos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "FELFORT MEDALLON DE MENTA",
+    "nombre": "Medallón de Menta Felfort",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748946954/iw6pnidyidaqbl3wgtmg.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Bocaditos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "FANTOCHE BOCADITO DE DDL X  28 GR",
+    "nombre": "Bocadito de DDL Fantoche",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748946954/ebobqntdze6mizgz2mrz.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Bocaditos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "DOS CORAZONES X 26 GMS",
+    "nombre": "Dos Corazones",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748946953/izsujyt2rm5emkfdmes6.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Bocaditos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "DANCING BOMBON",
+    "nombre": "Dancing Bombón c/u",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748946952/qboikzsfcpmwlc76zjbm.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Bocaditos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "CABSHA BOCADITO",
+    "nombre": "Cabsha",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748946951/xdhspvelm9pqoi353fhe.png",
+    "categoria": "Chocolates",
+    "subcategoria": "Bocaditos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER BLOCK X 16 GR",
+    "nombre": "Block Bocadito x16gr.",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748946951/qzitqtj2fshzdyd8aphm.jpg",
+    "categoria": "Chocolates",
+    "subcategoria": "Bocaditos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "BANANITA DOLCA GRANDE",
+    "nombre": "Bananita Dolca Grande",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748946950/gygewxi7huecdfkbfgi9.png",
+    "categoria": "Chocolates",
+    "subcategoria": "Bocaditos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "BANANITA DOLCA CHICA",
+    "nombre": "Bananita Dolca Chica",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748946949/a0xc7uxix7ktmfhpqlfy.png",
+    "categoria": "Chocolates",
+    "subcategoria": "Bocaditos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "BELL BOMBON SURTIDO",
+    "nombre": "Bel Bombón c/u",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748946950/abqi395z4mbv7gisvb3f.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Bocaditos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "AGUILA CHOCOLATE X 14 GRS.",
+    "nombre": "Aguila Barrita x 14gr",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748946949/obzdbfrvfkklqeqcfepv.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Bocaditos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "MONEDAS DE CHOCOLATE FEL FORT",
+    "nombre": "Moneda de Chocolate Felfort",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748946948/cbao5usvqkpk35lag6d5.webp",
+    "categoria": "Chocolates",
+    "subcategoria": "Bocaditos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "QUENTO PAPAS CLASICAS X 92",
+    "nombre": "Quento Papas Clásicas x92g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748948995/v4cwnm13mjz3e2pb2r94.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Papas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "QUENTO PAPAS JAMON SERRANO X 82 GR",
+    "nombre": "Quento Papas Jamón Serrano x90g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748948996/sixlnq0ikikgdvrot34x.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Papas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "QUENTO PAPAS BBQ X 90",
+    "nombre": "Quento Papas BBQ x90g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748948997/z2scgbo5pekd7pbtefk7.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Papas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "QUENTO PAPAS ASADO CRIOLLO X 82 GR",
+    "nombre": "Quento Papas Asado Criollo x90g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748948994/pf3m40tetlotskamezrs.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Papas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "QUENTO PAPAS LIMON X 82 GR",
+    "nombre": "Quento Papas Limón x90g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748948993/sgbvhwojum4joiqxuyqj.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Papas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "QUENTO PAPAS MOSTAZA X 90",
+    "nombre": "Quento Papas Mostaza x90g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748948992/a8hje4lgafvp91fqmszj.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Papas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "QUENTO PAPAS SALAME X 90",
+    "nombre": "Quento Papas Salame x90g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748948992/ralblyk4pjlzguhwufwc.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Papas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "QUENTO PAPAS QUESO CREMA Y CIBOULETE X 82 GR",
+    "nombre": "Quento Papas Queso Crema y Ciboulette x90g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748948991/gbccjlbtzkzujbg472yq.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Papas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "QUENTO PAPAS QUESO CHEDDAR X 90 GR",
+    "nombre": "Quento Queso Cheddar x90g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748949260/rqibn6gda0p2zx220tm5.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Papas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "QUENTO BATATAS X 80GR",
+    "nombre": "Quento Batatas x90g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748949259/yzw7zwf1injlpqkjkn3j.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Papas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "QUENTO PAPAS KETCHUP X 90",
+    "nombre": "Quento Papas Ketchup x90g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748949368/hsdixyk6rd23bm2dhwd2.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Papas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "QUENTO PAPAS ONDULADAS X 92 GR",
+    "nombre": "Quento Papas Onduladas x90g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1748949369/upak2uttmg1sg0a225in.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Papas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "LAYS X 40G",
+    "nombre": "Lays Clásicas x40g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749131090/ieu6zrzfhlmi7zxa8ky5.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Papas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "LAYS X 85 GR",
+    "nombre": "Lays Clásicas x85g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749131090/s1v215i8xrs28tlx86bc.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Papas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "LAYS X 145",
+    "nombre": "Lays Clásicas x145g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749131090/dy7uamstptvpydqfhh3g.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Papas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "LAYS QUESO CREMA & CEBOLLA X 77 GR",
+    "nombre": "Lays Queso Crema y Cebolla x77g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749131090/gtzz14fmk2vi2mvjvtqv.jpg",
+    "categoria": "Snacks",
+    "subcategoria": "Papas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "LAYS CHEDDAR X 77 GR",
+    "nombre": "Lays Cheddar x77g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749131090/roiop8qnuud8qabyrpqt.jpg",
+    "categoria": "Snacks",
+    "subcategoria": "Papas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "LAYS FLAMING HOT X 30 GR",
+    "nombre": "Lays Flaming Hot x30g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749131090/iqbropbiw1trxnldqrv6.jpg",
+    "categoria": "Snacks",
+    "subcategoria": "Papas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "LAYS FLAMIN HOT X 70 GR",
+    "nombre": "Lays Flaming Hot x70g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749131091/q1kkmjjk6agypna192dr.png",
+    "categoria": "Snacks",
+    "subcategoria": "Papas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "LAYS JAMON SERRANO X 77 GR",
+    "nombre": "Lays Jamón Serrano x77g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749131091/w5ourcthibqspgm8mhxg.jpg",
+    "categoria": "Snacks",
+    "subcategoria": "Papas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "LAYS KETCHUP X 85",
+    "nombre": "Lays Ketchup x85g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749131092/qvfdptvzuvej2fbj1nkm.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Papas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "LAYS PROVOLETA X 77G",
+    "nombre": "Lays Provoleta x77g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749131093/ibsps1vntogwrtcaszga.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Papas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "LAYS PAPAS MOSTAZA Y MIEL X 77 GR",
+    "nombre": "Lays Mostaza y Miel x77g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749131093/qwgsvv9crnrkzvr2qrtp.png",
+    "categoria": "Snacks",
+    "subcategoria": "Papas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "PEHUAMAR MAICITOS X 125 GR",
+    "nombre": "Pehuamar Maicitos x125g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749584412/ga3xkfq3g7sntixqx39w.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Chizitos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "QUENTO PAPAS MEGA QUESO X 110",
+    "nombre": "Quento Mega Queso x110g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749584363/uak1xzo2zgpi58qi0pmp.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Chizitos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "CHEETOS X 43 GR",
+    "nombre": "Cheetos x43g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749584361/rlaoorv8obyc2x5dhphq.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Chizitos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "CHEETOS X 85 GR",
+    "nombre": "Cheetos x85g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749584361/zk6lgrpygs9lervjytqg.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Chizitos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "CHEETOS X 140",
+    "nombre": "Cheetos x140g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749584361/c8zf4hiqejo6dmlopnkb.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Chizitos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "LEQ PALITOS X 500",
+    "nombre": "LEQ Palitos x500g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749584361/c8zf4hiqejo6dmlopnkb.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Palitos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "PEHUAMAR PALITOS QUESO X 90",
+    "nombre": "Pehuamar Palitos Queso x90g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749584350/dhv2dyn2k8pnkjt96kgk.png",
+    "categoria": "Snacks",
+    "subcategoria": "Palitos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "QUENTO PALITOS CHEDDAR X 100 GR",
+    "nombre": "Quento Palitos Cheddar x100g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749584350/dmbyymvqnv2snkeaxic8.jpg",
+    "categoria": "Snacks",
+    "subcategoria": "Palitos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "QUENTO PALITOS PANCETA X 100 GR",
+    "nombre": "Quento Palitos Panceta x100g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749584350/vllr6h3ojjk44whl2au3.webp",
+    "categoria": "Snacks",
+    "subcategoria": "Palitos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "QUENTO PALITOS SALADOS X 100 GR",
+    "nombre": "Quento Palitos Clásicos x100g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749584349/vbuiiibdfzowqriheupi.jpg",
+    "categoria": "Snacks",
+    "subcategoria": "Palitos",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "TRAVIATA REX X 96 GR",
+    "nombre": "Traviata REX x96gr",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749585600/odvu4crmsl0dffhh74uv.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Bagley",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "TRAVIATA X 3",
+    "nombre": "Traviata x 3",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749585598/sg5ftdseix4vtyjb7vgi.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Bagley",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "SONRISAS X 108 GR",
+    "nombre": "Sonrisas x 108gr",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749585597/xpycvqth8htgykjoug17.jpg",
+    "categoria": "Galletitas",
+    "subcategoria": "Bagley",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "RUMBA X 108",
+    "nombre": "Rumba x108gr",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749585596/gxryalkk5h792wjrnzzy.jpg",
+    "categoria": "Galletitas",
+    "subcategoria": "Bagley",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "REX GALLETITAS X 125",
+    "nombre": "Rex Caja x125gr",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749585595/zybvitdvl3qyaueus3xa.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Bagley",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "REX SABOR ORIGINAL X 75 GMS.",
+    "nombre": "Rex Original x75gr",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749585594/zwgvsmal3npu4npxldmy.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Bagley",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "OPERA X 55 GMS.",
+    "nombre": "Opera x 55gr",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749585593/eeljilkrjui7fqsxw5vz.jpg",
+    "categoria": "Galletitas",
+    "subcategoria": "Bagley",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "PORTEÑITAS X 130 GR",
+    "nombre": "Porteñitas x 130gr",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749585593/yc6osum7thmxpikvtkbz.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Bagley",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "MERENGADAS X 88",
+    "nombre": "Merengadas x 88gr",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749585591/nurunfsxw8nmtzabpx23.jpg",
+    "categoria": "Galletitas",
+    "subcategoria": "Bagley",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "MELLIZAS X 110",
+    "nombre": "Mellizas x 110gr",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749585590/inwonrlwuz26nhbq8hjf.jpg",
+    "categoria": "Galletitas",
+    "subcategoria": "Bagley",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "MELITAS X 170 GR",
+    "nombre": "Melitas x 170gr",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749585589/fbub4zsqe8twhumsbsin.jpg",
+    "categoria": "Galletitas",
+    "subcategoria": "Bagley",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COQUITAS BAGLEY X 170 GMS.",
+    "nombre": "Coquitas x 170gr",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749585588/zh45jaachsibzfsfbxlg.png",
+    "categoria": "Galletitas",
+    "subcategoria": "Bagley",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "CHOCOLINAS X 150 GR",
+    "nombre": "Chocolinas x 150gr",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749585587/pkm7bjxoxip4bsbhsjem.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Bagley",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "BAGLEY GALLETITAS CEREALES SALVADO X 169",
+    "nombre": "Cereales bagley Salvado x169gr",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749585585/fpdwx2q5cmh6qraalgkv.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Bagley",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "BAGLEY CEREALES SALVADO S/SAL AGREGADA X 169 GR",
+    "nombre": "Bagley Cereales Salvado S/Sal x 169gr",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749585586/icda2apzrw8rlofjwnyf.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Bagley",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "BAGLEY SURTIDO X 400",
+    "nombre": "Bagley Surtido x 400gr",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749585585/cyjvrv3bkg6ylq3g5ovz.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Bagley",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "AMOR X 110 GR",
+    "nombre": "Amor x 110gr",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1749585584/iiiawgjyekrnshlygdok.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Bagley",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "TERRABUSI VARIEDAD DORADA X 300",
+    "nombre": "Terrabusi Variedad Dorada x300g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980668/yacvev7xfocimlessh9m.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Terrabusi",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "TERRABUSI VARIEDAD X390G",
+    "nombre": "Terrabusi Variedad Clásica x300g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980668/tscaqerkmiqkniqk5bkc.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Terrabusi",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "TERRABUSI VARIEDAD CHOCOLATE X300G",
+    "nombre": "Terrabusi Variedad Chocolate x300g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980666/ltdlhkmkwruurdhda5qx.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Terrabusi",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "LINCOLN CLASICA X 219",
+    "nombre": "Terrabusi Lincoln x219g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980666/uvqxulc0ecugyisfiyyn.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Terrabusi",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "EXPRESS X 3 303GR",
+    "nombre": "Terrabusi Express x3",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980666/wumxaz5i5t00g9np4upe.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Terrabusi",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "TERRABUSI ANILLITOS X 170",
+    "nombre": "Terrabusi Anillos x170g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980666/gennojoocwmvqorgyqbd.jpg",
+    "categoria": "Galletitas",
+    "subcategoria": "Terrabusi",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "FORMIS FRUTILLA X 72",
+    "nombre": "Formis Frutilla x72g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980666/gennojoocwmvqorgyqbd.jpg",
+    "categoria": "Galletitas",
+    "subcategoria": "Arcor",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "FORMIS DDL X 72",
+    "nombre": "Formis Dulce De Leche x72g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980668/rprg49wla7vn9ctubekd.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Arcor",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "FORMIS CHOCOLATE X 72",
+    "nombre": "Formis Chocolate x72g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980668/srhzax08xryw8ozjmbst.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Arcor",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "FORMIS BLACK X 108 GS",
+    "nombre": "Formis Black x102g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980668/rhyhoy5cpxlqrwi5ipot.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Arcor",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "SOLITA MINI ALFAJOR DDL X 300",
+    "nombre": "Solitas Mini Alfajor x300g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980666/n7eyxrol9w5tsuuoad8t.jpg",
+    "categoria": "Galletitas",
+    "subcategoria": "Solitas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "SOLITAS FRUTILLA X 500",
+    "nombre": "Solitas Frutilla x500g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980665/egspaxb9ozkvklgotcyu.png",
+    "categoria": "Galletitas",
+    "subcategoria": "Solitas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "SOLITAS ARITOS X 500",
+    "nombre": "Solitas Aritos x500g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980663/xuwzykjmy6lfo6znti3s.png",
+    "categoria": "Galletitas",
+    "subcategoria": "Solitas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "SOLITAS DULCES NUMEROS BAÑADAS EN CHOCO X 300",
+    "nombre": "Solitas Dulces Números Bañadas",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980663/prmabpebgshnoys9e3ib.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Solitas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "SOLITAS DULCES NUMEROS C/CONFITES X 400",
+    "nombre": "Solitas Dulces Números c/confites",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755981311/gsi8axfpfcowykl2xba5.png",
+    "categoria": "Galletitas",
+    "subcategoria": "Solitas",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "PASEO GALLETITAS CRACKER X 300GR",
+    "nombre": "Paseo Clásicas x300g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980663/l0ogijnvnmihygmzjh2y.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Paseo",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "PASEO GALLETITAS 5 SEMILLAS X 300",
+    "nombre": "Paseo 5 Semillas x300g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980663/hm8kii7v63ujflznjd9v.jpg",
+    "categoria": "Galletitas",
+    "subcategoria": "Paseo",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "OKEBON 10 SEMILLAS X 231 GR",
+    "nombre": "Okebon 10 Semillas x231g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980663/yttydpsk1z5kig9k6wnw.jpg",
+    "categoria": "Galletitas",
+    "subcategoria": "Okebon",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "OKEBON LECHE X 165",
+    "nombre": "Okebon Leche x165g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980663/vojtjmfu3brosmumcqoy.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Okebon",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "OKEBON GIROTONDO VAINILLA X 224",
+    "nombre": "Okebon Girotondo Vainilla x224g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980663/pm6wkty6lsxlrpdvxqnf.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Okebon",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "FRUTIGRAN CHIPS CHOCOLATE 255 GR",
+    "nombre": "Frutigran Chips De Chocolate x255g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980663/urg44jmggyiyuhkkcmxu.png",
+    "categoria": "Galletitas",
+    "subcategoria": "Frutigran",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "FRUTIGRAN AVENA Y PASAS X 250 GMS.",
+    "nombre": "Frutigran Avena y Pasas x255g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980660/calze7qcdtuqedtdgxnk.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Frutigran",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "FRUTIGRAN SEMILLITAS CHIA Y LINO X 240",
+    "nombre": "Frutigran Chía Y Lino",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755981665/f5dzhb9v3h2ziczntq4u.jpg",
+    "categoria": "Galletitas",
+    "subcategoria": "Frutigran",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "FRUTIGRAN SEILLAS DE SESAMO",
+    "nombre": "Frutigran Semillas de Sésamo",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755981666/aer7zejr2pqhqxoe3f1o.jpg",
+    "categoria": "Galletitas",
+    "subcategoria": "Frutigran",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "DON SATUR BIZCOCHO SALADO X 200 GMS.",
+    "nombre": "Don Satur Bizcocho Salado",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980660/urmvhkwctmbgf60uqfao.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Don Satur",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "DON SATUR BIZCOCHO NEGRO X 200 GMS",
+    "nombre": "Don Satur Bizcochito Negro",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980660/scd4xd1aehheojdrcxfn.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Don Satur",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "DON SATUR BIZCOCHO DULCE X  200 GMS.",
+    "nombre": "Don Satur Bizcocho Dulce",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980660/jnzsjxqlrjh2whm5vokl.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Don Satur",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "DON SATUR TALITAS X 140",
+    "nombre": "Don Satur Talitas x140g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980660/kvbvqjm1muvkrxyxyzjc.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Don Satur",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER GALLETITA RELLENA CHOCOLATE X 85",
+    "nombre": "Cofler Galletita Rellena Chocolate x85g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980659/slaowwqlwx9c1f59zbwh.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Cofler",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER GALLETITA RELLENA VAINILLA X 85",
+    "nombre": "Cofler Galletita Rellena Choco-Creamy x85g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980659/uzhg3acw5wblgckiye57.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Cofler",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER GALLETITA RELLENA BON O BON X 85",
+    "nombre": "Cofler Galletita Rellena Bon o Bon x85g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980659/gbijmztjofpq7dyzevdb.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Cofler",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER GALLETITA BAÑADA RELL BON O BON X 105.6",
+    "nombre": "Cofler Galletita Bañada Bon o Bon x105g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980659/fmnsjomivbks17esp1x9.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Cofler",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER GALLETITA RELL BAÑADA CHOCOLATE X 105.6",
+    "nombre": "Cofler Galletita Bañada Chocolate x105g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980659/fediqlhoj9q93h0vqk0b.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Cofler",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER GALLETITA RELLENA BAÑADA VAINILLA X  132.8",
+    "nombre": "Cofler Galletita Bañada Vainilla x105g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980659/jyvczbmdci08rujzgzke.jpg",
+    "categoria": "Galletitas",
+    "subcategoria": "Cofler",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "COFLER BLOCK GALLETITAS X 124",
+    "nombre": "Cofler Block Galletitas x124g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980659/fjsojfgzqcoankggxq4u.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "Cofler",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "CEREALITAS X 212",
+    "nombre": "Cerealitas Clásicas",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755980659/rrm3q51otazodkiffxp6.webp",
+    "categoria": "Galletitas",
+    "subcategoria": "",
+    "tercer_categoria": "Golosinas"
+  },
+  {
+    "data-nombre": "TAPAMANIA PAN LACTAL X 360",
+    "nombre": "Tapamania Pan Lactal x360g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755983481/wjq5rhdvvgahezijoqlu.jpg",
+    "categoria": "Panadería",
+    "subcategoria": "Pan Lactal",
+    "tercer_categoria": "Alimentos"
+  },
+  {
+    "data-nombre": "TAPAMANIA PAN LACTAL X 560",
+    "nombre": "Tapamania Pan Lactal x560g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755983482/dvnc3nbdt0hzgiwioukt.jpg",
+    "categoria": "Panadería",
+    "subcategoria": "Pan Lactal",
+    "tercer_categoria": "Alimentos"
+  },
+  {
+    "data-nombre": "TAPAMANIA PAN DE SALVADO X 360",
+    "nombre": "Tapamania Pan Lactal de Salvado x360g",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755983479/olrgnahdroqar1tr9f8m.jpg",
+    "categoria": "Panadería",
+    "subcategoria": "Pan Lactal",
+    "tercer_categoria": "Alimentos"
+  },
+  {
+    "data-nombre": "BIMBO PAN LACTAL CHICO X 400",
+    "nombre": "Bimbo Pan Lactal x400gr",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755983474/pibikuzjkeomyxw5k6sr.webp",
+    "categoria": "Panadería",
+    "subcategoria": "Pan Lactal",
+    "tercer_categoria": "Alimentos"
+  },
+  {
+    "data-nombre": "BIMBO PAN LACTAL X 610 GR",
+    "nombre": "Bimbo Pan Lactal x610gr",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755983472/hc4sq8hxure1b9jcifta.webp",
+    "categoria": "Panadería",
+    "subcategoria": "Pan Lactal",
+    "tercer_categoria": "Alimentos"
+  },
+  {
+    "data-nombre": "BIMBO PAN LACTAL INTEGRAL CERO X  430 GR",
+    "nombre": "Bimbo Pan Lactal Integral Cero x430gr",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755983478/odcuu4ayvxi8qdivecpu.webp",
+    "categoria": "Panadería",
+    "subcategoria": "Pan Lactal",
+    "tercer_categoria": "Alimentos"
+  },
+  {
+    "data-nombre": "BIMBO PAN LACTAL BLANCO CERO X 410 GR",
+    "nombre": "Bimbo Pan Lactal Blanco Cero x410gr",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755983475/ulascm4scbnubgtvxc7c.webp",
+    "categoria": "Panadería",
+    "subcategoria": "Pan Lactal",
+    "tercer_categoria": "Alimentos"
+  },
+  {
+    "data-nombre": "TAPAMANIA PAN DE PANCHO X  6",
+    "nombre": "Tapamania Pan de Pancho x6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755983488/jgb9mnhoykzkjkigli6f.png",
+    "categoria": "Panadería",
+    "subcategoria": "Pan de Panchos",
+    "tercer_categoria": "Alimentos"
+  },
+  {
+    "data-nombre": "BIMBO PAN DE PACHO X 6",
+    "nombre": "Bimbo Pan de Pancho x6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755983486/x8jeydohspgco9dkpvob.webp",
+    "categoria": "Panadería",
+    "subcategoria": "Pan de Panchos",
+    "tercer_categoria": "Alimentos"
+  },
+  {
+    "data-nombre": "BIMBO ARTESANO PANCHO X 6",
+    "nombre": "Bimbo Pan de Pancho Artesano x6",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755983485/cgsn7cdzbxfrplderm4k.webp",
+    "categoria": "Panadería",
+    "subcategoria": "Pan de Panchos",
+    "tercer_categoria": "Alimentos"
+  },
+  {
+    "data-nombre": "TAPAMANIA PAN DE HAMBURGUESA X 4",
+    "nombre": "Tapamania Pan de Hamburguesa x4",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755983477/gb6swnkuumuu6ylyggnb.png",
+    "categoria": "Panadería",
+    "subcategoria": "Pan de Hamburguesa",
+    "tercer_categoria": "Alimentos"
+  },
+  {
+    "data-nombre": "BIMBO PAN DE PATY",
+    "nombre": "Bimbo Pan de Hamburguesa x4",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755983471/pzazewgmayumvuczp79m.webp",
+    "categoria": "Panadería",
+    "subcategoria": "Pan de Hamburguesa",
+    "tercer_categoria": "Alimentos"
+  },
+  {
+    "data-nombre": "BIMBO PAN BRIOCHE ART. X 240",
+    "nombre": "Bimbo Pan Brioche x4",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755983468/dpn8ojs2bliytjugt6ye.jpg",
+    "categoria": "Panadería",
+    "subcategoria": "Pan de Hamburguesa",
+    "tercer_categoria": "Alimentos"
+  },
+  {
+    "data-nombre": "BIMBO PAN DE PAPA ART X 4",
+    "nombre": "Bimbo Pan de Papa x4",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755983466/cfjrextqwjoec75cst7t.webp",
+    "categoria": "Panadería",
+    "subcategoria": "Pan de Hamburguesa",
+    "tercer_categoria": "Alimentos"
+  },
+  {
+    "data-nombre": "BIMBO ARTESANO PATY 4",
+    "nombre": "Bimbo Pan de Hamburguesa Artesano x4",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755983465/d1s4sr8k0qpwcycwbsq1.webp",
+    "categoria": "Panadería",
+    "subcategoria": "Pan de Hamburguesa",
+    "tercer_categoria": "Alimentos"
+  },
+  {
+    "data-nombre": "PAN POR 1/2",
+    "nombre": "Pan Común 1/2 kg",
+    "imagen": "https://res.cloudinary.com/dzegjtthy/image/upload/v1755983484/djyaffroxcyel8ao0j7z.png",
+    "categoria": "Panadería",
+    "subcategoria": "Pan Común",
+    "tercer_categoria": "Alimentos"
+  }
+]

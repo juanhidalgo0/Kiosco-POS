@@ -1,0 +1,59 @@
+/* Botones de acción en la lista de salidas */
+#salida-modal .btn-icon-premium {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    border: none;
+    background: rgba(255, 255, 255, 0.06);
+    color: #94a3b8;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-left: 6px;
+    font-size: 0.9rem;
+}
+
+#salida-modal .btn-icon-premium:hover {
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    transform: translateY(-1px);
+}
+
+#salida-modal .btn-icon-premium.danger {
+    color: #ef4444;
+    background: rgba(239, 68, 68, 0.1);
+}
+
+#salida-modal .btn-icon-premium.danger:hover {
+    background: rgba(239, 68, 68, 0.2);
+    color: #f87171;
+    box-shadow: 0 4px 12px rgba(239, 68, 68, 0.15);
+}
+
+/* Light Mode */
+:root[data-theme="light"] #salida-modal .btn-icon-premium {
+    background: #f1f5f9;
+    color: #64748b;
+    border: 1px solid #e2e8f0;
+}
+
+:root[data-theme="light"] #salida-modal .btn-icon-premium:hover {
+    background: #e2e8f0;
+    color: #1e293b;
+    border-color: #cbd5e1;
+}
+
+:root[data-theme="light"] #salida-modal .btn-icon-premium.danger {
+    background: #fef2f2;
+    color: #ef4444;
+    border-color: #fecaca;
+}
+
+:root[data-theme="light"] #salida-modal .btn-icon-premium.danger:hover {
+    background: #fee2e2;
+    color: #dc2626;
+    border-color: #fca5a5;
+    box-shadow: 0 2px 6px rgba(239, 68, 68, 0.1);
+}

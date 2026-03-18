@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Turnos – Maxikiosco POS</title>
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/layout.css">
+  <link rel="stylesheet" href="/css/components/buttons.css">
+  <link rel="stylesheet" href="/css/components/form.css">
+  <link rel="stylesheet" href="/css/components/modal.css">
+  <link rel="stylesheet" href="/css/components/table.css">
+  <link rel="stylesheet" href="/css/components/badges.css">
+  <link rel="stylesheet" href="/css/pages/pos.css">
+  <link rel="stylesheet" href="/css/pages/admin.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body class="theme-pro">
+
+<header class="admin-header">
+  <h2>Turnos</h2>
+  <nav class="admin-actions">
+    <button id="theme-toggle" class="btn-icon theme-toggle" title="Alternar tema" aria-label="Tema" aria-pressed="false">
+      <svg class="theme-toggle-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="3.2" />
+        <path d="M12 2v2.4M12 19.6V22M4.4 4.4 6 6M18 18l1.6 1.6M2 12h2.4M19.6 12H22M4.4 19.6 6 18M18 6l1.6-1.6" />
+      </svg>
+      <svg class="theme-toggle-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M21 12.8A8.5 8.5 0 0 1 11.2 3a6.8 6.8 0 1 0 9.8 9.8Z" />
+      </svg>
+    </button>
+    <a class="btn" href="admin.html">Volver</a>
+  </nav>
+</header>
+
+<main>
+  <section class="card card--shifts">
+    <div class="section-head">
+      <h3>Turnos cerrados</h3>
+      <div class="shifts-tools">
+        <label for="shift-date" class="btn btn-ghost tool-label">Filtrar por día</label>
+        <input type="text" id="shift-date" class="input" aria-label="Día" placeholder="YYYY-MM-DD" inputmode="numeric"/>
+        <button id="shift-filter" class="btn btn-ghost">Buscar</button>
+        <button id="shift-clear" class="btn btn-ghost">Limpiar</button>
+      </div>
+    </div>
+    <div class="content">
+      <div class="table-container">
+        <table class="table turnos-table">
+          <thead>
+            <tr>
+              <th style="width: 150px">Día</th>
+              <th>Fecha</th>
+              <th>Inicio</th>
+              <th>Fin</th>
+              <th>Usuario</th>
+              <th>Tickets</th>
+              <th>Total</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="turnos-tbody">
+            <tr><td colspan="8" style="padding:12px">Cargando turnos…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Modal de Tickets (idéntico al existente) -->
+<div id="tickets-modal" class="modal hidden" role="dialog" aria-labelledby="tickets-title" aria-modal="true">
+  <div class="modal-card wide">
+    <div class="modal-header">
+      <div class="header-info">
+        <div class="header-icon">
+          <i class="fa-solid fa-hourglass-end"></i>
+        </div>
+        <div>
+          <h3 id="tickets-title">Tickets en Espera</h3>
+          <p class="muted">Gestión de transacciones pendientes</p>
+        </div>
+      </div>
+      <button class="modal-close" data-close="tickets-modal" aria-label="Cerrar">×</button>
+    </div>
+
+    <div class="modal-body">
+      <section class="tickets-left">
+        <div class="tickets-toolbar">
+          <input id="tickets-search" class="input" placeholder="Buscar ticket por número…"/>
+        </div>
+
+        <div id="tickets-list" class="tickets-list"></div>
+
+        <div class="tickets-list-actions">
+          <button id="tickets-ver-todos" class="btn btn-ghost">📜 Ver todos los tickets</button>
+        </div>
+      </section>
+    </div>
+  </div>
+ </div>
+
+<script src="/shifts.js"></script>
+<script type="module" src="/js/core/utils.js"></script>
+</body>
+</html>
